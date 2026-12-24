@@ -1,0 +1,12 @@
+# This repo is public. Keep secrets and private files out of it.
+key.txt
+*.key
+*.pem
+.env*
+*secret*
+*token*
+log.txt
+.publish.json
+roster*.json
+CLAUDE.md
+.claude/
