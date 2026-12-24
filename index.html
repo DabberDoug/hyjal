@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-g//TXUG6kd8jTEqbeN+zpi4enE3i5aTOOGPY4jBZ8rQ='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8yyhfQo/NSvFpOm9zbuguDqIpo/wKw5JryUfYAlUiSw='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -115,7 +115,7 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 .hero>.in{position:relative}.ranks{position:absolute;z-index:2;--edge:calc(11.85% + .763*max(22px,3vw));top:8px;right:var(--edge);width:min(420px,38%,100% - var(--edge) - 440px);background:var(--up);border-radius:18px;box-shadow:0 10px 28px var(--shade);padding:14px 18px 12px}
 .ranks header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}.ranks h2{font-size:1.15rem;line-height:1.25;letter-spacing:0}
 .ranks nav{display:flex;gap:2px;flex:none}.ranks button{min-height:36px;padding:4px 11px;font-size:14px;background:transparent;color:var(--muted);border-radius:10px}.ranks button[aria-pressed=true]{background:var(--up2);color:var(--text)}
-.reel{overflow:hidden}.ranks li{display:grid;grid-template-columns:1.3em minmax(0,1fr) auto auto;gap:10px;align-items:baseline;padding:3px 0;line-height:1.3}.ranks li>span{color:var(--muted);font-weight:700}.ranks li div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ranks li small{display:inline;margin-left:8px}.ranks .pc{font-size:1.25rem;font-weight:750;text-align:right}.ranks li>i{width:24px;height:24px;align-self:center;border-radius:5px;background:50%/28px no-repeat}
+.reel{overflow:hidden}#rkl{will-change:transform}.ranks li{display:grid;grid-template-columns:1.3em minmax(0,1fr) auto auto;gap:10px;align-items:baseline;padding:3px 0;line-height:1.3}.ranks li>span{color:var(--muted);font-weight:700}.ranks li div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ranks li small{display:inline;margin-left:8px}.ranks .pc{font-size:1.25rem;font-weight:750;text-align:right}.ranks li>i{width:24px;height:24px;align-self:center;border-radius:5px;background:50%/28px no-repeat}
 @media(max-width:900px){.ranks{position:static;width:auto;max-width:480px;margin-top:20px}}@media(max-width:640px){.ranks header{min-height:69px}.ranks li{min-height:48px;align-items:center}.ranks li div{white-space:normal}.ranks li small{display:block;margin:0}.ranks button{min-height:44px}}
 </style></head><body>
 <main><div id="v-bosses"><div class="hero"><div class="art" aria-hidden="true"><img src="hero/scene.webp" alt="" width="2100" height="960"><canvas id="air"></canvas></div>
@@ -594,7 +594,7 @@ const top5=()=>{const k=live[cur],el=$('lb');el.hidden=!k;if(!k)return;const ran
 // Leaderboard beside the title: the last boss killed, then each raider's best parse of the raid. Healers count by healing, everyone else by damage.
 // Each board gets 30 seconds: the top 5 stay for 10, then it scrolls slowly to 10th place, fades out, and the other board starts at its top 5.
 // It waits while someone points at it. Picking a board starts it from the top. With reduced motion it jumps to 6th to 10th halfway, with no scroll or fade.
-let raid=null,rk=0,reel;const WHERE={gloomlurker:'Gloomlurker',ancient:'Ancient of Decay',haunted:'The Haunted',battalion:'Battalion',sylvestris:'Sylvestris',anara:'Anara',minderel:'Minderel',stillwind:'Stillwind',council:'Council',wildking:'Wild King'};
+let raid=null,rk=0,reel,far=0;const WHERE={gloomlurker:'Gloomlurker',ancient:'Ancient of Decay',haunted:'The Haunted',battalion:'Battalion',sylvestris:'Sylvestris',anara:'Anara',minderel:'Minderel',stillwind:'Stillwind',council:'Council',wildking:'Wild King'};
 // Specs with an icon in maps/specs, such as d-Feral.jpg. Any other spec gets its class icon, such as d.jpg.
 const SPEC={d:'Balance Dreamstate Feral Guardian Restoration Warden',h:'BeastMastery Marksmanship Survival',m:'Arcane Fire Frost',p:'Holy Justicar Protection Retribution',x:'Discipline Holy Shadow Smiter',r:'Assassination Combat Subtlety',s:'Elemental Enhancement Restoration',l:'Affliction Demonology Destruction',w:'Arms Champion Fury Gladiator Protection'};
 const specIcon=(c,s)=>{const f=String(s).replace(/ /g,'');return SPEC[c]?`<i role="img" aria-label="${esc(s)}" title="${esc(s)}" style="background-image:url(maps/specs/${c}${f&&SPEC[c].split(' ').includes(f)?'-'+f:''}.jpg)"></i>`:'<span></span>'};
@@ -606,12 +606,14 @@ const ranks=()=>{const ks=Object.entries(raid?.kills||{}).filter(([id])=>B.some(
  el.querySelectorAll('[data-rk]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.rk===rk));
  fit();roll()};
 // Show five rows, and work out how far the list has to move to reach the last one.
-const fit=()=>{const l=$('rkl'),li=l.children,h=li[5]?li[5].offsetTop-li[0].offsetTop:l.offsetHeight;l.parentNode.style.height=h?h+'px':'';l.style.setProperty('--run',h-l.offsetHeight+'px')};
+// The tilt is too small to see. It makes the browser draw the list as one picture that glides in fractions of a pixel. Without it, Firefox moves the icons and text a whole pixel at a time, which looks jumpy.
+const fit=()=>{const l=$('rkl'),li=l.children,h=li[5]?li[5].offsetTop-li[0].offsetTop:l.offsetHeight;l.parentNode.style.height=h?h+'px':'';far=h-l.offsetHeight;reel?.effect.setKeyframes(glidePath())};
 new ResizeObserver(fit).observe($('rkl'));
 const hold=()=>{if(reel)$('ranks').matches(matchMedia('(hover:hover)').matches?':hover,:has(:focus-visible)':':has(:focus-visible)')?reel.pause():reel.play()};
-const roll=()=>{reel?.cancel();const top='none',end='translateY(var(--run))';
- reel=$('rkl').animate(matchMedia('(prefers-reduced-motion:reduce)').matches?[{transform:top,easing:'steps(2,jump-none)'},{transform:end}]
-  :[{opacity:0,transform:top},{opacity:1,transform:top,offset:.015},{opacity:1,transform:top,offset:1/3},{opacity:1,transform:end,offset:.93},{opacity:1,transform:end,offset:.975},{opacity:0,transform:end}],3e4);
+const glidePath=()=>{const at=y=>`translateY(${y}px) perspective(1000px) rotateX(.05deg)`,top=at(0),end=at(far);
+ return matchMedia('(prefers-reduced-motion:reduce)').matches?[{transform:top,easing:'steps(2,jump-none)'},{transform:end}]
+  :[{opacity:0,transform:top},{opacity:1,transform:top,offset:.015},{opacity:1,transform:top,offset:1/3},{opacity:1,transform:end,offset:.93},{opacity:1,transform:end,offset:.975},{opacity:0,transform:end}]};
+const roll=()=>{reel?.cancel();reel=$('rkl').animate(glidePath(),3e4);
  reel.onfinish=()=>{rk=1-rk;ranks()};hold()};
 for(const t of['pointerenter','pointerleave','focusin','focusout'])$('ranks').addEventListener(t,()=>setTimeout(hold));
 $('ranks').addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(b){rk=+b.dataset.rk;ranks()}});
