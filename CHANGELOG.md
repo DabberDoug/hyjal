@@ -6,6 +6,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Added
 
+- A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
 - A leaderboard beside the title, with the last boss killed and the best parses of the raid. Each player has their spec icon.
 - Top DPS on a boss's page after the kill.
