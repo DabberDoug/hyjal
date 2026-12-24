@@ -16,7 +16,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
-- The page is faster. It no longer freezes while it loads, choosing a boss gets you there in a third of the time, and the moving picture at the top takes less work to draw.
+- The page is faster. It no longer freezes while it loads, and the moving picture at the top takes less work to draw.
 - The top of the page is now a painted Hyjal at dusk that moves: the World Tree glows over the Well of Eternity, embers and wisps rise, and fire falls from the sky. It stays still for anyone who has reduced motion turned on, and on devices that can't keep up.
 - A normal refresh now shows the newest version of the page. No more Ctrl+Shift+R.
 - "Your job" shows only your own part of each job, not everyone's.
@@ -25,7 +25,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Anara Chillwind follows our own strat: start at Circle, then move Diamond, Triangle, Moon after each Starfall. Players with Marks go back one symbol. The map now has north at the top.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
 - New forest green and gold look, with each boss in their own banner and their arena behind the page.
-- Choosing a boss glides quickly down to it.
+- Choosing a boss glides slowly down to it.
 - Good Comms sits right under the timeline.
 
 ### Removed
