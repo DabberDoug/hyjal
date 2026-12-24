@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Zb4zhm9aoy3QhWBWd2JumANPktUseCL3r+R9N4kkBlA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-E9gUdm30yjihryhjKX/F5sq7ttxLnX6QH6Mhr/y+arA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -611,7 +611,7 @@ let live={};const tier=n=>n>=100?'#e5cc80':n>=99?'#f08cc0':n>=95?'#ff9a3d':n>=75
 const top5=()=>{const k=live[cur],el=$('lb');el.hidden=!k;if(!k)return pack();const ranked=k.by==='parse';
  el.innerHTML=`<h3>Top DPS</h3><ol>${k.p.map(([n,c,s,p,d],i)=>{const dps=Number(d).toLocaleString('en-US');return`<li><span class="num">${i+1}</span><div><b style="color:${C[c]||'#fff'}">${esc(n)}</b><small class="num">${[s&&esc(s),ranked&&dps+' DPS'].filter(Boolean).join(', ')}</small></div>${ranked?`<b class="pc num" style="color:${tier(p)}">${p==null?'\u2013':esc(p)}</b>`:`<b class="num">${dps}</b>`}</li>`}).join('')}</ol><small>${ranked?'Ranked by parse, from Warcraft Logs.':'Ranked by DPS until Warcraft Logs has parses for this kill.'}</small>`;pack()};
 // Leaderboard beside the title: each raider's best parse of the raid, then the last boss killed. Healers count by healing, everyone else by damage.
-// Each board gets 30 seconds: the top 5 stay for 10, then it scrolls slowly to 10th place, fades out, and the other board starts at its top 5.
+// Each board gets 24 seconds: the top 5 stay for 3.5, then it scrolls slowly to 10th place, fades out, and the other board starts at its top 5.
 // It waits while someone points at it. Picking a board starts it from the top. With reduced motion it jumps to 6th to 10th halfway, with no scroll or fade.
 let raid=null,rk=1,reel,far=0;const WHERE={gloomlurker:'Gloomlurker',ancient:'Ancient of Decay',haunted:'The Haunted',battalion:'Battalion',sylvestris:'Sylvestris',anara:'Anara',minderel:'Minderel',stillwind:'Stillwind',council:'Council',wildking:'Wild King'};
 // Specs with an icon in maps/specs, such as d-Feral.jpg. Any other spec gets its class icon, such as d.jpg.
@@ -629,12 +629,12 @@ const ranks=fade=>{const ks=Object.entries(raid?.kills||{}).filter(([id])=>B.som
 const fit=()=>{const l=$('rkl'),li=l.children,h=li[5]?li[5].offsetTop-li[0].offsetTop:l.offsetHeight;l.parentNode.style.height=h?h+'px':'';far=h-l.offsetHeight;reel?.effect.setKeyframes(glidePath())};
 new ResizeObserver(fit).observe($('rkl'));
 // Only the automatic swap fades in, over FADE milliseconds. A picked board shows at once, and pointing at the board never leaves it half faded in.
-const FADE=450;
+const FADE=450,TURN=24e3;
 const hold=()=>{if(reel)$('ranks').matches(matchMedia('(hover:hover)').matches?':hover,:has(:focus-visible)':':has(:focus-visible)')?(reel.currentTime<FADE&&(reel.currentTime=FADE),reel.pause()):reel.play()};
 const glidePath=()=>{const at=y=>`translateY(${y}px) perspective(1000px) rotateX(.05deg)`,top=at(0),end=at(far);
  return matchMedia('(prefers-reduced-motion:reduce)').matches?[{transform:top,easing:'steps(2,jump-none)'},{transform:end}]
-  :[{opacity:0,transform:top},{opacity:1,transform:top,offset:FADE/3e4},{opacity:1,transform:top,offset:1/3},{opacity:1,transform:end,offset:.93},{opacity:1,transform:end,offset:.975},{opacity:0,transform:end}]};
-const roll=fade=>{reel?.cancel();reel=$('rkl').animate(glidePath(),3e4);if(!fade)reel.currentTime=FADE;
+  :[{opacity:0,transform:top},{opacity:1,transform:top,offset:FADE/TURN},{opacity:1,transform:top,offset:(FADE+3500)/TURN},{opacity:1,transform:end,offset:21900/TURN},{opacity:1,transform:end,offset:23250/TURN},{opacity:0,transform:end}]};
+const roll=fade=>{reel?.cancel();reel=$('rkl').animate(glidePath(),TURN);if(!fade)reel.currentTime=FADE;
  reel.onfinish=()=>{rk=1-rk;ranks(true)};hold()};
 for(const t of['pointerenter','pointerleave','focusin','focusout'])$('ranks').addEventListener(t,()=>setTimeout(hold));
 $('ranks').addEventListener('click',e=>{const b=e.target.closest('[data-rk]');if(b){rk=+b.dataset.rk;ranks()}});
