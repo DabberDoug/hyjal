@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hfHj0WwuFLTVPz0bthHWVsVg/BpFRJOAKKp1qUpIOqQ='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Gl0+PfSLcbX+ayuA637maBh1wBgH3e9OjV+bI6NPECc='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#38324e"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -23,7 +23,7 @@ code,pre,textarea,.num{font-variant-numeric:slashed-zero tabular-nums;font-featu
 code,pre,textarea{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:15px;font-weight:500}
 [hidden]{display:none!important}
 .bar{display:flex;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:14px;position:relative;z-index:2}.bar svg{display:block;width:52px;height:auto}
-.me{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-weight:700;font-size:1.25rem;margin-top:10px}.me label{white-space:nowrap}.me select{flex:0 1 260px;min-height:52px;font-size:18px;font-weight:700;background:var(--text);color:var(--bg);box-shadow:0 10px 26px var(--shade)}::placeholder{color:var(--muted);opacity:1}.view>h2+p,.sec>h2+p{margin-top:.6rem}
+.me{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-weight:700;font-size:1.25rem;margin-top:10px}#whol{white-space:nowrap}::placeholder{color:var(--muted);opacity:1}.view>h2+p,.sec>h2+p{margin-top:.6rem}
 /* hero */
 .hero{position:relative;overflow:hidden;margin-top:-72px;padding-top:72px}.art{position:absolute;inset:0;width:100%;height:100%}
 .intro{position:relative;padding-top:8px;display:grid;gap:10px}.count{font-size:1.25rem;font-weight:700}
@@ -41,12 +41,10 @@ code,pre,textarea{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;fo
 blockquote p{padding-left:1.35em}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.facts>div{flex:1 1 130px;background:var(--up);padding:12px 18px}.facts dd{font-weight:700;font-size:1.1rem;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
 .pips{display:flex;gap:4px}.pips i{width:13px;height:13px;border-radius:4px;background:var(--up2)}.pips .on{background:var(--accent)}
-/* character menu. Plain menus keep light text on dark; browsers that allow it get the full styling. */
-#who option{background-color:var(--up);color:var(--text);font-weight:600}
-@supports (appearance:base-select){#who,#who::picker(select){appearance:base-select}#who{display:inline-flex;align-items:center;justify-content:space-between}
-#who::picker(select){margin-top:8px;padding:6px;border:0;border-radius:18px;background:var(--up);color:var(--text);box-shadow:0 0 0 1px var(--edge),0 22px 50px hsl(253 50% 8%/.6);max-height:min(60svh,460px)}
-#who option{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:12px;background:none;font-size:17px}
-#who option:checked{background:var(--up2)}#who option:hover,#who option:focus-visible{background:var(--accent);color:var(--bg);outline:0}}
+/* character menu, drawn by the page so it looks the same in every browser */
+#who{flex:0 1 280px;justify-content:space-between;gap:12px;min-height:52px;padding:0 18px;border-radius:14px;font-size:18px;font-weight:700;background:var(--well);color:var(--text);box-shadow:inset 0 0 0 2px var(--accent),0 10px 26px var(--shade)}#who svg{flex:none;width:16px;height:16px;transition:transform .2s var(--ease)}#who[aria-expanded=true] svg{transform:rotate(180deg)}#whot{overflow:hidden;text-overflow:ellipsis}
+#wholist{position:fixed;z-index:6;overflow-y:auto;overscroll-behavior:contain;padding:6px;border-radius:16px;background:var(--well);box-shadow:inset 0 0 0 1px var(--edge),0 22px 50px hsl(253 50% 8%/.6);outline:0;scrollbar-width:thin;scrollbar-color:hsl(253 30% 55%) transparent}
+#wholist li{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px;border-radius:10px;font-size:17px;font-weight:650;color:var(--c);cursor:pointer}#wholist [aria-selected=true]{background:var(--up)}#wholist [aria-selected=true]::after{content:"\2713"}#wholist .on{background:var(--accent);color:var(--bg)}
 /* boss page */
 .view{padding-block:36px 64px}.new{animation:in .45s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.top p{margin-top:8px}.acts{display:flex;flex-wrap:wrap;gap:8px}
@@ -102,11 +100,12 @@ footer{padding-block:8px 32px;color:var(--muted);font-size:15px;font-weight:500}
 <path fill="hsl(253 27% 37.7%)" d="M0 520Q160 470 300 500T600 440 840 400 1040 340Q1160 310 1400 360V640H0z"/><path fill="hsl(253 26% 42.0%)" d="M600 440Q720 430 840 400T1040 340Q1160 310 1260 332Q1120 340 1020 390T760 460z"/>
 <path fill="hsl(253 29% 31.2%)" d="M0 580Q200 530 420 560T900 510 1400 470V640H0z"/>
 <g fill="hsl(253 31% 26.2%)" id="pines"></g><path fill="hsl(253 22% 25%)" d="M0 626Q400 596 760 618T1400 600V640H0z"/></svg>
-<div class="in"><div class="intro"><h1>Hyjal Summit</h1><p>Thursday, December 24, 7 PM server<br><span id="loc">5 PM PST, 8 PM EST</span></p><p class="count num" id="count"></p><div class="me" id="me"><label for="who">I’m playing</label><select id="who"></select></div></div><nav class="trail" id="trail" aria-label="Bosses"></nav></div></div>
+<div class="in"><div class="intro"><h1>Hyjal Summit</h1><p>Thursday, December 24, 7 PM server<br><span id="loc">5 PM PST, 8 PM EST</span></p><p class="count num" id="count"></p><div class="me" id="me"><span id="whol">I’m playing</span><button type="button" id="who" aria-haspopup="listbox" aria-expanded="false" aria-controls="wholist" aria-labelledby="whol whot"><span id="whot">Pick yourself</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5L8 10.5L13 5.5"/></svg></button></div></div><nav class="trail" id="trail" aria-label="Bosses"></nav></div></div>
 <section class="view" id="stage"></section></div>
 <section class="view in" id="v-night" hidden><h2 id="nh">My night</h2><p id="np" class="muted"></p><div class="night" id="jobs"></div></section>
 <section class="view in" id="v-raid" hidden><h2>The raid</h2><p id="rp" class="muted"></p><div class="board" id="board"></div></section></main>
 <footer class="in"><p>Strategy, numbers and timers come from <a href="https://wowfguides.com/hyjal-summit/">WoWF Guides</a> and <a href="https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar">Method</a>, read December 24, 2026. Loot lists and map backgrounds are from Method, with their icons removed. Timers are approximate. After the raid, check your pulls on <a href="https://forever.warcraftlogs.com/">Warcraft Logs</a>. Fan-made, not affiliated with Blizzard.</p></footer>
+<ul id="wholist" role="listbox" tabindex="-1" aria-labelledby="whol" hidden></ul>
 <nav class="tabbar" aria-label="Sections"><a id="t-bosses" href="#bosses">Bosses</a><a id="t-night" href="#night">My night</a><a id="t-raid" href="#raid">Roster</a></nav>
 <script>
 {
@@ -547,9 +546,11 @@ const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur]
  <div class="sec card"><h3>Every ability, most urgent first</h3><ul class="abil">${g.a.map(([n,u,w,d])=>`<li><div><b>${esc(n)}</b><small>${esc(u)}</small></div><p>${rich(w)}</p><p>${rich(d)}</p></li>`).join('')}</ul></div>
  ${b.c?`<div class="sec card"><h3>Where the guides disagree</h3><p>${rich(b.c)}</p></div>`:''}
  <details class="sec card"${lootOpen?' open':''}><summary>Loot, ${LOOT[cur].length} items</summary><ul class="loot">${LOOT[cur].map(([n,t])=>`<li>${esc(tidy(n))}<small>${esc(t)}</small></li>`).join('')}</ul></details></div>`};
+let act=null;
 const night=()=>{const ok=who&&(full(who)||!custom);$('nh').textContent=ok?nm(who)+'\u2019s night':'My night';$('np').textContent=ok?'Every job with your name on it, boss by boss.':'Pick your character here to see every job you have tonight.';
  $('jobs').innerHTML=ok?B.map(b=>`<a class="card" href="#${b.id}"><h3>${b.n}</h3>${jobs(b,who)}</a>`).join(''):''};
-const picks=()=>{$('who').innerHTML='<option value="">Pick yourself</option>'+keys.filter(k=>!custom||full(k)).map(k=>`<option value="${k}"${k===who?' selected':''}>${esc(nm(k))}</option>`).join('')};
+const picks=()=>{$('whot').textContent=who&&(full(who)||!custom)?nm(who):'Pick yourself';
+ $('wholist').innerHTML=['',...keys.filter(k=>!custom||full(k))].map(k=>`<li role="option" id="o-${k}" data-k="${k}" aria-selected="${k===who}"${k===act?' class="on"':''} style="--c:${k?col(k):'var(--text)'}">${k?esc(nm(k)):'Pick yourself'}</li>`).join('')};
 const board=()=>{const q=r=>keys.filter(k=>SEAT[k][1]===r&&(full(k)||!custom)).length,T=q('T'),H=q('H'),D=q('M')+q('R');
  $('rp').textContent=`${T+H+D} players: ${T} tank${T===1?'':'s'}, ${H} healer${H===1?'':'s'}, ${D} DPS.`+(edit?' Only you and your editors can change names.':'');
  $('board').innerHTML=[1,2,3,4].map(g=>`<section class="card"><h3>Group ${g}</h3>${keys.filter(k=>S[k].g===g).map(k=>`<div class="slot"${edit?'':` style="color:${col(k)}"`}>${edit?`<label for="n-${k}">${SEAT[k][4]}</label><input id="n-${k}" data-k="${k}" maxlength="24" autocomplete="off" placeholder="Open" value="${esc(S[k].n||'')}" style="color:${col(k)}">`:`${full(k)?`<small>${SEAT[k][4]}</small>`:''}${esc(nm(k))}`}</div>`).join('')}</section>`).join('')+(bench.length?`<section class="card"><h3>Bench</h3>${bench.map(p=>`<div class="slot" style="color:${C[p.c]||'#fff'}">${esc(p.n)}</div>`).join('')}</section>`:'')};
@@ -563,7 +564,23 @@ const route=jump=>{const h=location.hash.slice(1),v=h==='night'||h==='raid'?h:'b
  if(jump)isB?$('stage').scrollIntoView({block:'start'}):scrollTo(0,0)};
 // ---------- Copying ----------
 const copy=async(t,b,back)=>{try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1600)}catch{back()}};
-$('who').addEventListener('change',e=>{who=e.target.value;store.set('hyjal-who',who);stage();night();if(!$('v-raid').hidden)location.hash='night'});
+const pick=k=>{who=k;store.set('hyjal-who',who);shut();picks();stage();night();if(!$('v-raid').hidden)location.hash='night'};
+const mark=(k,move)=>{act=k;for(const o of $('wholist').children){const on=o.dataset.k===k;o.classList.toggle('on',on);if(on){$('wholist').setAttribute('aria-activedescendant',o.id);if(move)o.scrollIntoView({block:'nearest'})}}};
+const shut=(focus=true)=>{if($('wholist').hidden)return;$('wholist').hidden=true;act=null;$('who').setAttribute('aria-expanded','false');if(focus)$('who').focus({preventScroll:true})};
+const open=()=>{const l=$('wholist'),r=$('who').getBoundingClientRect(),below=innerHeight-r.bottom-24,up=below<240&&r.top>below;picks();l.hidden=false;
+ l.style.cssText=`left:${r.left}px;width:${r.width}px;max-height:${Math.min(470,up?r.top-24:below)}px;${up?`bottom:${innerHeight-r.top+8}px`:`top:${r.bottom+8}px`}`;
+ $('who').setAttribute('aria-expanded','true');l.focus({preventScroll:true});mark(who,true)};
+$('who').addEventListener('click',()=>$('wholist').hidden?open():shut());
+$('who').addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open()}});
+$('wholist').addEventListener('click',e=>{const o=e.target.closest('li');if(o)pick(o.dataset.k)});
+$('wholist').addEventListener('pointermove',e=>{const o=e.target.closest('li');if((e.movementX||e.movementY)&&o&&o.dataset.k!==act)mark(o.dataset.k)});
+let typed='',typedAt=0;
+$('wholist').addEventListener('keydown',e=>{const l=[...e.currentTarget.children],i=l.findIndex(o=>o.dataset.k===act),to=n=>mark(l[Math.max(0,Math.min(l.length-1,n))].dataset.k,true),k=e.key;
+ if(k==='Tab')return shut();if(k==='Escape')shut();else if(k==='Enter'||k===' ')pick(act??who);else if(k==='ArrowDown')to(i+1);else if(k==='ArrowUp')to(i-1);else if(k==='Home')to(0);else if(k==='End')to(l.length-1);
+ else if(k.length===1&&!e.ctrlKey&&!e.metaKey){if(Date.now()-typedAt>800)typed='';typedAt=Date.now();typed+=k.toLowerCase();const n=l.findIndex(o=>o.textContent.toLowerCase().startsWith(typed));if(n>=0)to(n)}else return;
+ e.preventDefault()});
+addEventListener('pointerdown',e=>{if(!e.target.closest('#wholist,#who'))shut(false)});
+addEventListener('scroll',()=>shut(false),{passive:true});addEventListener('resize',()=>shut(false));addEventListener('hashchange',()=>shut(false));
 $('stage').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
  if(t.dataset.view){view=+t.dataset.view;stage();$('stage').querySelector(`[data-view="${view}"]`).focus();return}
  if(t.dataset.go){location.hash=t.dataset.go;return}
