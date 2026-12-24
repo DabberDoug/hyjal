@@ -104,6 +104,8 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 #stage .top::after{background:linear-gradient(to top,hsl(168 50% 5%/.94),hsl(168 50% 5%/.55) 45%,transparent 80%);box-shadow:inset 0 0 0 1px var(--edge);border-radius:inherit}
 #stage .top p{color:var(--text)}#stage .top button{box-shadow:0 6px 16px var(--shade)}
 .view>h2,.view>p,footer{text-shadow:0 1px 4px hsl(170 60% 4%)}
+/* Soft shade that travels with the text, so snowcaps never wash it out at any width. */
+.intro::before{content:"";position:absolute;inset:-70px auto -60px -160px;width:min(760px,calc(100% + 320px));background:radial-gradient(closest-side,hsl(185 55% 8%/.78),hsl(185 55% 8%/.7) 45%,hsl(185 55% 8%/.3) 75%,transparent);pointer-events:none}.intro>*{position:relative}
 .intro{text-shadow:0 1px 4px hsl(170 60% 4%/.8)}#who{text-shadow:none}@media(max-width:900px){.art{filter:brightness(.62)}}
 </style></head><body>
 <main><div id="v-bosses"><div class="hero"><svg class="art" viewBox="0 0 1400 640" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs>
