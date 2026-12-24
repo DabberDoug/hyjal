@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-G+LOx3ZsS+8P8Tpe6zup3J/KWVtDVwE4jjM2n1spFSU='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kO3ftu36b3j87bo219fNh/cuHl8ny/xL3hQyfUvBOBg='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -310,12 +310,13 @@ k:'Brambles kill after 25 seconds. A set lands right before Dreamless Waking: br
 t:[['Spider form','random','stack within 10 yd, break cocoons'],['Lizard form','random','spread 5 yd, stay 10 yd from tank'],['Raven form','random','swap tanks, remove fear'],['Dreamfall','85%','raid damage to the end'],['Wild Spirits','65%','one every 8 sec'],['Wild Form','45%','pools every 10 sec, one early fear']],h:1,
 k:'A spirit on you: kite it through the boss and keep walking. Lizard slam: run 15 yards from where he lands. Wild Form: step out of green pools at once, because they heal him. Engineers save sappers for a Spider form after 65%.'}
 ];
-// The written guide for each boss. s: how the fight goes. q: calls to say out loud. a: abilities, most urgent first,
+// The written guide for each boss. s: how the fight goes. q: calls a raider says about themselves, not raid leader calls. a: abilities, most urgent first,
 // as [name, how urgent, what it does, what to do]. f: Method's kill time and difficulty out of 5.
+const COMMS_NOTE='Anytime it says \u201Cme\u201D, replace that with your character name.';
 const GUIDE={
 bandalar:{f:['3 to 4 minutes',2],
 s:['Cas pulls him to the east side and faces him away. Melee stand behind him. Ranged and healers spread out across the west side before the first cast.','At 0:20 he grows 7 Treants, about 30,000 health each. Stay on the boss until dwreckdya has dragged them onto his back, then kill them there.','At 0:49 five players are rooted. Three seconds later three players are marked. Free the marked players first, so they can run to the star or the circle before they explode.','That loop repeats every 61 seconds until he dies. He has no enrage, so slow and clean wins.'],
-q:['Roots on me!','Treant on me!'],qn:'Anytime it says \u201Cme\u201D, replace that with your character name.',
+q:['Roots on me!','Treant on me!'],
 a:[["Heaven's Wrath",'Can kill you','Marks 3 players. Each one explodes for about 2,200 on everyone within 10 yards, and two blasts together can kill.','Run to the star or the circle, whichever is closer. Stay 10 yards from everyone, including the other marked players.'],
 ['Wild Slash','Can kill you','A 15 yard cone in front of him for about 4,000, roughly every 20 seconds.','Only the tank stands in front. Tank: use a cooldown if you are under about 5,000 health.'],
 ['Entangling Roots','Dispel fast','Roots 5 players for 9 seconds. Magic.','Every priest and paladin dispels right away. A rooted player cannot run out of Heaven\'s Wrath.'],
@@ -323,7 +324,7 @@ a:[["Heaven's Wrath",'Can kill you','Marks 3 players. Each one explodes for abou
 ['Thorns Aura','Heal through it','About 70 Nature damage back for every melee hit, all fight.','The biggest damage in the fight. Low melee should hit Treants for a while.']]},
 ancient:{f:['3 to 4 minutes',3],
 s:['Pull him where he stands, at the edge, and face him away. The raid stacks behind him.','Mycosis starts early and never stops. Sick players walk to the left side, call, and get cleansed there.','At 0:29, then every 51 seconds, his hands go up for Putrefaction. The raid walks right as one group until the last mushroom bursts.','He runs back to the tank on clean ground. Spread out a little so the next sick players can get out.','When the left side is full of mushrooms, shift him further right and keep the same two directions.'],
-q:['Hands up. Walk right, together.','I am on the left. Cleanse me.'],
+q:['I am on the left. Cleanse me!','Breath on me! Taunt!'],
 a:[['Mycosis','Can wipe the raid','A disease for about 180 damage every second. Curing it drops a mushroom patch that stays all fight.','Walk left first, then call. Stepping on a patch gives it to you again.'],
 ['Putrefaction','Move now','An 8 second channel. Mushrooms grow under everyone and burst 5 seconds later for about 2,000.','Walk right with the group. Slow and tight beats fast and scattered.'],
 ['Rotting Breath','Swap tanks','A cone in front. Each stack cuts healing on the tank by 25%.','The other tank taunts after every breath. Nobody else in front.'],
@@ -331,7 +332,7 @@ a:[['Mycosis','Can wipe the raid','A disease for about 180 damage every second. 
 ['Putrid Strike','Heal the tank','About 3,300 on the tank every 13 seconds.','Keep the tank topped off, most of all with breath stacks up.']]},
 gloomlurker:{f:['About 3 minutes',1],
 s:['Place the 8 world markers in a ring, then tank him in the middle of it.','A Foglurker arrives early. dwreckdya picks it up and holds it beside the boss all fight.','From about 0:30, a Horror appears somewhere in the mist every 44 seconds. Ranged find it and call the nearest marker.','Two healers and all DPS go to the Horror. Two healers and both tanks stay with the boss.','Kill the Horror, come back to the middle, and get ready for the next one.'],
-q:['Horror at Star. Everyone to Star.','Dragging him to Square.'],
+q:['Horror by me, at Star!','Mournful Blow on me! Taunt!'],
 a:[['Writhing Agony','Can wipe the raid','The Horror hurts the whole raid every 2 to 3 seconds until it dies.','Find it fast. It never moves, and it does not need a tank.'],
 ['Renewing Fog','Drag him away','A Horror within 30 yards of the boss heals about 5,600 a second.','The tank moves the boss to the far side of the ring.'],
 ['Mournful Blow','Swap tanks','Knocks the tank back up to 40 yards. Method says it also wipes threat.','The other tank taunts at once.'],
@@ -339,7 +340,7 @@ a:[['Writhing Agony','Can wipe the raid','The Horror hurts the whole raid every 
 ['Unnerving Mist','Good to know','You cannot see anything more than 23 yards away.','Use the markers to find your way back.']]},
 gharalis:{f:['2 to 4 minutes',2],
 s:['Swim for the 4 Pearls of Elune around the platform. The boss walks to the middle once you have all of them.','Tank him along the edge of the water so everyone can wash off Miasma quickly.','Swap tanks on every bite, and keep moving clockwise away from the acid.','Under 10%, bring him to the middle. When he drops, Kathris comes out there for about 30 seconds.','Use every cooldown on her. At 40% she runs and you win. If she gets back inside, he returns at full health, taking 20% more damage, and you do it again.'],
-q:['Miasma, in the water and straight out.','Kathris is out. Everything on her.'],
+q:['Miasma on me! Going to the water.','Bite on me! Taunt!'],
 a:[['Vicious Bite','Swap tanks','Up to 10,000 physical before armor, then a 20 second bleed.','The other tank taunts at once. Keep a healer on the bleeding tank.'],
 ['Reeking Miasma','Move now','Hits 3 players and anyone near them, and slows. It stays until washed off.','Step into the water. If it is on the tank, the other tank taunts first.'],
 ['Boiling Scream','Heal through it','About 600 to 1,200 to everyone, then more every 2 seconds for 30 seconds. It also boils the water.','Be out of the water before it goes off: boiling water does about 2,000 every half second.'],
@@ -347,7 +348,7 @@ a:[['Vicious Bite','Swap tanks','Up to 10,000 physical before armor, then a 20 s
 ['Underdusk Frenzy','Can kill you','Packs of fish that guard the Pearls before the pull. They one-shot tanks.','Swim around them. Mind Soothe or Soothe Animal helps.']]},
 haunted:{f:['3 to 4 minutes',4],
 s:['She starts at 40% health. Tank her in the middle, with melee at max range behind her.','Until 30%: kick every Shriek, remove every curse, swap tanks after each Shrouding Bolt.','At 30%, five players get Soul Rip. They run to the right spot, and a ghost rises from each one.','Stun the ghosts closest to her, then Holy Wrath the pack and kill them all. A healing cooldown covers the Haunt right after.','At 20% it is 8 ghosts at the middle spot. At 10% it is 10 at the left spot, or you burn her instead.'],
-q:['Team A, your kick.','Soul Rip, go right. Stuns ready.'],
+q:['Curse on me! Decurse me!','Soul Rip on me! Running out.','Bolt on me! Taunt!'],
 a:[['Shriek','Kick it','A 2 second cast. If it lands: about 3,000 to everyone and no casting for 6 seconds.','Teams A and B take turns. Backups cover a miss.'],
 ['Fragmented Souls','Can wipe the raid','Each ghost that reaches her, or is alive after 30 seconds, blows up and leaves a stacking debuff on the raid.','Kill the closest first. Stuns work. Slows and roots do not.'],
 ['Tortured Mind','Decurse fast','A curse on 5 to 7 players. After 12 seconds they are mind controlled.','Mages and druids remove it before anything else.'],
@@ -357,7 +358,7 @@ a:[['Shriek','Kick it','A 2 second cast. If it lands: about 3,000 to everyone an
 ['Soul Vigor','Gets worse','Each ghost adds 2% to her damage for the rest of the fight.','Expect the hardest healing after the 20% wave.']]},
 battalion:{f:['4 to 5 minutes',2],
 s:['Three bosses take turns: Vaelorian, Basaltus, Astraea. Tank all of them just inside the west gap.','Each new boss joins when the last one is near 50%. The free tank grabs the new one, and everyone else stays on the old one until it leaves near 40%.','Vaelorian: walk the fire north, dispel Fel Kindling, spread out for Metamorphosis.','Basaltus: never stand where he is facing, and remove his curse at once.','Astraea: take Arcane Bloom away from people and break her shield as fast as you can.','Then all three come back in the same order with the health they had left. Finish each one before the next.'],
-q:['New boss is up. Stay on the old one.','Meta is ending. Taunt.'],
+q:['Bloom on me! Moving out.','I am clear. Dispel me!','Brand on me! Taunt!'],
 a:[['Boulder Toss','Can kill you','A boulder rolls the way Basaltus faces for about 1,900 to everyone in its path.','Never stand in front of him or in a line.'],
 ['Metamorphosis','Taunt when it ends','Up to 10 seconds of missiles, about 1,400 within 10 yards of each target. Then his threat resets.','Spread 10 yards. A tank taunts the moment he changes back.'],
 ['Arcane Bloom','Move now','A 5 second mark. It explodes when it ends or is dispelled: about 3,000.','Walk away from everyone, then get dispelled.'],
@@ -368,7 +369,7 @@ a:[['Boulder Toss','Can kill you','A boulder rolls the way Basaltus faces for ab
 ['Phasic Rend','Watch the stacks','Damage on Astraea\'s tank. When it falls off, the whole raid takes damage.','It usually stops at two stacks, so a swap is rarely needed.']]},
 sylvestris:{f:['5 to 6 minutes',2],
 s:['She and Stormwraith share one health pool. Ranged and healers spread through the whole room and stay that way all fight.','100 to 80%: fight Sylvestris, with her tank\'s back to the pillar.','80 to 60%: she takes 99% less damage, so everyone switches to Stormwraith.','60% to the end: she rides him. One tank on each, everyone on Stormwraith, and cleaves hit both.'],
-q:['Charged Shot. Taunt now.','Ruination. Decurse everyone.'],
+q:['Ruination on me! Decurse me!','Charged Shot on me! Taunt!'],
 a:[['Ruination','Can kill you','A curse on 5 to 8 players. After 10 to 15 seconds it does up to 10,000.','Mages and druids remove it at once. Spread out so you can reach everybody.'],
 ['Charged Shot','Swap tanks','A 4 second cast, 8,000 to 9,000 before armor. It knocks the tank back and wipes their threat.','The other tank taunts during the cast.'],
 ['Rain of Arrows','Move now','About 2,000 every second in one spot for 20 seconds.','Step out, but not into another player.'],
@@ -378,7 +379,7 @@ a:[['Ruination','Can kill you','A curse on 5 to 8 players. After 10 to 15 second
 ['Lightning Aura','Heal through it','About 190 Nature every 2.5 seconds within 10 yards of him, after 60%.','Melee need steady healing.']]},
 anara:{f:['2 to 3 minutes',3],
 s:['Start to the right of the bridge, just outside the ring, with the raid in a loose stack behind her.','Lunar phase: marked players go back toward the bridge, and the raid goes clockwise after each Starfall. Never mix the two.','About 1:03 she jumps to the middle for Lunar Cascade: three knockbacks. Stand on the side where you want to land.','Umbral phase: drop the new marks next to the old stars, in a line, so the black holes swallow them.','About 2:20 is Singularity. Many raids kill her before it.'],
-q:['Starfall is ending. Step clockwise.','Marks to the bridge. No early dispels.'],
+q:['Mark on me! Moving out.','I am in my spot. Dispel me!','Fire on me! Taunt!'],
 a:[['Singularity','Can wipe the raid','For 15 seconds she pulls everyone to the middle. Touching it kills you.','Get as far away as you can. All healers use cooldowns.'],
 ['Starfall','Can kill you','When the cast ends, a star locks on to where each player stands and lands 3 seconds later.','Take a few steps clockwise with everyone else as the cast ends.'],
 ['Lunar and Umbral Fire','Swap tanks','Magic on the tank. It bursts into the raid every 4 seconds, and hits everyone near the tank when dispelled.','Other tank taunts. Run to the far side of the ring, then get dispelled within 4 seconds.'],
@@ -387,7 +388,7 @@ a:[['Singularity','Can wipe the raid','For 15 seconds she pulls everyone to the 
 ['Lunar Cascade','Heal through it','Three hits, and each one knocks you straight back from her.','Stand where you want to land. You can also hide under the bridge.']]},
 minderel:{f:['6 to 7 minutes',3],
 s:['Healers start on Ala\'ro, the friendly bear, right from the pull. Healing him to full is what starts the real boss.','Bring Sylandris to half. She casts Lunar Rage, so everyone moves to Aelandra. At her Lunar Rage, go back and finish Sylandris.','Adds never stop. Kill Claws first, then Talons, then everything else.','When Ala\'ro is full, Elder Minderel joins. One tank takes him and the other takes all the adds.','Under 20%, Fear and Polymorph the adds and put everything into Minderel.'],
-q:['Claw on the right. Slow it, kill it.','Lunar Rage. Switch sisters.'],
+q:['Claw on me! Slow it!','Enfeeble on me! Decurse me!','Faerie Fire on me! Taunt!'],
 a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches, tanks included.','Seaweed kites it. Everyone else kills it. Melee: do not pull threat.'],
 ['Lunar Rage','Move now','At half health each Huntress hurts everyone near her for 15 seconds, about 2,000 a second.','Run out, tanks too, and attack the other one.'],
 ['Enfeeble','Decurse fast','Part of Prismatic Affliction. A curse for about 3,700 after 10 seconds.','Mages and druids remove it at once.'],
@@ -399,7 +400,7 @@ a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches
 ['Lucent Beam','Step out','The spot it hits bursts 3 seconds later for about 1,600.','Move off the spot. Tanks shift the Huntress a little.']]},
 stillwind:{f:['3 to 4 minutes',4],
 s:['He switches between fire and frost about every 45 seconds. Fire comes first.','Fire: a loose circle around him with nobody in front. Step sideways out of each Multi-Shot.','Frost, at 0:46: step off your trap, then get ready for the wind at 1:00 and 1:29.','Wind: walk toward the bird. About 7 seconds later comes the push that can throw you off the ridge.','Save cooldowns for 15%, when he enrages. He must die before 4:30.'],
-q:['Bird is up. Walk to it.','Trap under you. Step off.'],
+q:['Multi-Shot on me! Moving sideways.','Pierce Armor on me! Taunt!'],
 a:[['Howling Wind','Can kill you','A light push, then a very hard one about 7 seconds later. Falling off the ridge is death.','Stay near the middle with open ground behind you. An ice patch slows the push.'],
 ['Berserk','Wipes the raid','At about 4:30.','Kill him first. Save cooldowns for the last 15%.'],
 ['Pierce Armor','Swap tanks','75% less armor for 15 seconds. The tank can dodge, parry or block it.','The other tank taunts. Also swap at 2 frost stacks.'],
@@ -410,7 +411,7 @@ a:[['Howling Wind','Can kill you','A light push, then a very hard one about 7 se
 ['Biting Chill','Heal through it','133 Frost every 3 seconds on everyone, all fight.','Steady raid healing.']]},
 council:{f:['5 to 6 minutes',4],
 s:['The four druids share one health pool, so damage on any of them counts.','dwreckdya takes Sendariel south. Cas and doug hold Baelin and Mave side by side in the north. The tank warlock holds Starsong alone from range.','North kicks every Tranquility and cleaves. South controls the Treants and walks out of Hurricane.','Baelin turns into a bear for 30 seconds, roars, and is then stunned for 10 seconds. That stun is your burn window.','Everything ramps up over time, so a clean five minutes matters more than a fast start.'],
-q:['Tranquility. Kick it.','Barkskin on Baelin. Swap to Mave.'],
+q:['Kick missed! Next kick!','Swarm on me! Cure me!','Treant on me!'],
 a:[['Tranquility','Can wipe the raid','Mave, a 1.5 second cast. A full one heals all four for about 350,000.','Kick every one. The order is under Control and dispels.'],
 ['Maul','Can kill the tank','In bear form Baelin hits for about 10,000 before armor every 6 seconds.','Cas uses cooldowns for bear form. Healers keep Cas full.'],
 ['Force of Nature','Pick up','Sendariel plants a green circle, and Treants pour out 5 seconds later.','dwreckdya drops Consecration on the circle. Frost Trap and frost spells hold them.'],
@@ -423,7 +424,7 @@ a:[['Tranquility','Can wipe the raid','Mave, a 1.5 second cast. A full one heals
 ['Empowering Roar','Gets worse','All four druids deal 5 to 10% more damage, and it stacks.','A pillar between Baelin and the others can block it.']]},
 nythus:{f:['4 to 5 minutes',3],
 s:['He never moves. One tank stands south, and everyone else stacks tight on the north side.','Seaweed and Nachojr stand far out in the middle, apart from each other, to soak the lightning.','At 0:30 Brambles root 5 players. Everybody breaks them.','At 0:51 he starts the Dream: 30 seconds of haste and huge mana regeneration, but you take 15% more damage.','At about 1:26 he is stunned for 10 seconds and takes double damage. Break the Brambles, then use everything.','The fight ends at 10% health.'],
-q:['Brambles. Break them now.','He is stunned. Use everything.'],
+q:['Brambles on me! Break me out!','Breath on me! Taunt!'],
 a:[['Crushing Brambles','Can kill you','Roots 5 players for about 1,600 every 1.5 seconds. After 25 seconds it kills them.','Everyone breaks them, and you can hit your own. A stun resets the timer.'],
 ['Breath of Decay','Swap tanks','About 3,700 Nature in a 40 yard cone, then 60% more Nature damage taken for 30 seconds.','Run to the south side first, then taunt. Nobody else in front.'],
 ['Emerald Lightning','Stay apart','Hits the player furthest away and jumps to anyone within 12 yards.','Only the two bait players should ever be hit.'],
@@ -432,7 +433,7 @@ a:[['Crushing Brambles','Can kill you','Roots 5 players for about 1,600 every 1.
 ['Rootbound Agony','Heal through it','140 to 250 Nature on everyone every 2 seconds, all fight.','Steady raid healing.']]},
 wildking:{f:['4 to 5 minutes',4],
 s:['Cas drags him to the middle while he casts Cosmic Wrath.','Every 40 seconds or so he takes a beast form for 30 seconds: Spider, Lizard or Raven, in random order.','85%: Dreamfall starts and hurts everyone until the end.','65%: a Wild Spirit appears every 8 seconds and hunts one player. Kill it or kite it through the boss.','45%: Wild Form. Most abilities at once, plus green pools that heal him. Hold the Lizard positions and keep moving.'],
-q:['Spider. Stack up.','Lizard. Spread out.','Pool. Get out, it heals him.'],
+q:['Spirit on me! Kiting it.','Cocoon on me! Break me out!','Poison on me! Cure me!'],
 a:[['Wild Spirit','Can kill you','Follows one player. If it reaches you, about 3,400 to everyone within 10 yards.','Kite it through the boss and keep walking. Ranged kill it.'],
 ['Assimilation','Move now','Green pools in Wild Form. About 1,700 a hit, and it heals him.','Step out at once.'],
 ['Savage Slam','Move now','Lizard. He leaps to a player, then 3 seconds later hits everyone within 15 yards and stuns for 4 seconds.','Run 15 yards from where he lands. Melee do not chase.'],
@@ -584,7 +585,7 @@ const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur]
  <div class="two"><div class="stack"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${cur}.webp"${mp.img?` transform="${mp.img}"`:''} width="640" height="360" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V400H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
  <div class="key">${[['T','Tank'],['H','Healer'],['M','DPS']].map(([k,t])=>`<span><svg viewBox="-15 -15 30 30" aria-hidden="true">${icon(k,0,0)}</svg>${t}</span>`).join('')}<span><svg viewBox="-13 -13 26 26" aria-hidden="true"><path d="M0-11L11 0L0 11L-11 0z" fill="#fff"/></svg>Enemy</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="hsl(253 100% 70%)" stroke="#fff" stroke-width="2"/></svg>Marked spot</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="url(#ht)"/></svg>Danger</span></div><small>Not to scale. Background from <a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[cur]}">Method\u2019s guide</a>.</small></div>
  <div class="card steps-card"><h3>How the fight goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div></div>
- <div class="stack"><div class="card">${timeline(b)}</div><div class="card say"><h3>Good Comms</h3>${g.qn?`<small class="qn">* ${esc(g.qn)}</small>`:''}<blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div></div>
+ <div class="stack"><div class="card">${timeline(b)}</div><div class="card say"><h3>Good Comms</h3><small class="qn">${esc(COMMS_NOTE)}</small><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div></div>
  <div class="sec roles">${Object.keys(R).map(r=>{const q=b.j.filter(q=>q[0]===r);return q.length?`<section class="card"><h3>${R[r]}</h3><dl>${q.map(q=>{const w=gap(q);return`<div><dt>${rich(q[1])}</dt><dd>${rich(q[2])}${w?`<p class="gap">${esc(w)}</p>`:''}</dd></div>`}).join('')}</dl></section>`:''}).join('')}</div>
  <div class="sec card"><h3>Every ability, most urgent first</h3><ul class="abil">${g.a.map(([n,u,w,d])=>`<li><div><b>${esc(n)}</b><small>${esc(u)}</small></div><p>${rich(w)}</p><p>${rich(d)}</p></li>`).join('')}</ul></div>
 
