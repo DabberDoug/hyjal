@@ -18,6 +18,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The raid now plans for one Holy Paladin and one Resto Druid, instead of two Resto Druids. Decurses, cures, dispels and the Pearls of Elune swim are shared out to match.
 - Picking Whole raid or Last boss on the leaderboard now shows it right away. Only the automatic swap fades.
 - Your job now comes first on every boss, right under the boss's picture, in large text and your class color. What matters most comes next.
 - If you haven't picked a character, you can pick one right there on the boss.
