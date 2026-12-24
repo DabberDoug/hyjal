@@ -18,6 +18,11 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- Your job now comes first on every boss, right under the boss's picture, in large text and your class color. What matters most comes next.
+- If you haven't picked a character, you can pick one right there on the boss.
+- The cards on a boss's page and on My night fit together with no big gaps, at any screen size.
+- Your name is highlighted more quietly in the raid's job lists.
+- "Boss 1 of 13" sits under the boss's name.
 - The Bosses, My night and Roster menu is now at the top left, outlined in gold, and stays there as you scroll.
 - New link preview picture and tab icon, matching the green and gold page.
 - The page is faster. It no longer freezes while it loads, and the moving picture at the top takes less work to draw.
@@ -35,6 +40,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Removed
 
+- Fight length and difficulty on each boss.
 - The logo and the Copy for Discord button.
 - The guide comparison on each boss. The page now gives one plan.
 

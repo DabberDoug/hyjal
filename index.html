@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7q62D0OiqnLkN58vjsoSd7Tj4kgLSgt5JLzJMGpW8XA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-k38/lhjr2H33tifmHONfn1zQolptD7l0y6Nzi3yBhls='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -32,14 +32,12 @@ button:active{transform:scale(.96)}
 .trail i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:hsl(168 40% 12%);box-shadow:inset 0 0 0 2px hsl(42 60% 66%/.55),0 6px 16px var(--shade);transition:transform .2s var(--ease),background-color .3s,color .3s}
 .trail i svg{width:32px;height:32px}.trail a:hover i{transform:scale(1.08)}.trail i{position:relative}.trail a[aria-current] i::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 2px var(--accent),0 0 22px 6px hsl(42 90% 65%/.6);animation:pulse 3.2s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.25;transform:scale(1)}to{opacity:.9;transform:scale(1.1)}}
 .trail a[aria-current] i{background:var(--accent);color:var(--bg)}.trail a{text-shadow:0 1px 2px hsl(230 60% 5%),0 0 3px hsl(230 60% 5%),0 0 6px hsl(230 60% 5%),0 0 14px hsl(230 60% 5%)}.trail polyline{stroke:hsl(42 80% 78%)}
-.mk{background:var(--accent);color:var(--bg);border-radius:.3em;padding:.06em .16em;margin-inline:-.16em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-/* panels: a title bar with a coloured edge, then one block per item */
+.mk{color:var(--c);background:hsl(45 50% 96%/.13);border-radius:.35em;padding:.06em .35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* panels: a title bar, then one block per item */
 .card{background:var(--up);border-radius:18px;padding:0 20px 20px;box-shadow:0 10px 28px var(--shade);overflow:clip}
-.card>h3,.card>summary{margin:0 -20px 18px;padding:13px 20px 13px 18px;background:var(--up2);border-left:5px solid var(--accent)}
-.steps li,.roles dl>div,.abil li,.slot,.loot li,.night li,.night p,blockquote p,.facts>div{background:var(--well);border-radius:12px;padding:11px 14px}
+.card>h3,.card>summary{margin:0 -20px 18px;padding:12px 20px;background:var(--up2)}
+.steps li,.roles dl>div,.abil li,.slot,.loot li,.night li,.night p,blockquote p{background:var(--well);border-radius:12px;padding:11px 14px}
 blockquote p{padding-left:1.35em}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.facts>div{flex:1 1 130px;background:var(--up);padding:12px 18px}.facts dd{font-weight:700;font-size:1.1rem;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
-.pips{display:flex;gap:4px}.pips i{width:13px;height:13px;border-radius:4px;background:var(--up2)}.pips .on{background:var(--accent)}
 /* character menu, drawn by the page so it looks the same in every browser */
 #who{flex:0 1 280px;justify-content:space-between;gap:12px;min-height:52px;padding:0 18px;border-radius:14px;font-size:18px;font-weight:700;background:var(--well);color:var(--text);box-shadow:inset 0 0 0 2px var(--accent),0 10px 26px var(--shade)}#who svg{flex:none;width:16px;height:16px;transition:transform .2s var(--ease)}#who[aria-expanded=true] svg{transform:rotate(180deg)}#whot{overflow:hidden;text-overflow:ellipsis}
 #wholist{position:fixed;z-index:6;overflow-y:auto;overscroll-behavior:contain;padding:6px;border-radius:16px;background:var(--well);box-shadow:inset 0 0 0 1px var(--edge),0 22px 50px hsl(170 60% 3%/.6);outline:0;scrollbar-width:thin;scrollbar-color:hsl(42 40% 60%) transparent}
@@ -49,8 +47,16 @@ blockquote p{padding-left:1.35em}
 .view{padding-block:36px 64px}#adm{float:right;display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:999px;background:var(--up2);color:var(--text);font-weight:650;text-decoration:none}.new{animation:in .2s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.top p{margin-top:8px}.acts{display:flex;flex-wrap:wrap;gap:8px}
 .kill{margin-top:20px}.kill p{font-size:1.2rem;line-height:1.45;font-weight:550;max-width:70ch}
-.job{background:var(--accent);color:var(--bg);border-radius:24px;padding:20px 24px;margin-top:20px;box-shadow:0 14px 32px var(--shade);font-weight:550}.job b{color:inherit!important}.job li+li{margin-top:6px}
-.two{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+/* Your job: joined to the bottom of the banner and tinted with the player's class color (--c), so it reads as the boss and you. The biggest text on the page after the boss's name. */
+.job{--c:var(--accent);position:relative;background:hsl(168 28% 17%);background:color-mix(in srgb,var(--c) 13%,hsl(168 34% 12%));border-radius:0 0 22px 22px;padding:22px 24px 24px;box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
+.job h3{font-size:1.6rem;margin-bottom:.5rem}.job h3 b{color:var(--c);overflow-wrap:anywhere}.job>p{font-size:1.3rem;line-height:1.4;font-weight:600}
+.job li{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:2px 24px;align-items:baseline;padding:13px 0;border-top:1px solid var(--edge)}.job li:last-child{padding-bottom:0}.job li strong{color:var(--c);font-size:1.0625rem}.job li span{font-size:1.3rem;line-height:1.4;font-weight:600;max-width:60ch}
+.job button{background:var(--text);color:var(--bg);margin-top:14px;min-height:48px;padding:0 1.4rem}
+.night li strong{display:block;color:var(--muted);font-size:15px;line-height:1.35}
+.job .mk,.night .mk{background:none;padding:0}
+#jobs{display:block;columns:2;column-gap:20px}#jobs .card{display:block;break-inside:avoid;margin-bottom:20px}
+/* Two columns. pack() deals the cards out so both end level, and the cards share the few pixels left over. */
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;margin-top:20px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}[aria-pressed=true]{background:var(--accent);color:var(--bg)}
 .map>svg{display:block;width:100%;border-radius:14px}.map text{font:700 14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;paint-order:stroke;stroke:hsl(170 40% 5%);stroke-width:4px;stroke-linejoin:round}.map .nt{fill:#fff}.map .cp{font-size:13px;stroke:none}.map .mine{fill:none;stroke:#fff;stroke-width:4}
 .key{display:flex;flex-wrap:wrap;gap:4px 18px;margin:14px 0 6px;font-size:15px;font-weight:600}.key svg{width:24px;height:24px;vertical-align:-7px;margin-right:6px}
@@ -59,10 +65,10 @@ blockquote p{padding-left:1.35em}
 .axis{display:flex;justify-content:space-between;margin:-6px 0 12px}
 /* top DPS, after a kill */
 .lb li{display:grid;grid-template-columns:1.2em minmax(0,1fr) auto;gap:0 10px;align-items:center;background:var(--well);border-radius:12px;padding:8px 14px;line-height:1.3}.lb li+li{margin-top:6px}.lb li>span{color:var(--muted);font-weight:700}.lb li b{overflow-wrap:anywhere}.lb .pc{font-size:1.4rem;font-weight:750}.lb ol+small{margin-top:10px}
-.sec{margin-top:20px}.stack{display:grid;gap:20px;min-width:0}
+.sec{margin-top:20px}.stack{display:flex;flex-direction:column;gap:20px;min-width:0}.stack>[data-n]{flex-grow:1}
 .steps{counter-reset:s}.steps li{counter-increment:s;padding-left:2.6em!important;position:relative}.steps li+li{margin-top:8px}.steps li::before{content:counter(s);position:absolute;left:1em;font-weight:750;color:var(--accent)}
 blockquote p{position:relative;font-size:1.15rem;font-weight:650;line-height:1.35}blockquote p+p{margin-top:8px}blockquote p::before{content:"\201C";position:absolute;margin-left:-.5em}
-.roles{columns:2;column-gap:20px}.roles .card{break-inside:avoid}.roles .card+.card{margin-top:20px}.roles div+div{margin-top:8px}dt{color:var(--muted);font-size:15px;font-weight:650}
+.roles div+div{margin-top:8px}dt{color:var(--muted);font-size:15px;font-weight:650}
 .gap{font-size:15px;font-weight:600;margin-top:4px}
 .abil{display:grid;gap:8px}.abil li{display:grid;grid-template-columns:minmax(0,13rem) minmax(0,1fr) minmax(0,1fr);gap:4px 28px}.abil li>div>b{display:block}.abil li>div:first-child{line-height:1.3}.abil small{width:fit-content;margin-top:7px;padding:3px 11px;border-radius:99px;background:var(--up2);color:var(--text);font-weight:650}
 summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5em;font-weight:700;font-size:1.3rem}details.card:not([open]){padding-bottom:0}details.card:not([open])>summary{margin-bottom:0}summary::before{content:"+";font-weight:750;color:var(--accent)}details[open] summary::before{content:"\2212"}
@@ -79,8 +85,8 @@ footer{padding-block:8px 32px;color:var(--muted);font-size:15px;font-weight:500}
 @media(max-width:560px){.tabbar{left:8px;right:8px;gap:0;padding:4px;justify-content:space-between}.tabbar a{padding:0 clamp(4px,2vw,12px);font-size:clamp(12px,3.5vw,16px)}}
 @media(max-width:1419px){.hero{padding-top:calc(84px + env(safe-area-inset-top,0px))}.view.in{padding-top:calc(92px + env(safe-area-inset-top,0px))}}
 @media(max-width:900px){.trail{height:auto;margin:22px 0 0;padding-bottom:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;pointer-events:auto}.trail>svg{display:none}.trail a{position:static;transform:none;width:auto;display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;font-size:15px}.trail i{width:40px;height:40px;margin:0;flex:none;box-shadow:none}.trail i svg{width:25px;height:25px}
-.two{grid-template-columns:minmax(0,1fr)}.stack{display:contents}.steps-card{order:1}.say{order:2}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.loot{columns:2}.abil li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.abil li>div:first-child{grid-column:1/-1}}
-@media(max-width:640px){.map>svg{width:calc(100% + 28px);margin-inline:-14px;border-radius:0}.card{padding:0 14px 14px}.card>h3,.card>summary{margin:0 -14px 14px;padding-inline:14px}.roles{columns:1}.map text{font-size:19px;stroke-width:5px}.map .cp{font-size:15px}.night,.abil li{grid-template-columns:minmax(0,1fr)}.loot{columns:1}.board{gap:14px}}
+.two{grid-template-columns:minmax(0,1fr)}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.loot{columns:2}.abil li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.abil li>div:first-child{grid-column:1/-1}}
+@media(max-width:640px){.map>svg{width:calc(100% + 28px);margin-inline:-14px;border-radius:0}.card{padding:0 14px 14px}.card>h3,.card>summary{margin:0 -14px 14px;padding-inline:14px}.job{padding:18px 16px 20px}.job li{grid-template-columns:minmax(0,1fr)}.job li span,.job>p{font-size:1.2rem}.map text{font-size:19px;stroke-width:5px}.map .cp{font-size:15px}.night,.abil li{grid-template-columns:minmax(0,1fr)}#jobs{columns:1}.loot{columns:1}.board{gap:14px}}
 .still *,.still,.still ::before,.still ::after{animation:none!important;transition:none!important}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 /* Scenery: the open boss's own arena fills the page behind everything, and shows clearly in the banner with their name. */
@@ -101,11 +107,11 @@ body:has(.trail a[href="#wildking"][aria-current]){--scene:url(maps/wildking.web
 body::before,body::after{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;pointer-events:none}
 body::before{inset:-24px;height:calc(100lvh + 48px);background:var(--scene) center/cover;filter:blur(5px) saturate(.9) brightness(calc(var(--lift)*.85))}
 body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hsl(168 50% 4%/.86))}
-#stage .top{position:relative;isolation:isolate;overflow:hidden;align-items:flex-end;min-height:clamp(200px,30vw,320px);padding:24px;border-radius:22px;box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
+#stage .top{position:relative;isolation:isolate;overflow:hidden;align-items:flex-end;min-height:clamp(200px,30vw,320px);padding:24px;border-radius:22px 22px 0 0;box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
 #stage .top::before,#stage .top::after{content:"";position:absolute;inset:0;z-index:-1}
 #stage .top::before{background:var(--art) var(--at,50%) 20%/cover}
 #stage .top::after{background:linear-gradient(to top,hsl(168 50% 5%/.7),transparent 45%),linear-gradient(to top right,hsl(168 50% 5%/.85),transparent 50%);box-shadow:inset 0 0 0 1px var(--edge);border-radius:inherit}
-@media(max-width:700px){#stage .top{min-height:400px;align-content:flex-end}#stage .top::before{background:hsl(168 50% 5%) var(--art) var(--at,50%) 0/auto 260px no-repeat}#stage .top::after{background:linear-gradient(to top,hsl(168 50% 5%) 141px,hsl(168 50% 5%/.75) 190px,transparent 270px)}}
+@media(max-width:700px){#stage .top{min-height:340px;align-content:flex-end}#stage .top::before{background:hsl(168 50% 5%) var(--art) var(--at,50%) 0/auto 260px no-repeat}#stage .top::after{background:linear-gradient(to top,hsl(168 50% 5%) 141px,hsl(168 50% 5%/.75) 190px,transparent 270px)}}
 #stage .top p{color:var(--text)}#stage .top button{box-shadow:0 6px 16px var(--shade)}
 .view>h2,.view>p,footer{text-shadow:0 1px 4px hsl(170 60% 4%)}
 /* Soft shade that travels with the text, so snowcaps never wash it out at any width. */
@@ -127,7 +133,7 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 <section class="view in" id="v-night" hidden><h2 id="nh">My night</h2><p id="np" class="muted"></p><div class="night" id="jobs"></div></section>
 <section class="view in" id="v-raid" hidden><a id="adm" href="http://localhost:8177/import" hidden>Admin</a><h2>The raid</h2><p id="rp" class="muted"></p><div class="board" id="board"></div></section>
 <section class="view in" id="v-sources" hidden><h2>Sources and credits</h2><p class="muted">Read December 24, 2026. Fan-made, not affiliated with Blizzard.</p><div class="night">
-<section class="card"><h3>Strategy, numbers and timers</h3><p><a href="https://wowfguides.com/hyjal-summit/">WoWF Guides</a> and <a href="https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar">Method</a>. Timers are approximate. Difficulty ratings are from Method.</p></section>
+<section class="card"><h3>Strategy, numbers and timers</h3><p><a href="https://wowfguides.com/hyjal-summit/">WoWF Guides</a> and <a href="https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar">Method</a>. Timers are approximate.</p></section>
 <section class="card"><h3>Pictures</h3><p>Boss pictures are from <a href="https://talentsforever.com/raids/hyjal-summit">Talents Forever</a>, over Blizzard's Hyjal screenshots. Map backgrounds are from Method, with their icons removed. Spec icons on the leaderboard are Blizzard's, from Wowhead and Warcraft Logs.</p></section>
 <section class="card"><h3>Method's boss guides</h3><p>Loot lists and map backgrounds, boss by boss:</p><ul id="srcs"></ul></section>
 <section class="card"><h3>After the raid</h3><p>Check your pulls on <a href="https://forever.warcraftlogs.com/">Warcraft Logs</a>.</p></section></div></section></main>
@@ -320,10 +326,10 @@ t:[['Spider form','random','stack within 10 yd, break cocoons'],['Lizard form','
 k:'A spirit on you: kite it through the boss and keep walking. Lizard slam: run 15 yards from where he lands. Wild Form: step out of green pools at once, because they heal him. Engineers save sappers for a Spider form after 65%.'}
 ];
 // The written guide for each boss. s: how the fight goes. q: calls a raider says about themselves, not raid leader calls. a: abilities, most urgent first,
-// as [name, how urgent, what it does, what to do]. f: Method's kill time and difficulty out of 5.
+// as [name, how urgent, what it does, what to do].
 const COMMS_NOTE='Anytime it says \u201Cme\u201D, replace that with your character name.';
 const GUIDE={
-bandalar:{f:['3 to 4 minutes',2],
+bandalar:{
 s:['Cas pulls him to the east side and faces him away. Melee stand behind him. Ranged and healers spread out across the west side before the first cast.','At 0:20 he grows 7 Treants, about 30,000 health each. Stay on the boss until dwreckdya has dragged them onto his back, then kill them there.','At 0:49 five players are rooted. Three seconds later three players are marked. Free the marked players first, so they can run to the star or the circle before they explode.','That loop repeats every 61 seconds until he dies. He has no enrage, so slow and clean wins.'],
 q:['Roots on me!','Treant on me!'],
 a:[["Heaven's Wrath",'Can kill you','Marks 3 players. Each one explodes for about 2,200 on everyone within 10 yards, and two blasts together can kill.','Run to the star or the circle, whichever is closer. Stay 10 yards from everyone, including the other marked players.'],
@@ -331,7 +337,7 @@ a:[["Heaven's Wrath",'Can kill you','Marks 3 players. Each one explodes for abou
 ['Entangling Roots','Dispel fast','Roots 5 players for 9 seconds. Magic.','Every priest and paladin dispels right away. A rooted player cannot run out of Heaven\'s Wrath.'],
 ['Force of Nature','Pick up','7 Treants grow in the raid, one at a time, over 10 seconds.','They chase healers first. Bring yours to dwreckdya, behind the boss. Paladins: Blessing of Protection on anyone being hit, but not a tank.'],
 ['Thorns Aura','Heal through it','About 70 Nature damage back for every melee hit, all fight.','The biggest damage in the fight. Low melee should hit Treants for a while.']]},
-ancient:{f:['3 to 4 minutes',3],
+ancient:{
 s:['Pull him where he stands, at the edge, and face him away. The raid stacks behind him.','Mycosis starts early and never stops. Sick players walk to the left side, call, and get cleansed there.','At 0:29, then every 51 seconds, his hands go up for Putrefaction. The raid walks right as one group until the last mushroom bursts.','He runs back to the tank on clean ground. Spread out a little so the next sick players can get out.','When the left side is full of mushrooms, shift him further right and keep the same two directions.'],
 q:['I am on the left. Cleanse me!','Breath on me! Taunt!'],
 a:[['Mycosis','Can wipe the raid','A disease for about 180 damage every second. Curing it drops a mushroom patch that stays all fight.','Walk left first, then call. Stepping on a patch gives it to you again.'],
@@ -339,7 +345,7 @@ a:[['Mycosis','Can wipe the raid','A disease for about 180 damage every second. 
 ['Rotting Breath','Swap tanks','A cone in front. Each stack cuts healing on the tank by 25%.','The other tank taunts after every breath. Nobody else in front.'],
 ['Spore-Scarred','Gets worse','Every cure adds 20% more Nature damage taken for the rest of the fight. It cannot be removed.','Do not catch Mycosis twice.'],
 ['Putrid Strike','Heal the tank','About 3,300 on the tank every 13 seconds.','Keep the tank topped off, most of all with breath stacks up.']]},
-gloomlurker:{f:['About 3 minutes',1],
+gloomlurker:{
 s:['Place the 8 world markers in a ring, then tank him in the middle of it.','A Foglurker arrives early. dwreckdya picks it up and holds it beside the boss all fight.','From about 0:30, a Horror appears somewhere in the mist every 44 seconds. Ranged find it and call the nearest marker.','Two healers and all DPS go to the Horror. Two healers and both tanks stay with the boss.','Kill the Horror, come back to the middle, and get ready for the next one.'],
 q:['Horror by me, at Star!','Mournful Blow on me! Taunt!'],
 a:[['Writhing Agony','Can wipe the raid','The Horror hurts the whole raid every 2 to 3 seconds until it dies.','Find it fast. It never moves, and it does not need a tank.'],
@@ -347,7 +353,7 @@ a:[['Writhing Agony','Can wipe the raid','The Horror hurts the whole raid every 
 ['Mournful Blow','Swap tanks','Knocks the tank back up to 40 yards. Method says it also wipes threat.','The other tank taunts at once.'],
 ['Gruesome Wail','Heal through it','1,000 to 1,700 physical damage to everyone within 30 yards, about every 18 seconds.','Top everyone off between wails.'],
 ['Unnerving Mist','Good to know','You cannot see anything more than 23 yards away.','Use the markers to find your way back.']]},
-gharalis:{f:['2 to 4 minutes',2],
+gharalis:{
 s:['Swim for the 4 Pearls of Elune around the platform. The boss walks to the middle once you have all of them.','Tank him along the edge of the water so everyone can wash off Miasma quickly.','Swap tanks on every bite, and keep moving clockwise away from the acid.','Under 10%, bring him to the middle. When he drops, Kathris comes out there for about 30 seconds.','Use every cooldown on her. At 40% she runs and you win. If she gets back inside, he returns at full health, taking 20% more damage, and you do it again.'],
 q:['Miasma on me! Going to the water.','Bite on me! Taunt!'],
 a:[['Vicious Bite','Swap tanks','Up to 10,000 physical before armor, then a 20 second bleed.','The other tank taunts at once. Keep a healer on the bleeding tank.'],
@@ -355,7 +361,7 @@ a:[['Vicious Bite','Swap tanks','Up to 10,000 physical before armor, then a 20 s
 ['Boiling Scream','Heal through it','About 600 to 1,200 to everyone, then more every 2 seconds for 30 seconds. It also boils the water.','Be out of the water before it goes off: boiling water does about 2,000 every half second.'],
 ['Rotting Spit','Step out','Three slow globs that each leave a pool of acid.','You can see them coming. Stay spread and step aside.'],
 ['Underdusk Frenzy','Can kill you','Packs of fish that guard the Pearls before the pull. They one-shot tanks.','Swim around them. Mind Soothe or Soothe Animal helps.']]},
-haunted:{f:['3 to 4 minutes',4],
+haunted:{
 s:['She starts at 40% health. Tank her at the X on the left edge, with the whole raid there and melee at max range.','Until 30%: kick every Shriek, remove every curse, swap tanks after each Shrouding Bolt.','At 30% she teleports to the middle and five players get Soul Rip. Those five do not move. Everyone else runs in to her. A ghost rises from each of the five.','Stun the ghosts closest to her, then Holy Wrath the pack and kill them all. A healing cooldown covers the Haunt right after.','Walk her to the Circle at the bottom edge and do it again at 20%, with 8 ghosts.','Then the Triangle, top right, almost touching the dark green patch. Do it again at 10%, with 10 ghosts, or burn her instead.'],
 q:['Curse on me! Decurse me!','Soul Rip on me! Staying here.','Bolt on me! Taunt!'],
 a:[['Shriek','Kick it','A 2 second cast. If it lands: about 3,000 to everyone and no casting for 6 seconds.','Teams A and B take turns. Backups cover a miss.'],
@@ -365,7 +371,7 @@ a:[['Shriek','Kick it','A 2 second cast. If it lands: about 3,000 to everyone an
 ['Shrouding Bolt','Swap tanks','About 6,500 on the tank and 2 players nearby. The next one on the same tank hits for double.','The other tank taunts after each one.'],
 ['Haunt','Healing cooldown','About 600 to everyone every second for 5 seconds, roughly once a minute.','One healer cooldown each time, in the listed order.'],
 ['Soul Vigor','Gets worse','Each ghost adds 2% to her damage for the rest of the fight.','Expect the hardest healing after the 20% wave.']]},
-battalion:{f:['4 to 5 minutes',2],
+battalion:{
 s:['Three bosses take turns: Vaelorian, Basaltus, Astraea. Tank all of them just inside the west gap.','Each new boss joins when the last one is near 50%. The free tank grabs the new one, and everyone else stays on the old one until it leaves near 40%.','Vaelorian: walk the fire north, dispel Fel Kindling, spread out for Metamorphosis.','Basaltus: never stand where he is facing, and remove his curse at once.','Astraea: take Arcane Bloom away from people and break her shield as fast as you can.','Then all three come back in the same order with the health they had left. Finish each one before the next.'],
 q:['Bloom on me! Moving out.','I am clear. Dispel me!','Brand on me! Taunt!'],
 a:[['Boulder Toss','Can kill you','A boulder rolls the way Basaltus faces for about 1,900 to everyone in its path.','Never stand in front of him or in a line.'],
@@ -376,7 +382,7 @@ a:[['Boulder Toss','Can kill you','A boulder rolls the way Basaltus faces for ab
 ['Curse of the Mountain','Decurse fast','Roots a player, usually right before a boulder.','Mages and druids remove it at once.'],
 ['Fel Kindling','Dispel fast','Magic on 4 to 5 players that also burns anyone near them.','Paladins and priests dispel right away. Stay spread.'],
 ['Phasic Rend','Watch the stacks','Damage on Astraea\'s tank. When it falls off, the whole raid takes damage.','It usually stops at two stacks, so a swap is rarely needed.']]},
-sylvestris:{f:['5 to 6 minutes',2],
+sylvestris:{
 s:['She and Stormwraith share one health pool. Ranged and healers spread through the whole room and stay that way all fight.','100 to 80%: fight Sylvestris, with her tank\'s back to the pillar.','80 to 60%: she takes 99% less damage, so everyone switches to Stormwraith.','60% to the end: she rides him. One tank on each, everyone on Stormwraith, and cleaves hit both.'],
 q:['Ruination on me! Decurse me!','Charged Shot on me! Taunt!'],
 a:[['Ruination','Can kill you','A curse on 5 to 8 players. After 10 to 15 seconds it does up to 10,000.','Mages and druids remove it at once. Spread out so you can reach everybody.'],
@@ -386,7 +392,7 @@ a:[['Ruination','Can kill you','A curse on 5 to 8 players. After 10 to 15 second
 ['Storm Leap','Stay spread','Stormwraith jumps on a random player for about 2,000 to 2,300 within 10 yards.','Stay 11 yards apart and heal the landing spot.'],
 ['Rupture','Watch the stacks','A stacking 10 second bleed on Stormwraith\'s tank.','Swap at 2 stacks. In the last phase the Charged Shot swap covers it.'],
 ['Lightning Aura','Heal through it','About 190 Nature every 2.5 seconds within 10 yards of him, after 60%.','Melee need steady healing.']]},
-anara:{f:['2 to 3 minutes',3],
+anara:{
 s:['Start at Circle (south), just outside the ring, with the raid in a loose stack behind her.','Lunar phase: after each Starfall the raid moves one symbol: Circle, Diamond, Triangle, Moon. Players with Lunar Mark go back one symbol, starting with Star.','About 1:03 she jumps to the middle for Lunar Cascade: three knockbacks. Stand on the side where you want to land.','Umbral phase: marked players still go back one symbol. Drop the new marks next to the old stars, in a line, so the black holes swallow them.','About 2:20 is Singularity. Many raids kill her before it.'],
 q:['Mark on me! Going back one symbol.','I am in my spot. Dispel me!','Fire on me! Taunt!'],
 a:[['Singularity','Can wipe the raid','For 15 seconds she pulls everyone to the middle. Touching it kills you.','Get as far away as you can. All healers use cooldowns.'],
@@ -395,7 +401,7 @@ a:[['Singularity','Can wipe the raid','For 15 seconds she pulls everyone to the 
 ['Lunar Mark','Dispel in place only','About 700 a second. The dispel leaves a damaging star that stays.','Run back one symbol behind the raid first, then get dispelled.'],
 ['Umbral Mark','Dispel in place only','About 1,200 every 3 seconds. The dispel leaves a black hole that pulls players in.','Line them up beside the old stars, then walk away.'],
 ['Lunar Cascade','Heal through it','Three hits, and each one knocks you straight back from her.','Stand where you want to land. You can also hide under the bridge.']]},
-minderel:{f:['6 to 7 minutes',3],
+minderel:{
 s:['Healers start on Ala\'ro, the friendly bear, right from the pull. Healing him to full is what starts the real boss.','Bring Sylandris to half. She casts Lunar Rage, so everyone moves to Aelandra. At her Lunar Rage, go back and finish Sylandris.','Ranged and healers stack in the middle, where they can reach both icebergs.','Adds never stop. Seaweed kites each Claw into the group. Stun it and kill it first, then Talons, then everything else.','When Ala\'ro is full, Elder Minderel joins. One tank takes him and the other takes all the adds.','Under 20%, Fear and Polymorph the adds and put everything into Minderel.'],
 q:['Claw on me! Stun it!','Enfeeble on me! Decurse me!','Faerie Fire on me! Taunt!'],
 a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches, tanks included.','Seaweed kites it into the group. Stun it there and kill it fast. Melee: do not pull threat.'],
@@ -407,7 +413,7 @@ a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches
 ['Faerie Fire','Swap tanks','Strips the tank\'s armor for 25 seconds. It cannot be dispelled.','The other tank taunts every time.'],
 ['Moonfire','Heal through it','7 players for about 2,000, then more every 3 seconds. It cannot be dispelled.','HoTs on all 7.'],
 ['Lucent Beam','Step out','The spot it hits bursts 3 seconds later for about 1,600.','Move off the spot. Tanks shift the Huntress a little.']]},
-stillwind:{f:['3 to 4 minutes',4],
+stillwind:{
 s:['He switches between fire and frost about every 45 seconds. Fire comes first.','Fire: a loose circle around him with nobody in front. Step sideways out of each Multi-Shot.','Frost, at 0:46: step off your trap, then get ready for the wind at 1:00 and 1:29.','Wind: walk toward the bird. About 7 seconds later comes the push that can throw you off the ridge.','Save cooldowns for 15%, when he enrages. He must die before 4:30.'],
 q:['Multi-Shot on me! Moving sideways.','Pierce Armor on me! Taunt!'],
 a:[['Howling Wind','Can kill you','A light push, then a very hard one about 7 seconds later. Falling off the ridge is death.','Stay near the middle with open ground behind you. An ice patch slows the push.'],
@@ -418,7 +424,7 @@ a:[['Howling Wind','Can kill you','A light push, then a very hard one about 7 se
 ['Serrated Barb','Heal through it','4 to 6 players: about 2,200, then around 1,000 every 3 seconds for 15 seconds.','Keep them topped off. Method says the Luffa trinket removes it.'],
 ['Burning Blade','Stay behind him','About 3,000 on the tank and anyone within 5 yards of the tank.','Melee stay at his back.'],
 ['Biting Chill','Heal through it','133 Frost every 3 seconds on everyone, all fight.','Steady raid healing.']]},
-council:{f:['5 to 6 minutes',4],
+council:{
 s:['The four druids share one health pool, so damage on any of them counts.','dwreckdya takes Sendariel south. Cas and doug hold Baelin and Mave side by side in the north. The tank warlock holds Starsong alone from range.','North kicks every Tranquility and cleaves. South controls the Treants and walks out of Hurricane.','Baelin turns into a bear for 30 seconds, roars, and is then stunned for 10 seconds. That stun is your burn window.','Everything ramps up over time, so a clean five minutes matters more than a fast start.'],
 q:['Kick missed! Next kick!','Swarm on me! Cure me!','Treant on me!'],
 a:[['Tranquility','Can wipe the raid','Mave, a 1.5 second cast. A full one heals all four for about 350,000.','Kick every one. The order is under Control and dispels.'],
@@ -431,7 +437,7 @@ a:[['Tranquility','Can wipe the raid','Mave, a 1.5 second cast. A full one heals
 ['Moonfire','Dispel, then move','Magic on Starsong\'s tank. The dispel leaves a pool that raises Arcane damage taken.','Dispel it, then step out of the pool.'],
 ['Barkskin','Swap target','One druid or Treant takes 75% less damage for 30 seconds.','Hit something else.'],
 ['Empowering Roar','Gets worse','All four druids deal 5 to 10% more damage, and it stacks.','A pillar between Baelin and the others can block it.']]},
-nythus:{f:['4 to 5 minutes',3],
+nythus:{
 s:['He never moves. One tank stands south, and everyone else stacks tight on the north side.','Seaweed and Nachojr stand far out in the middle, apart from each other, to soak the lightning.','At 0:30 Brambles root 5 players. Everybody breaks them.','At 0:51 he starts the Dream: 30 seconds of haste and huge mana regeneration, but you take 15% more damage.','At about 1:26 he is stunned for 10 seconds and takes double damage. Break the Brambles, then use everything.','The fight ends at 10% health.'],
 q:['Brambles on me! Break me out!','Breath on me! Taunt!'],
 a:[['Crushing Brambles','Can kill you','Roots 5 players for about 1,600 every 1.5 seconds. After 25 seconds it kills them.','Everyone breaks them, and you can hit your own. A stun resets the timer.'],
@@ -440,7 +446,7 @@ a:[['Crushing Brambles','Can kill you','Roots 5 players for about 1,600 every 1.
 ['Dreamless Waking','Use everything','He is stunned for 10 seconds and takes double damage.','Every cooldown and potion goes here.'],
 ['Unstable Dream','Good to know','15% haste and far faster mana regeneration for 30 seconds.','Healers refill mana, but keep healing: everyone takes 15% more.'],
 ['Rootbound Agony','Heal through it','140 to 250 Nature on everyone every 2 seconds, all fight.','Steady raid healing.']]},
-wildking:{f:['4 to 5 minutes',4],
+wildking:{
 s:['Cas drags him to the middle while he casts Cosmic Wrath.','Every 40 seconds or so he takes a beast form for 30 seconds: Spider, Lizard or Raven, in random order.','85%: Dreamfall starts and hurts everyone until the end.','65%: a Wild Spirit appears every 8 seconds and hunts one player. Kill it or kite it through the boss.','45%: Wild Form. Most abilities at once, plus green pools that heal him. Hold the Lizard positions and keep moving.'],
 q:['Spirit on me! Kiting it.','Cocoon on me! Break me out!','Poison on me! Cure me!'],
 a:[['Wild Spirit','Can kill you','Follows one player. If it reaches you, about 3,400 to everyone within 10 yards.','Kite it through the boss and keep walking. Ranged kill it.'],
@@ -504,7 +510,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k
 let cur='bandalar',view=0,who=store.get('hyjal-who')||'';who=KEY[who]||who;if(!SEAT[who])who='';
 const full=k=>!!(S[k].n||'').trim(),nm=k=>(S[k].n||'').trim()||SEAT[k][4]+' (open)',col=k=>C[S[k].c]||'#fff';
 const TK=/\{(\w+)\}/g,txt=s=>s.replace(TK,(_,k)=>nm(k));
-const rich=s=>{let o='',i=0;for(const m of s.matchAll(TK)){const k=m[1];o+=esc(s.slice(i,m.index))+`<b style="color:${k===who?'':col(k)}"${k===who?' class="mk"':''}>${esc(nm(k))}</b>`;i=m.index+m[0].length}return o+esc(s.slice(i))};
+const rich=s=>{let o='',i=0;for(const m of s.matchAll(TK)){const k=m[1];o+=esc(s.slice(i,m.index))+`<b ${k===who?`class="mk" style="--c:${col(k)}"`:`style="color:${col(k)}"`}>${esc(nm(k))}</b>`;i=m.index+m[0].length}return o+esc(s.slice(i))};
 // A job row can end with the players it only mentions, such as the tank being healed. It is not their job, so they don’t see it in their own list.
 const seats=s=>[...new Set([...s.matchAll(TK)].map(m=>m[1]))],mine=(b,k)=>b.j.filter(([,a,s,only=''])=>seats(a+s).includes(k)&&!seats(only).includes(k));
 // Which classes can do a job. Used to warn when an imported player sits in a seat whose job they cannot do.
@@ -588,12 +594,22 @@ const part=([r,,s],k)=>s.split(/(?<=\.)\s+/).map(p=>{const who=seats(p),me=who.i
  if(/\}, then /.test(d))return p;
  const rest=d.replace(LEAD,''),l=/^Every /.test(h)?'':h;
  return l&&rest?`${l}: ${rest}`:rest||(l?l+'.':'')}).filter(Boolean).map(p=>p[0].toUpperCase()+p.slice(1)).join(' ');
-const jobs=(b,k)=>{const m=mine(b,k);return m.length?`<ul>${m.map(q=>{const p=part(q,k);return `<li>${esc(txt(q[1]))}${p?`: ${esc(txt(p))}`:''}</li>`}).join('')}</ul>`:`<p>${none(k)}</p>`};
+const jobs=(b,k)=>{const m=mine(b,k);return m.length?`<ul>${m.map(q=>{const p=part(q,k);return `<li><strong>${esc(txt(q[1]))}</strong>${p?`<span>${rich(p)}</span>`:''}</li>`}).join('')}</ul>`:`<p>${none(k)}</p>`};
 const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}><i>${sig(b.id)}</i><span>${b.n}</span></a>`).join('')};
+// Deals the cards under the map into two columns that end level. It measures every card in both columns, then tries every split and keeps the most even one.
+// Each card has a side it prefers (data-side), worth 20 pixels. The map stays first on the left. On narrow screens everything is one column, in the order of data-n.
+const pack=()=>{const L=$('colL'),R=$('colR');if(!L||!L.offsetWidth&&!R.offsetWidth)return;
+ const c=[...document.querySelectorAll('#stage .two [data-n]')].sort((a,b)=>a.dataset.n-b.dataset.n);
+ R.hidden=matchMedia('(max-width:900px)').matches;L.append(...c);if(R.hidden)return;
+ const on=c.filter(e=>!e.hidden),h=()=>on.map(e=>e.offsetHeight+20),map=L.firstElementChild.offsetHeight;
+ for(const e of c)e.style.flexGrow=0;const l=h();R.append(...c);const r=h();for(const e of c)e.style.flexGrow='';
+ let best=1/0,pickd=0;for(let m=0;m<1<<on.length;m++){let d=map+20,cost=0;on.forEach((e,i)=>{const left=m>>i&1;d+=left?l[i]:-r[i];if(e.dataset.side&&(e.dataset.side==='L')!==!!left)cost+=20});cost+=Math.abs(d);if(cost<best){best=cost;pickd=m}}
+ L.append(...on.filter((e,i)=>pickd>>i&1))};
+let packed=0;new ResizeObserver(([e])=>{const w=Math.round(e.contentRect.width);if(w!==packed){packed=w;pack()}}).observe($('stage'));
 // Top DPS for a boss the raid has killed, from logs.json, which the leaderboard helper updates during the raid. Colors are Warcraft Logs' parse tiers.
 let live={};const tier=n=>n>=100?'#e5cc80':n>=99?'#f08cc0':n>=95?'#ff9a3d':n>=75?'#b050ff':n>=50?'#6aa8ff':n>=25?'#5fe05a':'#b4b4b4';
-const top5=()=>{const k=live[cur],el=$('lb');el.hidden=!k;if(!k)return;const ranked=k.by==='parse';
- el.innerHTML=`<h3>Top DPS</h3><ol>${k.p.map(([n,c,s,p,d],i)=>{const dps=Number(d).toLocaleString('en-US');return`<li><span class="num">${i+1}</span><div><b style="color:${C[c]||'#fff'}">${esc(n)}</b><small class="num">${[s&&esc(s),ranked&&dps+' DPS'].filter(Boolean).join(', ')}</small></div>${ranked?`<b class="pc num" style="color:${tier(p)}">${p==null?'\u2013':esc(p)}</b>`:`<b class="num">${dps}</b>`}</li>`}).join('')}</ol><small>${ranked?'Ranked by parse, from Warcraft Logs.':'Ranked by DPS until Warcraft Logs has parses for this kill.'}</small>`};
+const top5=()=>{const k=live[cur],el=$('lb');el.hidden=!k;if(!k)return pack();const ranked=k.by==='parse';
+ el.innerHTML=`<h3>Top DPS</h3><ol>${k.p.map(([n,c,s,p,d],i)=>{const dps=Number(d).toLocaleString('en-US');return`<li><span class="num">${i+1}</span><div><b style="color:${C[c]||'#fff'}">${esc(n)}</b><small class="num">${[s&&esc(s),ranked&&dps+' DPS'].filter(Boolean).join(', ')}</small></div>${ranked?`<b class="pc num" style="color:${tier(p)}">${p==null?'\u2013':esc(p)}</b>`:`<b class="num">${dps}</b>`}</li>`}).join('')}</ol><small>${ranked?'Ranked by parse, from Warcraft Logs.':'Ranked by DPS until Warcraft Logs has parses for this kill.'}</small>`;pack()};
 // Leaderboard beside the title: each raider's best parse of the raid, then the last boss killed. Healers count by healing, everyone else by damage.
 // Each board gets 30 seconds: the top 5 stay for 10, then it scrolls slowly to 10th place, fades out, and the other board starts at its top 5.
 // It waits while someone points at it. Picking a board starts it from the top. With reduced motion it jumps to 6th to 10th halfway, with no scroll or fade.
@@ -628,14 +644,13 @@ const reserves=async()=>{if(document.hidden)return;try{const r=await fetch('soft
  if(!$('sr').href.endsWith('/'+j.id)||JSON.stringify(j)===JSON.stringify(res))return;res=j;$('looth').textContent=lootHead();$('loot').innerHTML=lootList()}catch{}};
 const pull=async()=>{if(document.hidden)return;try{const r=await fetch('logs.json?t='+Math.floor(Date.now()/3e4));if(!r.ok)return;const j=await r.json(),k=j.kills;if(j.raid&&JSON.stringify(j.raid)!==JSON.stringify(raid)){raid=j.raid;ranks()}if(k&&JSON.stringify(k)!==JSON.stringify(live)){live=k;top5()}}catch{}};
 const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur],g=GUIDE[cur],lootOpen=!fresh&&$('stage').querySelector('details')?.open;
- $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top" style="--art:url(bosses/${cur}.webp?v=2)${{gharalis:";--at:74%",council:";--at:58%",battalion:";--at:60%",sylvestris:";--at:62%"}[cur]||""}"><div><h2>${b.n}</h2><p class="muted">${esc(x[2])}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}</div></div>
- <dl class="facts"><div><dt>Boss</dt><dd class="num">${i+1} of 13</dd></div><div><dt>Fight length</dt><dd class="num">${g.f[0]}</dd></div><div><dt>Difficulty</dt><dd class="num">${g.f[1]} out of 5<span class="pips" aria-hidden="true">${[1,2,3,4,5].map(n=>`<i${n<=g.f[1]?' class="on"':''}></i>`).join('')}</span></dd></div></dl>
- <div class="card kill"><h3>What matters most</h3><p>${rich(b.k)}</p></div>${who&&full(who)?`<div class="job"><h3>${esc(nm(who))}, your job:</h3>${jobs(b,who)}</div>`:''}
- <div class="two"><div class="stack"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${mp.src||cur+'.webp'}"${mp.img?` transform="${mp.img}"`:''} width="${mp.src?mp.w:640}" height="${mp.src?mp.h:360}" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V480H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
+ $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top" style="--art:url(bosses/${cur}.webp?v=2)${{gharalis:";--at:74%",council:";--at:58%",battalion:";--at:60%",sylvestris:";--at:62%"}[cur]||""}"><div><h2>${b.n}</h2><p class="num">Boss ${i+1} of 13, ${esc(x[2])}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}</div></div>
+ <section class="job"${who&&full(who)?` style="--c:${col(who)}"><h3>Your job, <b>${esc(nm(who))}</b></h3>${jobs(b,who)}`:`><h3>Your job</h3><p>Pick your character to see what you do on this boss.</p><button type="button" data-who>Pick your character</button>`}</section>
+ <div class="card kill"><h3>What matters most</h3><p>${rich(b.k)}</p></div>
+ <div class="two"><div class="stack" id="colL"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${mp.src||cur+'.webp'}"${mp.img?` transform="${mp.img}"`:''} width="${mp.src?mp.w:640}" height="${mp.src?mp.h:360}" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V480H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
  <div class="key">${[['T','Tank'],['H','Healer'],['M','DPS']].map(([k,t])=>`<span><svg viewBox="-15 -15 30 30" aria-hidden="true">${icon(k,0,0)}</svg>${t}</span>`).join('')}<span><svg viewBox="-13 -13 26 26" aria-hidden="true"><path d="M0-11L11 0L0 11L-11 0z" fill="#fff"/></svg>Enemy</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="hsl(253 100% 70%)" stroke="#fff" stroke-width="2"/></svg>Marked spot</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="url(#ht)"/></svg>Danger</span></div><small>Not to scale.</small></div>
- <div class="card steps-card"><h3>How the fight goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div></div>
- <div class="stack"><div class="card lb" id="lb" hidden></div><div class="card">${timeline(b)}</div><div class="card say"><h3>Good Comms</h3><small class="qn">${esc(COMMS_NOTE)}</small><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div></div>
- <div class="sec roles">${Object.keys(R).map(r=>{const q=b.j.filter(q=>q[0]===r);return q.length?`<section class="card"><h3>${R[r]}</h3><dl>${q.map(q=>{const w=gap(q);return`<div><dt>${rich(q[1])}</dt><dd>${rich(q[2])}${w?`<p class="gap">${esc(w)}</p>`:''}</dd></div>`}).join('')}</dl></section>`:''}).join('')}</div>
+ <div class="card" data-n="3" data-side="L"><h3>How the fight goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div></div>
+ <div class="stack" id="colR"><div class="card lb" id="lb" data-n="1" data-side="R" hidden></div><div class="card" data-n="2" data-side="R">${timeline(b)}</div><div class="card" data-n="4" data-side="R"><h3>Good Comms</h3><small class="qn">${esc(COMMS_NOTE)}</small><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div>${Object.keys(R).map((r,n)=>{const q=b.j.filter(q=>q[0]===r);return q.length?`<section class="card roles" data-n="${n+5}"><h3>${R[r]}</h3><dl>${q.map(q=>{const w=gap(q);return`<div><dt>${rich(q[1])}</dt><dd>${rich(q[2])}${w?`<p class="gap">${esc(w)}</p>`:''}</dd></div>`}).join('')}</dl></section>`:''}).join('')}</div></div>
  <div class="sec card"><h3>Every ability, most urgent first</h3><ul class="abil">${g.a.map(([n,u,w,d])=>`<li><div><b>${esc(n)}</b><small>${esc(u)}</small></div><p>${rich(w)}</p><p>${rich(d)}</p></li>`).join('')}</ul></div>
 
  <details class="sec card"${lootOpen?' open':''}><summary id="looth">${lootHead()}</summary><ul class="loot" id="loot">${lootList()}</ul></details></div>`;top5()};
@@ -666,8 +681,8 @@ const route=jump=>{if(location.hash==='#admin'){store.set('hyjal-admin','1');loc
 const pick=k=>{who=k;store.set('hyjal-who',who);shut();picks();stage();night();if(!$('v-raid').hidden)location.hash='night'};
 const mark=(k,move)=>{act=k;for(const o of $('wholist').children){const on=o.dataset.k===k;o.classList.toggle('on',on);if(on){$('wholist').setAttribute('aria-activedescendant',o.id);if(move)o.scrollIntoView({block:'nearest'})}}};
 const shut=(focus=true)=>{if($('wholist').hidden)return;$('wholist').hidden=true;act=null;$('who').setAttribute('aria-expanded','false');if(focus)$('who').focus({preventScroll:true})};
-const open=()=>{const l=$('wholist'),r=$('who').getBoundingClientRect(),below=innerHeight-r.bottom-24,up=below<240&&r.top>below;picks();l.hidden=false;
- l.style.cssText=`left:${r.left}px;width:${r.width}px;max-height:${Math.min(470,up?r.top-24:below)}px;${up?`bottom:${innerHeight-r.top+8}px`:`top:${r.bottom+8}px`}`;
+const open=(from=$('who'))=>{const l=$('wholist'),r=from.getBoundingClientRect(),below=innerHeight-r.bottom-24,up=below<240&&r.top>below;picks();l.hidden=false;
+ l.style.cssText=`left:${r.left}px;width:${Math.max(r.width,240)}px;max-height:${Math.min(470,up?r.top-24:below)}px;${up?`bottom:${innerHeight-r.top+8}px`:`top:${r.bottom+8}px`}`;
  $('who').setAttribute('aria-expanded','true');l.focus({preventScroll:true});mark(who,true)};
 $('who').addEventListener('click',()=>$('wholist').hidden?open():shut());
 $('who').addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();open()}});
@@ -682,6 +697,7 @@ addEventListener('pointerdown',e=>{if(!e.target.closest('#wholist,#who'))shut(fa
 addEventListener('scroll',()=>shut(false),{passive:true});addEventListener('resize',()=>shut(false));addEventListener('hashchange',()=>shut(false));
 $('stage').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
  if(t.dataset.view){view=+t.dataset.view;stage();$('stage').querySelector(`[data-view="${view}"]`).focus();return}
+ if('who' in t.dataset)return open(t);
  if(t.dataset.go){location.hash=t.dataset.go;return}});
 addEventListener('hashchange',()=>route(true));
 // Fetch a boss's pictures before they are needed: when a finger or mouse reaches the link, and the next boss once the page is quiet.
