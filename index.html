@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-f7GZEB+D4eVC2nAl7P0RdL9mjrUUJGzku+WV+XItTMM='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-o8Wl6GbN9ciqBtTqo523+rbcjoyEC68660J2/lz+efg='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -145,7 +145,7 @@ const B=[
 ['D','Dispel roots','Every priest and paladin: rocketrabbit, {SP}, Athanasios, Breadly, dwreckdya. Players marked by Heaven\'s Wrath first.'],
 ['D','Save players from Treants','Every paladin: Breadly, Athanasios, dwreckdya. Blessing of Protection on anyone with Treants on them, usually healers. Never on a tank.'],
 ['H','Heal tanks','{R2}: Cas. {R1}: dwreckdya.','Cas, dwreckdya'],
-['H','Heal raid','Solenya: the melee, because Thorns hurts them all fight. rocketrabbit: everyone else.']],
+['H','Heal raid','Solenya: the melee, because Thorns hurts them all fight. rocketrabbit: everyone except the melee.']],
 t:[['Treants (7)','0:20','61 sec'],['Entangling Roots','0:49','61 sec'],["Heaven's Wrath",'0:52','61 sec'],['Wild Slash (front cone)','','20 sec']],
 k:"Heaven's Wrath marks 3 players. If it's you, run to the star (north) or the circle (south) within 5 seconds, and stay 10 yards from everyone. Only the tank stands in front.",
 },
@@ -190,7 +190,7 @@ k:'Miasma: step into the water, then get straight out before the next Scream boi
 ['D','Stun ghosts','Samsquash, Pick Pocalypse, Breadly, Athanasios. Closest to her first. Slows do not work.'],
 ['D','Holy Wrath order','Athanasios, then Breadly, then dwreckdya when not tanking'],
 ['P','Soul Rip on you','Run to the spot for that wave, past the stone ring. Near each other, not on top of each other.'],
-['H','Haunt cooldowns','rocketrabbit, {R1}, Solenya, {R2}, one per Haunt'],
+['H','Haunt cooldowns','rocketrabbit, then {R1}, then Solenya, then {R2}, one per Haunt'],
 ['H','Heal tanks','{R2} and rocketrabbit']],
 t:[['Shrouding Bolt','0:06','23+ sec'],['Shriek (kick)','0:07','20 sec'],['Tortured Mind (curse)','0:16','about 1 min'],['Haunt','0:22','about 1 min'],['Soul waves','30%, 20%, 10%','']],
 k:'Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill them before they reach her. At 10%, kill all the ghosts or ignore them and burn her: call it before the pull.',
@@ -198,21 +198,21 @@ k:'Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill the
 {id:'battalion',n:'Time-Lost Battalion',j:[
 ['T','Vaelorian','Cas opens. On Chaos Brand, dwreckdya taunts and Cas walks the fire north, away from the raid.'],
 ['T','After Metamorphosis','Whoever has him taunts at once. It wipes threat.'],
-['T','Basaltus','Cas picks him up, because he hits hardest. dwreckdya takes the Druid and Saplings.'],
-['T','Astraea','dwreckdya picks her up. Cas takes the Dryad and Sapling.'],
+['T','Basaltus','Cas: pick him up, because he hits hardest. dwreckdya: take the Druid and Saplings.'],
+['T','Astraea','dwreckdya: pick her up. Cas: take the Dryad and Sapling.'],
 ['T','Troops','Whichever tank is not on a boss drags them to the boss for cleave'],
 ['T','doug','Fury, with a shield ready. Pick up all troops in the second turns.'],
 ['P','Archers','Melee kill them first. They stand and shoot next to the boss.'],
 ['P','New boss arrives','Only the tank touches him. Everyone else finishes the old boss until he leaves.'],
 ['P','Ranged and healers','Spread 10 yards apart, about 25 yards east of the boss'],
-['D','Dispel magic','Fel Kindling: Athanasios, Breadly, at once. Arcane Bloom: rocketrabbit, backup {SP}, once the player is clear.'],
+['D','Dispel magic','Fel Kindling: Athanasios, Breadly, at once. Arcane Bloom: rocketrabbit, once the player is clear. Arcane Bloom backup: {SP}.'],
 ['D','Decurse','Nachojr, 66th. Backup: {R1}.'],['D','Cure poison','Solenya, {R2}'],
 ['H','Heal tanks','{R1}: Cas. {R2}: dwreckdya.','Cas, dwreckdya'],['H','Heal raid','rocketrabbit and Solenya. Big heals while the shield is up.']],
 t:[['Next boss joins','at 50 to 45%',''],['Archers and Huntress','about 0:20','about 1 min'],['Metamorphosis','about 0:35',''],['Second turns','Astraea at 50 to 45%','']],
 k:'Arcane Bloom on you: step away from everyone right away, then get dispelled. It is a 5 second mark. Never stand in front of Basaltus, because the boulder rolls the way he faces. Everyone hits Astraea to break her shield.',
 },
 {id:'sylvestris',n:'Sylvestris Dusksong',j:[
-['T','100 to 80%','Cas on Sylvestris with a back to the pillar. dwreckdya second on threat.'],
+['T','100 to 80%','Cas: on Sylvestris, with your back to the pillar. dwreckdya: second on threat.'],
 ['T','Charged Shot','The other tank taunts DURING the 4 second cast, not after. It knocks back and wipes threat.'],
 ['T','80 to 60%','Her tank picks up Stormwraith. Everyone stops hitting her. Swap if Rupture reaches 2 stacks.'],
 ['T','60% to end','Cas: Stormwraith. dwreckdya: Sylvestris. Trade bosses on every Charged Shot.'],
@@ -241,14 +241,14 @@ k:'Marks go backward, the raid goes clockwise, and the two never cross. For Casc
 {id:'minderel',n:'Elder Minderel',j:[
 ['T','Sylandris','Cas, on her own side. Kill her first.'],
 ['T','Aelandra','dwreckdya, on her own side. Keep the two apart: they hit 15% harder together.'],
-['T','Sentinels','dwreckdya gathers them. Cas takes any that come to the left side.'],
+['T','Sentinels','dwreckdya: gather them. Cas: take any that come to the left side.'],
 ['T','Minderel','Cas first. Swap on every Faerie Fire. The other tank holds all the adds, Talons too.'],
 ['D','Druid of the Claw','Seaweed kites every one, slowed, far from the raid. Rogues and paladins stun it.'],
 ['P','Kill order','Claw, then Talons, then Huntresses or Minderel. Melee cleave Sentinels on the tank.'],
 ['P','Talons, left iceberg','{L1}, {L2}, Nachojr'],['P','Talons, right iceberg','{L3}, {SP}, 66th'],
 ['P','Last 20%','Fear and Polymorph the adds, and everyone burns Minderel'],
 ['D','Decurse','Nachojr, 66th. Backup: {R1}.'],
-['D','Cure poison and disease','Athanasios, Breadly, dwreckdya, Solenya, rocketrabbit (disease). {E1} and {E2}: Poison Cleansing Totem.'],
+['D','Cure poison and disease','Athanasios, Breadly, dwreckdya, Solenya. rocketrabbit: disease only. {E1} and {E2}: Poison Cleansing Totem.'],
 ['H',"Heal Ala'ro",'{R1} and {R2}, from the pull. Keep HoTs rolling on him.'],
 ['H','Heal tanks and raid','rocketrabbit and Solenya. {SP} heals too if they can.']],
 t:[['Sentinels','0:24',''],['Talons (2)','0:37','30 sec'],['Druid of the Claw','1:07','1 min'],['Crystallize','when he joins','45 sec'],['Prismatic Affliction','about 3:40','47 sec']],
@@ -278,7 +278,7 @@ k:'Wind: walk toward the bird. A much harder push comes about 7 seconds later, s
 ['P','North: DPS','Everyone else, cleaving Baelin and Mave. Burn Baelin when he is stunned after bear form.'],
 ['P','Barkskin','Stop hitting whoever has it and swap to the other boss. It lasts 30 seconds.'],
 ['P','Totems, north','{E1}: Windfury. {E2}: Grace of Air and Strength of Earth.'],
-['H','South','Solenya and {R1}'],['H','North','{R2}: Cas and doug. rocketrabbit: {L1} and their Felhunter, then help north.','Cas, doug, {L1}']],
+['H','Heal south','Solenya and {R1}'],['H','Heal north','{R2}: Cas and doug. rocketrabbit: {L1} and their Felhunter, then help north.','Cas, doug, {L1}']],
 t:[['Moonfire','0:06','16 sec'],['Treants','0:16','35 sec'],['Starsurge','0:16','23 sec'],["Tiger's Fury",'0:16','70 sec'],['Tranquility (kick)','0:21','22 sec'],['Hurricane (south)','0:33','49 sec'],['Insect Swarm','0:46','46 sec']],
 k:'Every Tranquility must be kicked. One full cast heals them about 350,000. Keep north and south more than 40 yards apart, and walk out of Hurricane at once.',
 },
@@ -286,7 +286,7 @@ k:'Every Tranquility must be kicked. One full cast heals them about 350,000. Kee
 ['T','Boss','Cas first, then dwreckdya, on the far south side. Taunt after every Breath.'],
 ['T','How to swap','Run to the south side first, then taunt. The old tank joins the stack.'],
 ['P','Everyone else','One tight stack on the north side'],
-['P','Lightning bait','Seaweed and Nachojr, alone in the middle of the room, 13+ yards apart. Take turns being the furthest away.'],
+['P','Lightning bait','Seaweed and Nachojr stand alone in the middle of the room, 13+ yards apart. Take turns being the furthest away.'],
 ['D','Brambles','Everyone breaks them, and you can hit your own. Ranged break any on Seaweed or Nachojr.','Seaweed, Nachojr'],
 ['D','Brambles running out','Samsquash and Pick Pocalypse: a stun resets the timer'],
 ['H','Heal tanks','rocketrabbit and {R2}'],['H','Heal bait players','{R1}'],['H','Heal raid','Solenya']],
@@ -294,7 +294,7 @@ t:[['Emerald Lightning','','16 sec'],['Breath of Decay','','18 sec'],['Crushing 
 k:'Brambles kill after 25 seconds. A set lands right before Dreamless Waking: break them first, then use every cooldown and potion while he takes double damage for 10 seconds. The fight ends at 10%.',
 },
 {id:'wildking',n:'The Wild King',j:[
-['P','Group change','{E2} moves to Group 1, Seaweed to Group 2'],
+['P','Group change','{E2}: move to Group 1. Seaweed: move to Group 2.'],
 ['T','Boss','Cas pulls him to the middle. Then dwreckdya. Taunt after every Dire Laceration.'],
 ['T','Lizard and Wild Form swaps','dwreckdya waits with the melee. Step away from them and check no Chain Lightning is being cast, then taunt.'],
 ['P','Spider and Raven','Everyone within 10 yards, behind him. Break cocoons first.'],
@@ -563,7 +563,17 @@ const timeline=b=>{
 
 // ---------- Drawing the page ----------
 const none=k=>({T:'No special job.',H:'No special job. Heal the raid.'})[SEAT[k][1]]||'No special job. Do damage and follow the positions.';
-const jobs=(b,k)=>{const m=mine(b,k);return m.length?`<ul>${m.map(([,a,s])=>`<li>${esc(txt(a))}: ${esc(txt(s))}</li>`).join('')}</ul>`:`<p>${none(k)}</p>`};
+// One player's part of a job. "A: this. B: that." keeps only their own line, and lists of who shares the job are dropped.
+// Kick orders ("A, then B") and tank swaps stay whole, because there the other player is part of the job.
+const NAMES='\\{\\w+\\}(?: \\([^)]*\\))?(?:(?:, | and )\\{\\w+\\}(?: \\([^)]*\\))?)*',HEAD=new RegExp(`^${NAMES}$`),LEAD=new RegExp(`^${NAMES}(?:, |\\.?$)`);
+const part=([r,,s],k)=>s.split(/(?<=\.)\s+/).map(p=>{const who=seats(p),me=who.includes(k),i=p.indexOf(': '),h=i<0?'':p.slice(0,i),d=i<0?p:p.slice(i+2);
+ if(!who.length)return p;
+ if(HEAD.test(h))return seats(h).includes(k)?d:'';
+ if(!me)return r==='T'&&!h?p:'';
+ if(/\}, then /.test(d))return p;
+ const rest=d.replace(LEAD,''),l=/^Every /.test(h)?'':h;
+ return l&&rest?`${l}: ${rest}`:rest||(l?l+'.':'')}).filter(Boolean).map(p=>p[0].toUpperCase()+p.slice(1)).join(' ');
+const jobs=(b,k)=>{const m=mine(b,k);return m.length?`<ul>${m.map(q=>{const p=part(q,k);return `<li>${esc(txt(q[1]))}${p?`: ${esc(txt(p))}`:''}</li>`}).join('')}</ul>`:`<p>${none(k)}</p>`};
 const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}${down[b.id]?' class="down"':''}><i>${sig(b.id)}</i><span>${b.n}${down[b.id]?' (down)':''}</span></a>`).join('')};
 const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur],g=GUIDE[cur],lootOpen=!fresh&&$('stage').querySelector('details')?.open;
  $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top"><div><h2>${b.n}</h2><p class="muted">${esc(x[2])}${down[cur]?', down':''}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}${edit?`<button data-down>${down[cur]?'Mark as alive':'Mark as down'}</button>`:''}</div></div>
