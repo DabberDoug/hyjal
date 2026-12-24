@@ -6,6 +6,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Added
 
+- Soft and hard reserves in each boss's loot list: who reserved each item, from this week's Soft Reserves link.
 - Logs in the menu, which opens the guild calendar on Warcraft Logs.
 - A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.

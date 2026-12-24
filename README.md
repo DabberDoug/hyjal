@@ -24,7 +24,7 @@ If your name isn't in the list, tell the raid leader. You can still read every b
 - How the fight goes, step by step, with a timeline
 - Good Comms: what to say when something happens to you
 - Every job in the raid, and every ability, most urgent first
-- Loot
+- Loot, with who soft reserved each item and what is hard reserved
 - Top DPS, once the boss is dead and the log is live
 
 ## If you're editing it
@@ -35,6 +35,7 @@ The site is one file, `index.html`, with no build step. GitHub Pages publishes w
 | --- | --- |
 | `index.html` | The whole site, including the bosses, jobs and roster |
 | `logs.json` | Parses from Warcraft Logs, updated automatically on raid nights |
+| `softres.json` | Soft and hard reserves, copied from this week's softres.it link |
 | `maps/` | Map backgrounds and icons |
 | `hero/` | The painted scene at the top, and its depth map for the moving mist and leaves |
 | `bosses/` | Boss banners |
@@ -45,6 +46,6 @@ See the [roadmap](ROADMAP.md) for what's next and the [changelog](CHANGELOG.md) 
 
 ## Credits
 
-Strategy is from [WoWF Guides](https://wowfguides.com/hyjal-summit/) and [Method](https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar). Loot lists and map backgrounds are from Method. Boss pictures are from [Talents Forever](https://talentsforever.com/raids/hyjal-summit), over Blizzard's Hyjal screenshots. Spec icons are Blizzard's, from Wowhead and Warcraft Logs. Parses are from [Warcraft Logs](https://forever.warcraftlogs.com/).
+Strategy is from [WoWF Guides](https://wowfguides.com/hyjal-summit/) and [Method](https://www.method.gg/wow-forever/raids/hyjal-summit/bandalar). Loot lists and map backgrounds are from Method. Boss pictures are from [Talents Forever](https://talentsforever.com/raids/hyjal-summit), over Blizzard's Hyjal screenshots. Spec icons are Blizzard's, from Wowhead and Warcraft Logs. Parses are from [Warcraft Logs](https://forever.warcraftlogs.com/). Reserves are from [softres.it](https://softres.it/).
 
 Fan-made, not affiliated with Blizzard.
