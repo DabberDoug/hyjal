@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-sNCetq+h8i/7++LIgP/Mad8D4fNguAnHO7XKaPyv7gA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-APuAx27hcQd3MLy5JQmghMZaH5TL2JWWRlHIWDOdv0U='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -150,6 +150,10 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 <nav class="tabbar" aria-label="Sections"><a id="t-bosses" href="#bosses">Bosses</a><a id="t-night" href="#night">My night</a><a id="t-raid" href="#raid">Roster</a></nav>
 <script>
 {
+// Browsers keep this page for up to 10 minutes. On every load, ask the site for the newest copy and reload once if it differs, so a normal refresh is enough.
+const page=d=>d.querySelector('style').textContent+d.body.textContent,shown=page(document);
+(async()=>{try{const r=await fetch(location.pathname,{cache:'no-cache'});if(!r.ok)return;const t=await r.text(),now=page(new DOMParser().parseFromString(t,'text/html'));
+ if(now===shown||sessionStorage.getItem('hyjal-new')===now)return;sessionStorage.setItem('hyjal-new',now);location.reload()}catch{}})();
 const C={d:'#ffab5c',p:'#f79ac4',w:'#d6b08c',s:'#7cbcff',h:'#b5dc7c',r:'#fff27a',m:'#6fd3f2',l:'#bdbcff',x:'#ffffff'};
 const B=[
 {id:'bandalar',n:'Bandalar',j:[
