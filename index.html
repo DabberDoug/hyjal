@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-5/5BkoZ5FIGkU9DT5nxY/6WyuShj+zI3m0gSrGQyuoM='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-t2EfS71aDC1wIU5epIqnYTdB3QzUG9qeJXovximvvog='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 /* Hyjal at dusk: forest greens and teal, with World Tree gold as the accent. */
 :root{color-scheme:dark;--bg:hsl(168 40% 7%);--up:hsl(168 28% 13%/.94);--up2:hsl(166 26% 21%);--well:hsl(168 34% 9%);--text:hsl(45 50% 96%);--muted:hsl(130 14% 80%);--accent:hsl(42 86% 69%);
---glass:hsl(168 30% 14%/.82);--edge:hsl(45 60% 85%/.2);--shade:hsl(170 60% 3%/.5);--ease:cubic-bezier(.22,1,.36,1);--bar:calc(5.5rem + env(safe-area-inset-bottom,0px))}
+--glass:hsl(168 30% 14%/.95);--edge:hsl(45 60% 85%/.2);--shade:hsl(170 60% 3%/.5);--ease:cubic-bezier(.22,1,.36,1);--bar:calc(5.5rem + env(safe-area-inset-bottom,0px))}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;min-height:100svh;background:var(--bg);color:var(--text);font:450 17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:var(--bar);hanging-punctuation:first last}
@@ -48,7 +48,7 @@ blockquote p{padding-left:1.35em}
 #wholist li{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px;border-radius:10px;font-size:17px;font-weight:650;color:var(--c);cursor:pointer}#wholist [aria-selected=true]{background:var(--up)}#wholist [aria-selected=true]::after{content:"\2713"}#wholist .on{background:var(--accent);color:var(--bg)}
 /* boss page */
 .qn{display:block;font-style:italic;margin-bottom:10px;font-size:14px;line-height:1.35;color:var(--muted)}
-.view{padding-block:36px 64px}.new{animation:in .45s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.view{padding-block:36px 64px}.new{animation:in .2s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.top p{margin-top:8px}.acts{display:flex;flex-wrap:wrap;gap:8px}
 .kill{margin-top:20px}.kill p{font-size:1.2rem;line-height:1.45;font-weight:550;max-width:70ch}
 .job{background:var(--accent);color:var(--bg);border-radius:24px;padding:20px 24px;margin-top:20px;box-shadow:0 14px 32px var(--shade);font-weight:550}.job b{color:inherit!important}.job li+li{margin-top:6px}
@@ -78,7 +78,7 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5em;
 #v-sources a{text-decoration:underline}#srcs{margin-top:8px}
 footer{padding-block:8px 32px;color:var(--muted);font-size:15px;font-weight:500}
 /* the dg glass tab bar */
-.tabbar{position:fixed;z-index:3;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;padding:5px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
+.tabbar{position:fixed;z-index:3;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;padding:5px;border-radius:999px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
 .tabbar a{display:flex;align-items:center;min-height:44px;padding:0 1.15rem;border-radius:999px;font-size:15px;font-weight:650;color:var(--muted);text-decoration:none;white-space:nowrap}.tabbar a[aria-current]{color:var(--text);background:hsl(45 70% 90%/.16)}
 @media(max-width:900px){.trail{height:auto;margin:22px 0 0;padding-bottom:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;pointer-events:auto}.trail>svg{display:none}.trail a{position:static;transform:none;width:auto;display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;font-size:15px}.trail i{width:40px;height:40px;margin:0;flex:none;box-shadow:none}.trail i svg{width:25px;height:25px}
 .two{grid-template-columns:minmax(0,1fr)}.stack{display:contents}.steps-card{order:1}.say{order:2}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.loot{columns:2}.abil li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.abil li>div:first-child{grid-column:1/-1}}
@@ -633,12 +633,12 @@ const VIEWS=['bosses','night','raid','sources'];
 $('srcs').innerHTML=B.map(b=>`<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[b.id]}">${b.n}</a></li>`).join('');
 // The character picker sits at the left of whichever section is open.
 const seat=v=>{const m=$('me'),a=$({bosses:'count',night:'np',raid:'rp'}[v]);if(!a||a.nextElementSibling===m)return;const f=document.activeElement===$('who');a.after(m);if(f)$('who').focus({preventScroll:true})};
-// Slow scroll to the boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
+// Quick scroll to the boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
 let gliding=0;const halt=()=>{cancelAnimationFrame(gliding);gliding=0};
 for(const e of ['wheel','touchstart','pointerdown','keydown'])addEventListener(e,halt,{passive:true});
 const glide=el=>{halt();const to=()=>Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,el.getBoundingClientRect().top+scrollY-20));
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo(0,to());
- const from=scrollY,ms=1200;let t0,n=0;const step=t=>{t0??=t;n++;if(n>4&&t-t0>400&&n/(t-t0)*1000<24)return scrollTo(0,to());const p=Math.min(1,(t-t0)/ms),e=p<.5?4*p**3:1-(2-2*p)**3/2;scrollTo(0,from+(to()-from)*e);gliding=p<1?requestAnimationFrame(step):0};gliding=requestAnimationFrame(step)};
+ const from=scrollY,ms=350;let t0,n=0;const step=t=>{t0??=t;n++;if(n>4&&t-t0>150&&n/(t-t0)*1000<24)return scrollTo(0,to());const p=Math.min(1,(t-t0)/ms),e=p<.5?4*p**3:1-(2-2*p)**3/2;scrollTo(0,from+(to()-from)*e);gliding=p<1?requestAnimationFrame(step):0};gliding=requestAnimationFrame(step)};
 $('trail').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)glide($('stage'))});
 const route=jump=>{const away=$('v-bosses').hidden;const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'bosses',isB=B.some(b=>b.id===h);
  if(isB&&h!==cur){cur=h;view=0;trail();stage(true)}
@@ -665,6 +665,10 @@ $('stage').addEventListener('click',e=>{const t=e.target.closest('button');if(!t
  if(t.dataset.view){view=+t.dataset.view;stage();$('stage').querySelector(`[data-view="${view}"]`).focus();return}
  if(t.dataset.go){location.hash=t.dataset.go;return}});
 addEventListener('hashchange',()=>route(true));
+// Fetch a boss's pictures before they are needed: when a finger or mouse reaches the link, and the next boss once the page is quiet.
+const got=new Set,early=id=>{if(got.has(id)||!B.some(b=>b.id===id))return;got.add(id);for(const u of[`maps/${id}.webp`,`bosses/${id}.webp?v=2`])new Image().src=u};
+for(const e of['pointerover','focusin','touchstart'])$('trail').addEventListener(e,e=>{const a=e.target.closest('a');if(a)early(a.hash.slice(1))},{passive:true});
+const next=()=>early(B[B.findIndex(b=>b.id===cur)+1]?.id);addEventListener('load',()=>setTimeout(next,1500));addEventListener('hashchange',()=>setTimeout(next,1500));
 // If the device can't hold 24 frames a second while something moves, turn all movement off. A page behind another window is slowed by the browser, so it isn't judged. The hero checks itself.
 let watching=false;const frames=e=>{if(watching||!document.hasFocus()||e.target.id==='air'||e.animationName==='pulse')return;watching=true;let n=0,t0;const f=t=>{t0??=t;n++;if(t-t0<350)return requestAnimationFrame(f);watching=false;if(document.hasFocus()&&(n-1)/(t-t0)*1000<24)document.documentElement.classList.add('still')};requestAnimationFrame(f)};
 addEventListener('animationstart',frames);addEventListener('transitionrun',frames);
@@ -709,30 +713,35 @@ vec2 p=vec2(mix(.832+(h(e+.3)-.5)*.36,h(e+.3),big),.86-k*(.5+.42*h(e+.4)));if(b>
 vec2 q=(C.xy+p*C.zw)/R;gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,0.,1.);gl_PointSize=Z*mix(mix(9.+12.*h(i+.6),30.,big),30.,b);
 o=smoothstep(0.,.12,k)*smoothstep(1.,.55,k)*(.6+.4*sin(t*(2.+3.*h(i+.8))+i))*mix(1.,.4,big);}`;
 const PF='precision mediump float;varying float o,b;void main(){float d=length(gl_PointCoord-.5)*2.;float a=(exp(-d*d*22.)+.32*exp(-d*d*5.))*smoothstep(1.,.7,d)*o;gl_FragColor=vec4(mix(vec3(1.,.46,.14),vec3(.35,.75,1.),b)*a*.95+mix(vec3(.6,.45,.25),vec3(.5,.55,.5),b)*exp(-d*d*50.)*o,0.);}';
-let gl,A,E,qb,pb,q=1,on=false,seen=true,raf=0,last=0,T=20,slow=0,cnt=0;const N=190;
-const prog=(v,f)=>{const p=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(p,o)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error('hero: '+gl.getProgramInfoLog(p));const u={p};for(const k of'SDRCtZ')u[k]=gl.getUniformLocation(p,k);return u};
+let gl,A,E,qb,pb,q=1,on=false,seen=true,raf=0,last=0,T=20,slow=0,cnt=0;const N=190;let run=0,ready=false;
+const prog=(v,f)=>{const p=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(p,o)}gl.linkProgram(p);return p};
+const uni=p=>{if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error('hero: '+gl.getProgramInfoLog(p));const u={p};for(const k of'SDRCtZ')u[k]=gl.getUniformLocation(p,k);return u};
 const buf=a=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.STATIC_DRAW);return b};
 const tex=(k,m)=>{gl.activeTexture(gl.TEXTURE0+k);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m)};
 let view4=[0,0,1,1],z=1;
-const size=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;z=Math.min(devicePixelRatio||1,1.5,Math.sqrt(1.2e6/(w*h)))*q;cv.width=Math.round(w*z);cv.height=Math.round(h*z);
+const size=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;z=Math.min(devicePixelRatio||1,1.5,Math.sqrt(8e5/(w*h)))*q;cv.width=Math.round(w*z);cv.height=Math.round(h*z);
  const a=img.naturalWidth/img.naturalHeight,sw=Math.max(w,h*a),sh=sw/a,[fx,fy]=getComputedStyle(img).objectPosition.split(' ').map(v=>parseFloat(v)/100);view4=[(w-sw)*fx*z,(h-sh)*fy*z,sw*z,sh*z]};
 const draw=()=>{gl.viewport(0,0,cv.width,cv.height);for(const[u,b,k,mode,c]of[[A,qb,2,gl.TRIANGLES,3],[E,pb,1,gl.POINTS,N]]){gl.useProgram(u.p);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.vertexAttribPointer(0,k,gl.FLOAT,false,0,0);
  gl.uniform2f(u.R,cv.width,cv.height);gl.uniform4f(u.C,...view4);gl.uniform1f(u.t,T);if(u===A){gl.uniform1i(u.S,0);gl.uniform1i(u.D,1);gl.disable(gl.BLEND)}else{gl.uniform1f(u.Z,z);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE)}gl.drawArrays(mode,0,c)}};
 const off=()=>{on=false;cancelAnimationFrame(raf);raf=0;cv.classList.remove('lit')};
-// Full speed, or 30 pictures a second once another window (the game) has had focus for 30 seconds.
-// If the device can't keep up: fewer pixels first, then a steady 30, then leave the painting still.
-let away=0,cap=0,was=0;
-const judge=ms=>{if(was){if(ms>was*.85){q=1;cap=1}was=0;size();return}if(cap){if(ms>50)off();return}if(ms>23){if(q>.6){was=ms;q*=.7;size()}else cap=1}};
+// 30 pictures a second, which leaves the device room for scrolling.
+// If the device can't keep up: fewer pixels first, then leave the painting still.
+const judge=ms=>{if(ms<45)return;if(q>.6){q*=.7;size()}else off()};
 const loop=now=>{raf=0;if(!on||!seen||document.hidden)return;if(document.documentElement.classList.contains('still'))return off();raf=requestAnimationFrame(loop);
- const focus=document.hasFocus();if(focus)away=0;else away||=now;const dt=now-last;if(dt<(cap||away&&now-away>3e4?30:12))return;last=now;
- if(dt<400){T+=dt/1000;if(!focus)slow=cnt=0;else{slow+=dt;if(++cnt===60){judge(slow/cnt);slow=cnt=0}}}draw()};
+ const focus=document.hasFocus(),dt=now-last;if(dt<30)return;last=now;
+ if(dt<400){T+=dt/1000;if(!focus)slow=cnt=0;else{slow+=dt;if(++cnt===30){judge(slow/cnt);slow=cnt=0}}}draw()};
 const go=()=>{if(on&&seen&&!raf){last=performance.now();slow=cnt=0;raf=requestAnimationFrame(loop)}};
-const start=async()=>{if(calm.matches||on)return;try{if(!gl){const m=new Image;m.src='hero/depth.webp';await Promise.all([img,m].map(i=>i.complete&&i.naturalWidth?0:new Promise((y,n)=>{i.addEventListener('load',y);i.addEventListener('error',()=>n(Error('picture missing')))})));if(gl)return;gl=cv.getContext('webgl',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});if(!gl)throw Error('no WebGL');if(gl.isContextLost()){gl=null;return}
-  A=prog(VS,FS);E=prog(PV,PF);qb=buf([-1,-1,3,-1,-1,3]);pb=buf(Array.from({length:N},(_,i)=>i+1));gl.enableVertexAttribArray(0);tex(0,img);tex(1,m);}
-  if(calm.matches)return;size();on=true;draw();cv.classList.add('lit');go()}catch(e){off();console.warn('The hero stays still.',e.message)}};
+// Building the effects can take seconds, and asking for the result early freezes the whole page. So the browser builds them in the background, and the painting shows until they are done.
+const start=async()=>{if(calm.matches||on)return;const me=++run;try{if(!ready){const m=new Image;m.src='hero/depth.webp';await Promise.all([img,m].map(i=>i.complete&&i.naturalWidth?0:new Promise((y,n)=>{i.addEventListener('load',y);i.addEventListener('error',()=>n(Error('picture missing')))})));if(me!==run)return;gl=cv.getContext('webgl',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});if(!gl)throw Error('no WebGL');if(gl.isContextLost()){gl=null;return}
+  const ps=[prog(VS,FS),prog(PV,PF)],bg=gl.getExtension('KHR_parallel_shader_compile');
+  while(bg&&!ps.every(p=>gl.getProgramParameter(p,bg.COMPLETION_STATUS_KHR))){await new Promise(y=>setTimeout(y,50));if(me!==run)return}
+  [A,E]=ps.map(uni);qb=buf([-1,-1,3,-1,-1,3]);pb=buf(Array.from({length:N},(_,i)=>i+1));gl.enableVertexAttribArray(0);tex(0,img);tex(1,m);ready=true}
+  if(calm.matches)return;size();on=true;draw();cv.classList.add('lit');go()}catch(e){if(me!==run)return;off();console.warn('The hero stays still.',e.message)}};
 new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;go()}).observe(box);document.addEventListener('visibilitychange',go);
 new ResizeObserver(()=>{if(on){size();draw()}}).observe(box);
 // The graphics driver can drop the picture, for example when a game starts. Show the painting, then carry on once it is back.
-cv.addEventListener('webglcontextlost',e=>{e.preventDefault();gl=null;off()});cv.addEventListener('webglcontextrestored',start);calm.addEventListener('change',()=>calm.matches?off():start());start()})();
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();run++;ready=false;gl=null;off()});cv.addEventListener('webglcontextrestored',start);calm.addEventListener('change',()=>calm.matches?off():start());
+// The page itself comes first: start the moving picture once everything else has loaded.
+const first=()=>setTimeout(start,1000);document.readyState==='complete'?first():addEventListener('load',first)})();
 {const h=location.hash.slice(1);if(B.some(b=>b.id===h))cur=h}trail();stage();route(false);all();board();tick();setInterval(tick,1000);pull();setInterval(pull,6e4);document.addEventListener('visibilitychange',pull);
 }</script></body></html>
