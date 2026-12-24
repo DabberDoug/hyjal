@@ -6,6 +6,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Added
 
+- A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
 - A leaderboard beside the title, with the last boss killed and the best parses of the raid. Each player has their spec icon.
 - Top DPS on a boss's page after the kill.
@@ -16,12 +17,17 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - New link preview picture and tab icon, matching the green and gold page.
+- The page is faster. It no longer freezes while it loads, and the moving picture at the top takes less work to draw.
+- The top of the page is now a painted Hyjal at dusk that moves: the World Tree glows over the Well of Eternity, embers and wisps rise, and fire falls from the sky. It stays still for anyone who has reduced motion turned on, and on devices that can't keep up.
 - A normal refresh now shows the newest version of the page. No more Ctrl+Shift+R.
 - "Your job" shows only your own part of each job, not everyone's.
 - Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
+- The Haunted follows our own strat: tank her at the edge, at the X, then the Circle, then the Triangle. When she teleports to the middle, players with Soul Rip stand still and everyone else runs in.
+- Anara Chillwind follows our own strat: start at Circle, then move Diamond, Triangle, Moon after each Starfall. Players with Marks go back one symbol. The map now has north at the top.
+- Elder Minderel follows our own strat: ranged and healers stack in the middle to reach both icebergs, and Seaweed kites each Druid of the Claw into the group to be stunned and killed.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
 - New forest green and gold look, with each boss in their own banner and their arena behind the page.
-- Choosing a boss glides down to it.
+- Choosing a boss glides slowly down to it.
 - Good Comms sits right under the timeline.
 
 ### Removed

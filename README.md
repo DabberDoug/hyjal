@@ -36,6 +36,7 @@ The site is one file, `index.html`, with no build step. GitHub Pages publishes w
 | `index.html` | The whole site, including the bosses, jobs and roster |
 | `logs.json` | Parses from Warcraft Logs, updated automatically on raid nights |
 | `maps/` | Map backgrounds and icons |
+| `hero/` | The painted scene at the top, and its depth map for the moving mist and leaves |
 | `bosses/` | Boss banners |
 
 The page only runs a script that matches the `sha256` code at the top of `index.html`. If you change the script, update that code too, or no bosses will show.

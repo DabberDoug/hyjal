@@ -13,16 +13,16 @@ The order is a suggestion. Nothing here has a date.
 
 ## Next: our own strat on every boss
 
-Bandalar has been reworked around how Notice does the fight. The other 12 still follow the public guides. Each one needs its jobs, map, steps and Good Comms checked against what we do.
+Bandalar, The Haunted and Anara Chillwind have been reworked around how Notice does the fight. The other 10 still follow the public guides. Each one needs its jobs, map, steps and Good Comms checked against what we do.
 
 - [x] Bandalar
 - [ ] Ancient of Decay
 - [ ] Old Gloomlurker (a waterfall version was tried and undone on December 24)
 - [ ] Gharalis
-- [ ] The Haunted
+- [x] The Haunted
 - [ ] Time-Lost Battalion
 - [ ] Sylvestris Dusksong
-- [ ] Anara Chillwind
+- [x] Anara Chillwind
 - [ ] Elder Minderel
 - [ ] Tracker Stillwind
 - [ ] Council of Thorns

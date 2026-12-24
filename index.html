@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DpV3u3xE3oOIpLSezucmURFJ1j0xsfe0qldHjr+49Qo='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QmsGkMfrz/VAforoncW9nRSMG44oeFpXrPohGdsnH9E='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
-<meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over a green mountain at night, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
 <style>
-/* Hyjal at night: forest greens and teal, with World Tree gold as the accent. */
+/* Hyjal at dusk: forest greens and teal, with World Tree gold as the accent. */
 :root{color-scheme:dark;--bg:hsl(168 40% 7%);--up:hsl(168 28% 13%/.94);--up2:hsl(166 26% 21%);--well:hsl(168 34% 9%);--text:hsl(45 50% 96%);--muted:hsl(130 14% 80%);--accent:hsl(42 86% 69%);
---glass:hsl(168 30% 14%/.82);--edge:hsl(45 60% 85%/.2);--shade:hsl(170 60% 3%/.5);--ease:cubic-bezier(.22,1,.36,1);--bar:calc(5.5rem + env(safe-area-inset-bottom,0px))}
+--glass:hsl(168 30% 14%/.95);--edge:hsl(45 60% 85%/.2);--shade:hsl(170 60% 3%/.5);--ease:cubic-bezier(.22,1,.36,1);--bar:calc(5.5rem + env(safe-area-inset-bottom,0px))}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;min-height:100svh;background:var(--bg);color:var(--text);font:450 17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:var(--bar);hanging-punctuation:first last}
@@ -24,12 +24,14 @@ button:active{transform:scale(.96)}
 .me{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-weight:700;font-size:1.25rem;margin-top:10px}#whol{white-space:nowrap}.view>h2+p,.sec>h2+p{margin-top:.6rem}
 /* hero */
 .hero{position:relative;overflow:hidden;padding-top:28px}.art{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(#000 84%,transparent);mask-image:linear-gradient(#000 84%,transparent)}
-.intro{position:relative;padding-top:8px;display:grid;gap:10px}.count{font-size:1.25rem;font-weight:700}
+/* The painted hero, with the moving picture (#air) fading in over it. object-position keeps the World Tree clear of the leaderboard. */
+.art img,.art canvas{position:absolute;inset:0;display:block;width:100%;height:100%}.art img{object-fit:cover;object-position:70% 35%}#air{opacity:0;transition:opacity 1.2s}#air.lit{opacity:1}@media(max-width:1150px){.art img{object-position:55% 100%}}@media(max-width:900px){.art img{object-position:91% 100%}}
+.intro{position:relative;padding-top:8px;display:grid;gap:10px}.count{font-size:1.25rem;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}#sr{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border-radius:14px;background:linear-gradient(110deg,transparent 42%,hsl(45 100% 96%/.85) 50%,transparent 58%) 100% 0/250% 100% no-repeat var(--accent);color:var(--bg);font-size:1.0625rem;text-decoration:none;text-shadow:none;box-shadow:0 6px 18px var(--shade);transition:transform .4s cubic-bezier(.3,2.6,.5,1)}#sr::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 2px var(--accent),0 0 22px 6px hsl(42 90% 65%/.6);pointer-events:none;transform:none!important;animation:pulse 1.8s ease-in-out infinite alternate}#sr:focus-visible{transform:scale(1.08)}@media(hover:hover){#sr:hover{transform:scale(1.08) rotate(-1.5deg);background-position:0 0;transition:transform .4s cubic-bezier(.3,2.6,.5,1),background-position .7s var(--ease)}}#sr:active{transform:scale(.94);transition-duration:.12s}@media(max-width:480px){.count{font-size:1.125rem;column-gap:10px}#sr{font-size:1rem;padding:0 .75rem}}
 .trail{position:relative;height:clamp(300px,46svh,400px);margin-top:-70px;pointer-events:none}.trail>svg{position:absolute;inset:0;width:100%;height:100%}
 .trail a{pointer-events:auto;position:absolute;transform:translate(-50%,-28px);width:88px;text-align:center;text-decoration:none;font-size:14px;line-height:1.15;font-weight:650}
 .trail i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:hsl(168 40% 12%);box-shadow:inset 0 0 0 2px hsl(42 60% 66%/.55),0 6px 16px var(--shade);transition:transform .2s var(--ease),background-color .3s,color .3s}
-.trail i svg{width:32px;height:32px}.trail a:hover i{transform:scale(1.08)}
-.trail a[aria-current] i{background:var(--accent);color:var(--bg)}.trail a{text-shadow:0 1px 3px hsl(170 60% 4%),0 0 10px hsl(170 60% 4%)}.trail polyline{stroke:hsl(42 80% 78%)}
+.trail i svg{width:32px;height:32px}.trail a:hover i{transform:scale(1.08)}.trail i{position:relative}.trail a[aria-current] i::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 2px var(--accent),0 0 22px 6px hsl(42 90% 65%/.6);animation:pulse 3.2s ease-in-out infinite alternate}@keyframes pulse{from{opacity:.25;transform:scale(1)}to{opacity:.9;transform:scale(1.1)}}
+.trail a[aria-current] i{background:var(--accent);color:var(--bg)}.trail a{text-shadow:0 1px 2px hsl(230 60% 5%),0 0 3px hsl(230 60% 5%),0 0 6px hsl(230 60% 5%),0 0 14px hsl(230 60% 5%)}.trail polyline{stroke:hsl(42 80% 78%)}
 .mk{background:var(--accent);color:var(--bg);border-radius:.3em;padding:.06em .16em;margin-inline:-.16em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* panels: a title bar with a coloured edge, then one block per item */
 .card{background:var(--up);border-radius:18px;padding:0 20px 20px;box-shadow:0 10px 28px var(--shade);overflow:clip}
@@ -44,7 +46,7 @@ blockquote p{padding-left:1.35em}
 #wholist li{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 14px;border-radius:10px;font-size:17px;font-weight:650;color:var(--c);cursor:pointer}#wholist [aria-selected=true]{background:var(--up)}#wholist [aria-selected=true]::after{content:"\2713"}#wholist .on{background:var(--accent);color:var(--bg)}
 /* boss page */
 .qn{display:block;font-style:italic;margin-bottom:10px;font-size:14px;line-height:1.35;color:var(--muted)}
-.view{padding-block:36px 64px}.new{animation:in .45s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.view{padding-block:36px 64px}.new{animation:in .2s var(--ease)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}.top p{margin-top:8px}.acts{display:flex;flex-wrap:wrap;gap:8px}
 .kill{margin-top:20px}.kill p{font-size:1.2rem;line-height:1.45;font-weight:550;max-width:70ch}
 .job{background:var(--accent);color:var(--bg);border-radius:24px;padding:20px 24px;margin-top:20px;box-shadow:0 14px 32px var(--shade);font-weight:550}.job b{color:inherit!important}.job li+li{margin-top:6px}
@@ -71,13 +73,13 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5em;
 #v-sources a{text-decoration:underline}#srcs{margin-top:8px}
 footer{padding-block:8px 32px;color:var(--muted);font-size:15px;font-weight:500}
 /* tab bar */
-.tabbar{position:fixed;z-index:3;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;padding:5px;border-radius:999px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
+.tabbar{position:fixed;z-index:3;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);display:flex;padding:5px;border-radius:999px;background:var(--glass);box-shadow:inset 0 0 0 1px var(--edge),0 18px 44px var(--shade)}
 .tabbar a{display:flex;align-items:center;min-height:44px;padding:0 1.15rem;border-radius:999px;font-size:15px;font-weight:650;color:var(--muted);text-decoration:none;white-space:nowrap}.tabbar a[aria-current]{color:var(--text);background:hsl(45 70% 90%/.16)}
 @media(max-width:900px){.trail{height:auto;margin:22px 0 0;padding-bottom:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;pointer-events:auto}.trail>svg{display:none}.trail a{position:static;transform:none;width:auto;display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;font-size:15px}.trail i{width:40px;height:40px;margin:0;flex:none;box-shadow:none}.trail i svg{width:25px;height:25px}
 .two{grid-template-columns:minmax(0,1fr)}.stack{display:contents}.steps-card{order:1}.say{order:2}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.loot{columns:2}.abil li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.abil li>div:first-child{grid-column:1/-1}}
 @media(max-width:640px){.map>svg{width:calc(100% + 28px);margin-inline:-14px;border-radius:0}.card{padding:0 14px 14px}.card>h3,.card>summary{margin:0 -14px 14px;padding-inline:14px}.roles{columns:1}.map text{font-size:19px;stroke-width:5px}.map .cp{font-size:15px}.night,.abil li{grid-template-columns:minmax(0,1fr)}.loot{columns:1}.board{gap:14px}}
-.still *,.still{animation:none!important;transition:none!important}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.still *,.still,.still ::before,.still ::after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 /* Scenery: the open boss's own arena fills the page behind everything, and shows clearly in the banner with their name. */
 body{--scene:url(maps/bandalar.webp);--lift:1}
 body:has(.trail a[href="#bandalar"][aria-current]){--scene:url(maps/bandalar.webp)}
@@ -105,32 +107,16 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 .view>h2,.view>p,footer{text-shadow:0 1px 4px hsl(170 60% 4%)}
 /* Soft shade that travels with the text, so snowcaps never wash it out at any width. */
 .intro::before{content:"";position:absolute;inset:-70px auto -60px -160px;width:min(760px,calc(100% + 320px));background:radial-gradient(closest-side,hsl(185 55% 8%/.78),hsl(185 55% 8%/.7) 45%,hsl(185 55% 8%/.3) 75%,transparent);pointer-events:none}.intro>*{position:relative}
-.intro{text-shadow:0 1px 4px hsl(170 60% 4%/.8)}#who{text-shadow:none}@media(max-width:900px){.art{filter:brightness(.62)}}
+.intro{text-shadow:0 1px 4px hsl(170 60% 4%/.8)}#who{text-shadow:none}@media(max-width:900px){.art::after{content:"";position:absolute;inset:0;background:#00000061}}
 /* leaderboard beside the title */
-.hero>.in{position:relative}.ranks{position:absolute;z-index:2;top:8px;left:clamp(440px,41%,560px);width:min(420px,38%);background:var(--up);border-radius:18px;box-shadow:0 10px 28px var(--shade);padding:14px 18px 12px}
+.hero>.in{position:relative}.ranks{position:absolute;z-index:2;top:8px;left:clamp(452px,48.5%,600px);width:min(420px,38%);background:var(--up);border-radius:18px;box-shadow:0 10px 28px var(--shade);padding:14px 18px 12px}
 .ranks header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}.ranks h2{font-size:1.15rem;line-height:1.25;letter-spacing:0}
 .ranks nav{display:flex;gap:2px;flex:none}.ranks button{min-height:36px;padding:4px 11px;font-size:14px;background:transparent;color:var(--muted);border-radius:10px}.ranks button[aria-pressed=true]{background:var(--up2);color:var(--text)}
 .ranks li{display:grid;grid-template-columns:1.1em minmax(0,1fr) auto auto;gap:10px;align-items:baseline;padding:3px 0;line-height:1.3}.ranks li>span{color:var(--muted);font-weight:700}.ranks li div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ranks li small{display:inline;margin-left:8px}.ranks .pc{font-size:1.25rem;font-weight:750;text-align:right}.ranks li>i{width:24px;height:24px;align-self:center;border-radius:5px;background:50%/28px no-repeat}
 @media(max-width:900px){.ranks{position:static;width:auto;max-width:480px;margin-top:20px}}@media(max-width:640px){.ranks header{min-height:69px}.ranks li{min-height:48px;align-items:center}.ranks li div{white-space:normal}.ranks li small{display:block;margin:0}.ranks button{min-height:44px}}
 </style></head><body>
-<main><div id="v-bosses"><div class="hero"><svg class="art" viewBox="0 0 1400 640" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071421"/><stop offset=".3" stop-color="#0f3040"/><stop offset=".52" stop-color="#2a6468"/><stop offset=".68" stop-color="#c08a56"/></linearGradient>
-<linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fe0a8" stop-opacity="0"/><stop offset=".5" stop-color="#5fe0a8" stop-opacity=".12"/><stop offset="1" stop-color="#5fe0a8" stop-opacity=".26"/></linearGradient>
-<linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#33231b"/><stop offset=".5" stop-color="#5d402c"/><stop offset="1" stop-color="#95683f"/></linearGradient>
-<radialGradient id="gl"><stop offset="0" stop-color="#ffd98a" stop-opacity=".6"/><stop offset=".4" stop-color="#ffcf7a" stop-opacity=".34"/><stop offset=".75" stop-color="#ffc66a" stop-opacity=".08"/><stop offset="1" stop-color="#ffc66a" stop-opacity="0"/></radialGradient></defs>
-<path fill="url(#sky)" d="M0 0H1400V640H0z"/><g fill="#fff" id="stars"></g>
-<path fill="url(#au)" d="M0 60Q220 130 460 50T900 90T1400 40V210Q1150 250 900 215T460 230T0 220z"/>
-<g class="moon"><circle cx="872" cy="84" r="36" fill="#f3ead0"/><circle cx="860" cy="75" r="7" fill="#dccfae"/><circle cx="883" cy="97" r="5" fill="#dccfae"/></g>
-<circle cx="1160" cy="190" r="300" fill="url(#gl)"/>
-<path fill="#2c5560" d="M0 420L130 330 240 390 390 270 520 370 680 290 820 380 1000 300 1400 390V640H0z"/><path fill="#b7d6d2" d="M390 270L345 302 378 300 394 316 420 298 442 308zM680 290L640 318 676 312 700 324 716 310z"/>
-<path fill="url(#tr)" d="M1095 460Q1140 380 1128 270Q1080 220 1020 205Q1090 205 1134 240Q1140 190 1112 140Q1150 180 1158 232Q1190 170 1240 150Q1196 200 1188 254Q1240 224 1300 226Q1226 246 1192 290Q1186 390 1245 460z"/>
-<path fill="#12463a" d="M940 190Q930 130 990 112Q990 50 1060 52Q1100 0 1165 26Q1230 -6 1272 44Q1345 44 1350 106Q1400 140 1372 196Q1340 240 1286 214Q1240 246 1196 212Q1150 240 1108 208Q1060 240 1020 212Q966 232 940 190z"/>
-<path fill="#1f6c50" d="M985 150Q990 84 1060 88Q1096 34 1160 58Q1220 26 1262 74Q1326 74 1332 124Q1290 100 1252 130Q1206 98 1164 132Q1116 100 1078 138Q1030 112 985 150z"/>
-<path fill="#62b981" d="M1060 78Q1100 38 1156 56Q1206 34 1246 70Q1204 62 1172 86Q1112 60 1060 78z"/>
-<path fill="#1a4239" d="M0 520Q160 470 300 500T600 440 840 400 1040 340Q1160 310 1400 360V640H0z"/><path fill="#28594a" d="M600 440Q720 430 840 400T1040 340Q1160 310 1260 332Q1120 340 1020 390T760 460z"/>
-<path fill="#102f29" d="M0 580Q200 530 420 560T900 510 1400 470V640H0z"/>
-<g fill="#081c19" id="pines"></g><path fill="#0b1a18" d="M0 626Q400 596 760 618T1400 600V640H0z"/></svg>
-<div class="in"><div class="intro"><h1>Hyjal Summit <span class="host">Hosted by &lt;Notice&gt;</span></h1><p><span id="when"></span><br><span id="loc"></span></p><p class="count num" id="count"></p><div class="me" id="me"><span id="whol">I’m playing</span><button type="button" id="who" aria-haspopup="listbox" aria-expanded="false" aria-controls="wholist" aria-labelledby="whol whot"><span id="whot">Pick yourself</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5L8 10.5L13 5.5"/></svg></button></div></div><section class="ranks" id="ranks" aria-labelledby="rkh" hidden><header><div><h2 id="rkh"></h2><small id="rkd"></small></div><nav aria-label="Leaderboards"><button type="button" data-rk="0" aria-pressed="true">Last boss</button><button type="button" data-rk="1" aria-pressed="false">Whole raid</button></nav></header><ol id="rkl"></ol></section><nav class="trail" id="trail" aria-label="Bosses"></nav></div></div>
+<main><div id="v-bosses"><div class="hero"><div class="art" aria-hidden="true"><img src="hero/scene.webp" alt="" width="2100" height="960"><canvas id="air"></canvas></div>
+<div class="in"><div class="intro"><h1>Hyjal Summit <span class="host">Hosted by &lt;Notice&gt;</span></h1><p><span id="when"></span><br><span id="loc"></span></p><p class="count num" id="count"><span id="pull"></span><a id="sr" href="https://softres.it/raid/NbWngmXa" target="_blank" rel="noopener">Soft Reserves</a></p><div class="me" id="me"><span id="whol">I’m playing</span><button type="button" id="who" aria-haspopup="listbox" aria-expanded="false" aria-controls="wholist" aria-labelledby="whol whot"><span id="whot">Pick yourself</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5L8 10.5L13 5.5"/></svg></button></div></div><section class="ranks" id="ranks" aria-labelledby="rkh" hidden><header><div><h2 id="rkh"></h2><small id="rkd"></small></div><nav aria-label="Leaderboards"><button type="button" data-rk="0" aria-pressed="true">Last boss</button><button type="button" data-rk="1" aria-pressed="false">Whole raid</button></nav></header><ol id="rkl"></ol></section><nav class="trail" id="trail" aria-label="Bosses"></nav></div></div>
 <section class="view" id="stage"></section></div>
 <section class="view in" id="v-night" hidden><h2 id="nh">My night</h2><p id="np" class="muted"></p><div class="night" id="jobs"></div></section>
 <section class="view in" id="v-raid" hidden><h2>The raid</h2><p id="rp" class="muted"></p><div class="board" id="board"></div></section>
@@ -200,16 +186,18 @@ k:'He heals any Horror within 30 yards of him. When someone calls a marker, Cas 
 t:[['Rotting Spit','0:11','18 sec'],['Boiling Scream','0:14','20 to 35 sec'],['Reeking Miasma','0:15','18 sec'],['Vicious Bite','0:20','20 sec']],
 k:'Miasma: step into the water, then get straight out before the next Scream boils it. Save DPS cooldowns for Kathris. She is out for 30 seconds, and getting her to 40% ends the fight.'},
 {id:'haunted',n:'The Haunted',j:[
-['T','Boss','Cas first, then dwreckdya, in the middle. Taunt after every Shrouding Bolt.'],
+['T','Boss','Cas first, then dwreckdya, starting at the X on the left edge. Taunt after every Shrouding Bolt.'],
+['T','Move her','Cas and dwreckdya: whoever has her walks her to the next spot once the ghosts are dead. X until 30%, Circle until 20%, Triangle until 10%.'],
 ['D','Kick team A','Samsquash, then {E1}'],['D','Kick team B','Pick Pocalypse, then doug'],['D','Kick backup','{E2}, Nachojr'],
 ['D','Decurse','Nachojr: Group 1. 66th: Group 2. {R1}: Group 3. {R2}: Group 4.'],
 ['D','Stun ghosts','Samsquash, Pick Pocalypse, Breadly, Athanasios. Closest to her first. Slows do not work.'],
 ['D','Holy Wrath order','Athanasios, then Breadly, then dwreckdya when not tanking'],
-['P','Soul Rip on you','Run to the spot for that wave, past the stone ring. Near each other, not on top of each other.'],
+['P','Soul Rip on you','Do not move. Stay at the edge until it bursts, then run in.'],
+['P','No Soul Rip','When she teleports to the middle, run in right away, away from the players who have it. Then kill the ghosts.'],
 ['H','Haunt cooldowns','rocketrabbit, then {R1}, then Solenya, then {R2}, one per Haunt'],
 ['H','Heal tanks','{R2} and rocketrabbit']],
 t:[['Shrouding Bolt','0:06','23+ sec'],['Shriek (kick)','0:07','20 sec'],['Tortured Mind (curse)','0:16','about 1 min'],['Haunt','0:22','about 1 min'],['Soul waves','30%, 20%, 10%','']],
-k:'Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill them before they reach her. At 10%, kill all the ghosts or ignore them and burn her: call it before the pull.',
+k:'We fight at the edge. At 30%, 20% and 10% she teleports to the middle. Soul Rip on you: do not move. Everyone else: run in. Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill them before they reach her. At 10%, kill all the ghosts or ignore them and burn her: call it before the pull.',
 },
 {id:'battalion',n:'Time-Lost Battalion',j:[
 ['T','Vaelorian','Cas opens. On Chaos Brand, dwreckdya taunts and Cas walks the fire north, away from the raid.'],
@@ -242,26 +230,27 @@ t:[['Ricochet','','11 sec'],['Charged Shot (swap)','','17 sec'],['Rain of Arrows
 k:'Ruination kills whoever still has it, so decurse at once. Rain of Arrows: step out, but never into another player, because a Leap may be next.',
 },
 {id:'anara',n:'Anara Chillwind',j:[
-['T','Boss','Cas first, on the ring to the right of the bridge. Then dwreckdya. Taunt on every Lunar and Umbral Fire.'],
+['T','Boss','Cas first, on the ring by Circle (south). Then dwreckdya. Taunt on every Lunar and Umbral Fire, and keep her next to the raid.'],
 ['T','Tank with Fire','Run to the far side of the ring and get dispelled there, within 4 seconds'],
-['P','Raid','One loose stack behind her, outside the ring'],
-['P','Lunar Marks','Go back toward the bridge, behind the raid. Near each other, not stacked.'],
-['P','Starfall','When the cast ENDS, everyone takes a few steps clockwise together'],
-['P','Umbral Marks','Get dispelled in a line beside the old Lunar stars. The black holes swallow them.'],
+['P','Raid','Start in one loose stack at Circle (south), outside the ring. Then move together: Diamond, Triangle, Moon.'],
+['P','Lunar Marks','Run back one symbol behind the raid, then get dispelled. Raid at Circle: go to Star. Raid at Diamond: go to Circle. Raid at Moon: go to Triangle.'],
+['P','Starfall','When the cast ENDS, everyone runs to the next symbol together: Circle, Diamond, Triangle, Moon'],
+['P','Umbral Marks','Run back one symbol behind the raid. Get dispelled in a line beside the old Lunar stars, so the black holes swallow them.'],
 ['D','Dispel tank Fire','rocketrabbit. Backup: {SP}.'],
 ['D','Dispel Marks','Athanasios, Breadly, {SP}, up to 2 players each. Only when they are in place.'],
 ['H','Heal tanks','{R1} and {R2}'],['H','Heal raid','rocketrabbit and Solenya'],['H','Singularity','Every healer uses a cooldown']],
 t:[['Lunar Fire','0:10, 0:42',''],['Lunar Mark','0:14, 0:36, 1:00',''],['Starfall','0:21, 0:40, 0:58',''],['Lunar Cascade','about 1:03',''],['Umbral Mark','1:24, 1:55',''],['Umbral Fire','1:33, 2:05',''],['Singularity','2:20','']],
-k:'Marks go backward, the raid goes clockwise, and the two never cross. For Cascade, stand on the side where you will fight Umbral. Singularity: get far away from the middle, or it kills you.',
+k:'The raid goes Circle, Diamond, Triangle, Moon. Marked players go back one symbol, so the two never cross. For Cascade, stand on the side where you will fight Umbral. Singularity: get far away from the middle, or it kills you.',
 },
 {id:'minderel',n:'Elder Minderel',j:[
 ['T','Sylandris','Cas, on her own side. Kill her first.'],
 ['T','Aelandra','dwreckdya, on her own side. Keep the two apart: they hit 15% harder together.'],
 ['T','Sentinels','dwreckdya: gather them. Cas: take any that come to the left side.'],
 ['T','Minderel','Cas first. Swap on every Faerie Fire. The other tank holds all the adds, Talons too.'],
-['D','Druid of the Claw','Seaweed kites every one, slowed, far from the raid. Rogues and paladins stun it.'],
+['D','Druid of the Claw','Seaweed: slow each one and kite it into the group in the middle. Rogues and paladins: stun it there. Everyone: kill it fast.'],
 ['P','Kill order','Claw, then Talons, then Huntresses or Minderel. Melee cleave Sentinels on the tank.'],
-['P','Talons, left iceberg','{L1}, {L2}, Nachojr'],['P','Talons, right iceberg','{L3}, {SP}, 66th'],
+['P','Ranged and healers','Stack in the middle, between the two icebergs. From there you can hit both Talons and the Claw.'],
+['P','Talons, left iceberg','{L1}, {L2}, Nachojr: stay in the middle and hit it from there.'],['P','Talons, right iceberg','{L3}, {SP}, 66th: stay in the middle and hit it from there.'],
 ['P','Last 20%','Fear and Polymorph the adds, and everyone burns Minderel'],
 ['D','Decurse','Nachojr, 66th. Backup: {R1}.'],
 ['D','Cure poison and disease','Athanasios, Breadly, dwreckdya, Solenya. rocketrabbit: disease only. {E1} and {E2}: Poison Cleansing Totem.'],
@@ -361,12 +350,12 @@ a:[['Vicious Bite','Swap tanks','Up to 10,000 physical before armor, then a 20 s
 ['Rotting Spit','Step out','Three slow globs that each leave a pool of acid.','You can see them coming. Stay spread and step aside.'],
 ['Underdusk Frenzy','Can kill you','Packs of fish that guard the Pearls before the pull. They one-shot tanks.','Swim around them. Mind Soothe or Soothe Animal helps.']]},
 haunted:{f:['3 to 4 minutes',4],
-s:['She starts at 40% health. Tank her in the middle, with melee at max range behind her.','Until 30%: kick every Shriek, remove every curse, swap tanks after each Shrouding Bolt.','At 30%, five players get Soul Rip. They run to the right spot, and a ghost rises from each one.','Stun the ghosts closest to her, then Holy Wrath the pack and kill them all. A healing cooldown covers the Haunt right after.','At 20% it is 8 ghosts at the middle spot. At 10% it is 10 at the left spot, or you burn her instead.'],
-q:['Curse on me! Decurse me!','Soul Rip on me! Running out.','Bolt on me! Taunt!'],
+s:['She starts at 40% health. Tank her at the X on the left edge, with the whole raid there and melee at max range.','Until 30%: kick every Shriek, remove every curse, swap tanks after each Shrouding Bolt.','At 30% she teleports to the middle and five players get Soul Rip. Those five do not move. Everyone else runs in to her. A ghost rises from each of the five.','Stun the ghosts closest to her, then Holy Wrath the pack and kill them all. A healing cooldown covers the Haunt right after.','Walk her to the Circle at the bottom edge and do it again at 20%, with 8 ghosts.','Then the Triangle, top right, almost touching the dark green patch. Do it again at 10%, with 10 ghosts, or burn her instead.'],
+q:['Curse on me! Decurse me!','Soul Rip on me! Staying here.','Bolt on me! Taunt!'],
 a:[['Shriek','Kick it','A 2 second cast. If it lands: about 3,000 to everyone and no casting for 6 seconds.','Teams A and B take turns. Backups cover a miss.'],
 ['Fragmented Souls','Can wipe the raid','Each ghost that reaches her, or is alive after 30 seconds, blows up and leaves a stacking debuff on the raid.','Kill the closest first. Stuns work. Slows and roots do not.'],
 ['Tortured Mind','Decurse fast','A curse on 5 to 7 players. After 12 seconds they are mind controlled.','Mages and druids remove it before anything else.'],
-['Soul Rip','Move now','After 5 seconds it bursts for 30% of your health on everyone close, and leaves a pool that stays.','Run past the stone ring to the spot for this wave. Near each other, not on top.'],
+['Soul Rip','Do not move','After 5 seconds it bursts for 30% of your health on everyone close, and leaves a pool that stays.','If you have it, stay at the edge. If you do not, run to the middle. Stay out of the old pools.'],
 ['Shrouding Bolt','Swap tanks','About 6,500 on the tank and 2 players nearby. The next one on the same tank hits for double.','The other tank taunts after each one.'],
 ['Haunt','Healing cooldown','About 600 to everyone every second for 5 seconds, roughly once a minute.','One healer cooldown each time, in the listed order.'],
 ['Soul Vigor','Gets worse','Each ghost adds 2% to her damage for the rest of the fight.','Expect the hardest healing after the 20% wave.']]},
@@ -392,22 +381,22 @@ a:[['Ruination','Can kill you','A curse on 5 to 8 players. After 10 to 15 second
 ['Rupture','Watch the stacks','A stacking 10 second bleed on Stormwraith\'s tank.','Swap at 2 stacks. In the last phase the Charged Shot swap covers it.'],
 ['Lightning Aura','Heal through it','About 190 Nature every 2.5 seconds within 10 yards of him, after 60%.','Melee need steady healing.']]},
 anara:{f:['2 to 3 minutes',3],
-s:['Start to the right of the bridge, just outside the ring, with the raid in a loose stack behind her.','Lunar phase: marked players go back toward the bridge, and the raid goes clockwise after each Starfall. Never mix the two.','About 1:03 she jumps to the middle for Lunar Cascade: three knockbacks. Stand on the side where you want to land.','Umbral phase: drop the new marks next to the old stars, in a line, so the black holes swallow them.','About 2:20 is Singularity. Many raids kill her before it.'],
-q:['Mark on me! Moving out.','I am in my spot. Dispel me!','Fire on me! Taunt!'],
+s:['Start at Circle (south), just outside the ring, with the raid in a loose stack behind her.','Lunar phase: after each Starfall the raid moves one symbol: Circle, Diamond, Triangle, Moon. Players with Lunar Mark go back one symbol, starting with Star.','About 1:03 she jumps to the middle for Lunar Cascade: three knockbacks. Stand on the side where you want to land.','Umbral phase: marked players still go back one symbol. Drop the new marks next to the old stars, in a line, so the black holes swallow them.','About 2:20 is Singularity. Many raids kill her before it.'],
+q:['Mark on me! Going back one symbol.','I am in my spot. Dispel me!','Fire on me! Taunt!'],
 a:[['Singularity','Can wipe the raid','For 15 seconds she pulls everyone to the middle. Touching it kills you.','Get as far away as you can. All healers use cooldowns.'],
-['Starfall','Can kill you','When the cast ends, a star locks on to where each player stands and lands 3 seconds later.','Take a few steps clockwise with everyone else as the cast ends.'],
+['Starfall','Can kill you','When the cast ends, a star locks on to where each player stands and lands 3 seconds later.','Run to the next symbol with everyone else as the cast ends.'],
 ['Lunar and Umbral Fire','Swap tanks','Magic on the tank. It bursts into the raid every 4 seconds, and hits everyone near the tank when dispelled.','Other tank taunts. Run to the far side of the ring, then get dispelled within 4 seconds.'],
-['Lunar Mark','Dispel in place only','About 700 a second. The dispel leaves a damaging star that stays.','Go back toward the bridge first, then get dispelled.'],
+['Lunar Mark','Dispel in place only','About 700 a second. The dispel leaves a damaging star that stays.','Run back one symbol behind the raid first, then get dispelled.'],
 ['Umbral Mark','Dispel in place only','About 1,200 every 3 seconds. The dispel leaves a black hole that pulls players in.','Line them up beside the old stars, then walk away.'],
 ['Lunar Cascade','Heal through it','Three hits, and each one knocks you straight back from her.','Stand where you want to land. You can also hide under the bridge.']]},
 minderel:{f:['6 to 7 minutes',3],
-s:['Healers start on Ala\'ro, the friendly bear, right from the pull. Healing him to full is what starts the real boss.','Bring Sylandris to half. She casts Lunar Rage, so everyone moves to Aelandra. At her Lunar Rage, go back and finish Sylandris.','Adds never stop. Kill Claws first, then Talons, then everything else.','When Ala\'ro is full, Elder Minderel joins. One tank takes him and the other takes all the adds.','Under 20%, Fear and Polymorph the adds and put everything into Minderel.'],
-q:['Claw on me! Slow it!','Enfeeble on me! Decurse me!','Faerie Fire on me! Taunt!'],
-a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches, tanks included.','Seaweed kites it. Everyone else kills it. Melee: do not pull threat.'],
+s:['Healers start on Ala\'ro, the friendly bear, right from the pull. Healing him to full is what starts the real boss.','Bring Sylandris to half. She casts Lunar Rage, so everyone moves to Aelandra. At her Lunar Rage, go back and finish Sylandris.','Ranged and healers stack in the middle, where they can reach both icebergs.','Adds never stop. Seaweed kites each Claw into the group. Stun it and kill it first, then Talons, then everything else.','When Ala\'ro is full, Elder Minderel joins. One tank takes him and the other takes all the adds.','Under 20%, Fear and Polymorph the adds and put everything into Minderel.'],
+q:['Claw on me! Stun it!','Enfeeble on me! Decurse me!','Faerie Fire on me! Taunt!'],
+a:[['Druid of the Claw','Can kill you','Goes Berserk and kills anyone it catches, tanks included.','Seaweed kites it into the group. Stun it there and kill it fast. Melee: do not pull threat.'],
 ['Lunar Rage','Move now','At half health each Huntress hurts everyone near her for 15 seconds, about 2,000 a second.','Run out, tanks too, and attack the other one.'],
 ['Enfeeble','Decurse fast','Part of Prismatic Affliction. A curse for about 3,700 after 10 seconds.','Mages and druids remove it at once.'],
 ['Bloom and Wither','Cure fast','Poison and disease on 4 to 5 players each, about 600 a second for 30 seconds.','Everybody who can cure helps, DPS and tanks too.'],
-['Druid of the Talon','Kill it fast','Two at a time on the icebergs. They drain Ala\'ro, then attack players once Minderel joins.','Ranged DoT both, or kill them one at a time.'],
+['Druid of the Talon','Kill it fast','Two at a time on the icebergs. They drain Ala\'ro, then attack players once Minderel joins.','Ranged hit both from the middle. Do not go onto the ice.'],
 ['Cyclone','Step aside','Travels out and comes back. A hit stuns for 6 seconds and cuts healing on you by 75%.','Dodge it both ways.'],
 ['Faerie Fire','Swap tanks','Strips the tank\'s armor for 25 seconds. It cannot be dispelled.','The other tank taunts every time.'],
 ['Moonfire','Heal through it','7 players for about 2,000, then more every 3 seconds. It cannot be dispelled.','HoTs on all 7.'],
@@ -544,16 +533,18 @@ bandalar:{top:'N',w:448,h:400,img:'translate(224 206) rotate(90) scale(1.28) tra
 ancient:{m:[['Positions',()=>cone(320,92,320,8,52)+zone(120,190,72,'#ff9a4a')+say(120,186,'Mycosis:')+say(120,206,'cleanse here')+boss(320,92,'Ancient','r')+P('Cas',320,40,'r')+g('M',[296,134],[344,134])+P('dwreckdya',320,146,'b')+zone(320,215,30,'#8fc4ff')+g('R',[306,207],[334,207])+g('H',[320,228])+say(320,268,'Raid stacked')+arr(280,215,206,200)+arr(362,215,520,215)+say(486,192,'Putrefaction: walk right')+say(486,246,'Boss follows')]]},
 gloomlurker:{m:[['Positions',()=>ring([[243,30],[355,30],[435,88],[440,185],[368,268],[232,268],[152,180],[166,82]])+zone(300,145,78,'#dfe9e2','',1)+boss(300,132,'','b')+P('Cas',342,128,'r')+P('dwreckdya',252,128,'l')+foe(262,160)+lab(262,160,'Foglurker','b','#fff',22)+g('H',[318,178],[340,170])+say(300,218,'You see 23 yards')+foe(530,150,'Horror','b')+g('M',[486,118],[470,140])+g('R',[494,196])+g('H',[520,206])+say(530,240,'DPS + 2 healers')+arr(420,142,452,143)]]},
 gharalis:{m:[['Positions',()=>arc(331,180,150,-128,-62)+say(410,28,'Move this way as acid builds up')+zone(215,275,27,'#a6e04a')+zone(275,312,27,'#a6e04a')+say(330,346,'Old acid')+boss(196,150,'Gharalis','l')+P('Cas',226,100,'u')+P('dwreckdya',178,98,'l')+g('M',[186,194],[206,206],[226,192])+arr(172,206,104,232,'#7fdcff')+say(96,262,'Wash off Miasma')+zone(331,180,24,'#c3a2ff')+say(331,222,'Kathris comes out here')+g('R',[296,112],[392,112],[440,190],[410,262])+g('H',[344,128],[276,160],[452,240],[340,262])+say(510,150,'Ranged, healers')]]},
-haunted:{m:[['Main fight',()=>boss(313,62,'Kathris','r')+P('Cas',313,20,'r')+P('dwreckdya',262,42,'l')+g('M',[286,104],[313,112],[340,104])+say(440,112,'Melee: max range')+g('R',[250,190],[300,200],[350,200],[395,190])+g('H',[275,222],[325,228],[372,222],[420,218])+say(320,265,'Ranged and healers together')],
- ['Ghost waves',()=>zone(313,62,36,'#ff6a5e','',1)+boss(313,62)+say(430,50,'Stay out: fear')+zone(495,262,44,'#b48cff')+zone(313,285,44,'#b48cff')+zone(130,262,44,'#b48cff')+say(495,258,'1st: 30%')+say(495,278,'5 ghosts')+say(313,281,'2nd: 20%')+say(313,301,'8 ghosts')+say(130,258,'3rd: 10%')+say(130,278,'10 ghosts')+g('R',[270,175],[360,175])+g('H',[300,190],[330,190])+arr(385,190,450,225)+arr(313,212,313,232)+arr(245,190,178,225)+say(500,160,'Kill ghosts on the way in')]]},
+haunted:{m:[['Where we tank',()=>pin(7,95,72)+say(118,78,'Start: until 30%','start')+boss(95,130,'','b')+P('Cas',48,122,'b')+P('dwreckdya',78,184,'b')+g('M',[140,108],[148,132],[140,156])+g('R',[190,102],[222,122],[222,160],[190,188])+g('H',[180,128],[180,158],[206,132],[206,160])+say(250,146,'Whole raid at the edge','start')+pin(2,287,287)+say(287,322,'2nd: until 20%')+pin(4,535,100)+say(535,135,'3rd: until 10%')+arr(170,215,255,272)+arr(320,268,492,156)],
+ ['At 30%, 20%, 10%',()=>zone(95,130,50,'#b48cff')+pin(7,95,56)+g('R',[72,112],[116,114],[70,146],[118,148])+g('H',[95,132])+say(95,204,'Soul Rip on you:')+say(95,224,'do not move')+zone(320,62,36,'#ff6a5e','',1)+boss(320,62)+say(378,50,'She teleports here','start')+say(378,70,'Dashed circle: fear','start')+P('Cas',320,20,'r')+P('dwreckdya',378,102,'r')+g('M',[276,88],[298,108])+g('R',[322,118],[346,106])+g('H',[318,146],[346,136],[292,136])+arr(160,122,252,96)+say(330,184,'No Soul Rip: run in, then kill the ghosts')+pin(2,287,287)+say(287,322,'20%: same from here')+pin(4,535,100)+say(535,135,'10%: same from here')]]},
+
 battalion:{top:'N',m:[['Vaelorian',()=>`<g opacity=".6"><path d="M238 180Q225 100 236 30" fill="none" stroke="url(#ht)" stroke-width="15" stroke-linecap="round"/></g>`+say(130,52,'Brand fire goes north')+boss(250,220,'Vaelorian','b')+P('Cas',202,206,'l')+P('dwreckdya',196,250,'l')+g('M',[294,194],[316,208],[318,234])+foe(206,300)+foe(232,308)+say(150,338,'Archers and Huntress')+g('R',[400,150],[450,205],[500,150],[470,265])+g('H',[380,205],[430,110],[540,215],[405,255])+say(470,310,'10 yards apart')],
  ['Basaltus and Astraea',()=>cone(250,220,70,190,40)+say(105,150,'Boulder rolls this way')+boss(250,220,'Basaltus','b')+P('Cas',202,212,'u')+g('M',[294,194],[316,208],[318,234])+P('dwreckdya',350,276,'r')+foe(540,185,'Saplings, Druid','u')+foe(400,322,'Dryad','r')+foe(206,306,'Archer','l')+arr(518,196,386,258)+g('R',[400,120],[460,150],[430,205],[340,130])+g('H',[380,165],[500,115],[330,180])+say(430,80,'Never in front of him')]]},
 sylvestris:{m:[['100 to 60%',()=>boss(320,98,'Sylvestris','r')+P('Cas',320,40,'r')+P('dwreckdya',262,52,'l')+say(430,24,'Back to the pillar')+g('M',[258,130],[276,146],[366,146],[384,130])+say(190,122,'Melee left')+say(456,122,'Melee right')+spreadA()+say(320,350,'11 yards apart, whole room')],
  ['60% to the end',()=>boss(294,98,'Stormwraith','l')+boss(346,98,'Sylvestris','r')+P('Cas',290,46,'l')+P('dwreckdya',350,46,'r')+g('M',[262,142],[284,154],[356,154],[378,142])+spreadA()+zone(205,245,34,'#ff6a5e','',1)+say(205,298,'Rain: step out')+say(400,350,'Stay 11 yards apart')]]},
-anara:{m:[['Lunar',()=>arc(300,222,150,-12,38)+say(545,240,'Starfall: this way')+zone(430,48,40,'#d9c2ff')+say(430,44,'Lunar')+say(430,62,'Marks')+boss(378,170,'Anara','l')+P('Cas',352,212,'l')+g('M',[408,150],[420,172])+g('R',[436,142])+g('H',[440,168])+say(520,160,'Raid stacked')+arr(424,128,428,94)+P('dwreckdya',190,222,'b')+say(170,184,'Tank with Fire: here')],
- ['Umbral',()=>zone(430,48,40,'#d9c2ff','',1)+say(430,44,'Old Lunar')+say(430,62,'stars')+boss(303,300,'Anara','l')+P('Cas',303,252,'u')+g('M',[330,322],[312,340])+g('R',[352,336])+g('H',[340,300])+zone(438,122,17,'#6a4cff')+zone(456,160,17,'#6a4cff')+zone(464,200,17,'#6a4cff')+say(552,166,'Umbral Marks')+arr(368,306,440,230)+P('dwreckdya',303,132,'u')+say(303,164,'Tank with Fire')]]},
-minderel:{top:'S',m:[['Huntresses',()=>zone(318,34,20,'#7dff9a')+lab(318,34,"Ala'ro",'b','#fff',36)+boss(214,92,'Sylandris','b',.85)+P('Cas',240,46,'u')+g('M',[172,66],[166,92])+boss(410,92,'Aelandra','b',.85)+P('dwreckdya',388,46,'u')+foe(97,180,'Talon')+foe(516,190,'Talon')+g('R',[232,196],[252,220],[396,196],[376,220])+g('H',[300,206],[334,206],[318,234])+arr(20,60,120,72)+say(70,46,'Sentinels')+foe(500,54,'Claw','b')+P('Seaweed',580,146,'b')+arr(514,68,560,124)],
- ['Minderel',()=>zone(318,34,20,'#7dff9a')+lab(318,34,"Ala'ro",'r','#fff',28)+boss(318,126,'Minderel','b')+P('Cas',318,80,'r')+g('M',[284,136],[352,136])+P('dwreckdya',420,120,'r')+lab(420,140,'has adds','r','#fff',26)+foe(97,180,'Talon')+foe(516,190,'Talon')+g('R',[232,196],[252,220],[396,206],[376,228])+g('H',[300,220],[334,220],[318,246])+foe(500,54,'Claw','b')+P('Seaweed',580,146,'b')+arr(514,68,560,124)]]},
+anara:{top:'N',w:560,h:467,src:'anara-north.jpg',m:[['Lunar',()=>zone(142,315,36,'#d9c2ff')+pin(1,142,315)+say(142,370,'Lunar Marks:')+say(142,388,'one symbol back')+arr(218,362,184,341)+boss(273,292,'Anara','r')+P('Cas',271,236,'r')+pin(2,273,366)+g('M',[240,348],[306,348])+g('R',[250,396])+g('H',[296,396])+say(273,430,'Raid starts here')+arr(330,362,392,334)+pin(3,420,318)+arr(430,294,445,254)+pin(4,452,228)+arr(446,204,422,138)+pin(5,408,111)+say(444,323,'2nd','start')+say(476,233,'3rd','start')+say(432,116,'4th','start')+say(382,378,'After each Starfall:','start')+say(382,396,'move one symbol','start')+P('dwreckdya',271,128,'b')+say(271,104,'Tank with Fire: here')],
+ ['Umbral',()=>zone(142,315,28,'#d9c2ff','',1)+pin(1,142,315)+zone(273,366,28,'#d9c2ff','',1)+pin(2,273,366)+say(273,416,'Dashed circles: old Lunar stars')+pin(3,420,318)+zone(452,228,28,'#d9c2ff','',1)+pin(4,452,228)+zone(500,200,17,'#6a4cff')+zone(505,238,17,'#6a4cff')+zone(490,274,17,'#6a4cff')+say(484,312,'Umbral Marks')+boss(346,170,'Anara','u')+P('Cas',312,206,'l')+pin(5,408,111)+g('M',[376,122],[404,146])+g('R',[408,76])+g('H',[442,108])+say(408,50,'Raid at Moon')+arr(436,138,447,190)+P('dwreckdya',218,278,'b')+say(222,254,'Tank with Fire')]]},
+
+minderel:{top:'S',m:[['Huntresses',()=>zone(318,34,20,'#7dff9a')+lab(318,34,"Ala'ro",'b','#fff',36)+boss(214,92,'Sylandris','b',.85)+P('Cas',240,46,'u')+g('M',[172,66],[166,92])+boss(410,92,'Aelandra','l',.85)+P('dwreckdya',388,46,'u')+foe(97,180,'Talon')+foe(516,190,'Talon')+g('R',[268,176],[324,176],[254,206],[338,206])+g('H',[282,200],[310,200],[296,226])+say(296,262,'Ranged and healers stacked')+arr(20,60,120,72)+say(70,46,'Sentinels')+foe(500,54,'Claw','r')+arr(487,66,398,150)+P('Seaweed',376,170,'r')+say(398,194,'Stun it here','start')],
+ ['Minderel',()=>zone(318,34,20,'#7dff9a')+lab(318,34,"Ala'ro",'r','#fff',28)+boss(318,126,'Minderel','b')+P('Cas',318,80,'l')+g('M',[284,136],[352,136])+P('dwreckdya',384,82,'u')+lab(384,82,'has adds','b','#fff',28)+foe(97,180,'Talon')+foe(516,190,'Talon')+g('R',[268,176],[324,176],[254,206],[338,206])+g('H',[282,200],[310,200],[296,226])+say(296,262,'Ranged and healers stacked')+foe(500,54,'Claw','r')+arr(487,66,398,150)+P('Seaweed',376,170,'r')+say(398,194,'Stun it here','start')]]},
 stillwind:{m:[['Fire',()=>cone(320,170,160,120,48)+say(140,76,'Multi-Shot: step sideways')+boss(320,170,'Stillwind','r')+P('Cas',320,120,'r')+P('dwreckdya',372,212,'r')+g('M',[296,212],[320,222],[344,214])+g('R',[205,205],[238,262],[402,262],[440,130])+g('H',[272,282],[320,292],[366,284],[222,234])+say(320,328,'Loose circle, nobody in front')],
  ['Frost',()=>say(74,120,'Bird here')+arr(52,150,150,150,'#a8e6ff')+arr(52,185,150,185,'#a8e6ff')+arr(52,220,150,220,'#a8e6ff')+zone(232,130,24,'#8fe3ff','Ice')+zone(236,240,24,'#8fe3ff','Ice')+boss(330,170,'Stillwind','r')+P('Cas',330,120,'r')+P('dwreckdya',272,112,'u')+g('M',[308,212],[336,218])+g('R',[262,170],[276,222],[300,250])+g('H',[262,196],[362,240])+arr(250,184,196,184)+say(330,300,'Walk toward the bird')+say(330,322,'Never stand near an edge')]]},
 council:{top:'S',m:[['Positions',()=>zone(438,72,60,'#7fe39a','',1)+boss(438,66,'Sendariel','b',.85)+P('dwreckdya',392,40,'l')+P('Solenya',318,84,'l')+P('R1',552,104,'b')+P('Nachojr',352,122,'l')+P('Seaweed',430,172,'r')+zone(118,206,73,'#c98cff')+boss(118,206,'Starsong','b',.85)+P('L1',208,196,'u')+P('rocketrabbit',262,244,'b')+boss(410,306,'Baelin','l',.85)+boss(462,306,'Mave','r',.85)+P('Cas',392,342,'l')+P('doug',482,342,'r','T')+g('M',[404,270],[428,264],[452,264],[474,270])+g('R',[350,262],[530,262])+P('R2',560,232,'u')+say(118,122,'Stay 20+ yards away')]]},
@@ -617,7 +608,7 @@ const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur]
  $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top" style="--art:url(bosses/${cur}.webp?v=2)${{gharalis:";--at:74%",council:";--at:58%",battalion:";--at:60%",sylvestris:";--at:62%"}[cur]||""}"><div><h2>${b.n}</h2><p class="muted">${esc(x[2])}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}</div></div>
  <dl class="facts"><div><dt>Boss</dt><dd class="num">${i+1} of 13</dd></div><div><dt>Fight length</dt><dd class="num">${g.f[0]}</dd></div><div><dt>Difficulty</dt><dd class="num">${g.f[1]} out of 5<span class="pips" aria-hidden="true">${[1,2,3,4,5].map(n=>`<i${n<=g.f[1]?' class="on"':''}></i>`).join('')}</span></dd></div></dl>
  <div class="card kill"><h3>What matters most</h3><p>${rich(b.k)}</p></div>${who&&full(who)?`<div class="job"><h3>${esc(nm(who))}, your job:</h3>${jobs(b,who)}</div>`:''}
- <div class="two"><div class="stack"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${cur}.webp"${mp.img?` transform="${mp.img}"`:''} width="640" height="360" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V400H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
+ <div class="two"><div class="stack"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${mp.src||cur+'.webp'}"${mp.img?` transform="${mp.img}"`:''} width="${mp.src?mp.w:640}" height="${mp.src?mp.h:360}" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V480H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
  <div class="key">${[['T','Tank'],['H','Healer'],['M','DPS']].map(([k,t])=>`<span><svg viewBox="-15 -15 30 30" aria-hidden="true">${icon(k,0,0)}</svg>${t}</span>`).join('')}<span><svg viewBox="-13 -13 26 26" aria-hidden="true"><path d="M0-11L11 0L0 11L-11 0z" fill="#fff"/></svg>Enemy</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="hsl(253 100% 70%)" stroke="#fff" stroke-width="2"/></svg>Marked spot</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="url(#ht)"/></svg>Danger</span></div><small>Not to scale.</small></div>
  <div class="card steps-card"><h3>How the fight goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div></div>
  <div class="stack"><div class="card lb" id="lb" hidden></div><div class="card">${timeline(b)}</div><div class="card say"><h3>Good Comms</h3><small class="qn">${esc(COMMS_NOTE)}</small><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div></div>
@@ -637,7 +628,7 @@ const VIEWS=['bosses','night','raid','sources'];
 $('srcs').innerHTML=B.map(b=>`<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[b.id]}">${b.n}</a></li>`).join('');
 // The character picker sits at the left of whichever section is open.
 const seat=v=>{const m=$('me'),a=$({bosses:'count',night:'np',raid:'rp'}[v]);if(!a||a.nextElementSibling===m)return;const f=document.activeElement===$('who');a.after(m);if(f)$('who').focus({preventScroll:true})};
-// Slow scroll to the boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
+// Quick scroll to the boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
 let gliding=0;const halt=()=>{cancelAnimationFrame(gliding);gliding=0};
 for(const e of ['wheel','touchstart','pointerdown','keydown'])addEventListener(e,halt,{passive:true});
 const glide=el=>{halt();const to=()=>Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,el.getBoundingClientRect().top+scrollY-20));
@@ -669,16 +660,86 @@ $('stage').addEventListener('click',e=>{const t=e.target.closest('button');if(!t
  if(t.dataset.view){view=+t.dataset.view;stage();$('stage').querySelector(`[data-view="${view}"]`).focus();return}
  if(t.dataset.go){location.hash=t.dataset.go;return}});
 addEventListener('hashchange',()=>route(true));
-// If the device can't hold 24 frames a second while something moves, turn all movement off.
-let watching=false;const frames=()=>{if(watching)return;watching=true;let n=0,t0;const f=t=>{t0??=t;n++;if(t-t0<350)return requestAnimationFrame(f);watching=false;if((n-1)/(t-t0)*1000<24)document.documentElement.classList.add('still')};requestAnimationFrame(f)};
+// Fetch a boss's pictures before they are needed: when a finger or mouse reaches the link, and the next boss once the page is quiet.
+const got=new Set,early=id=>{if(got.has(id)||!B.some(b=>b.id===id))return;got.add(id);for(const u of[`maps/${id}.webp`,`bosses/${id}.webp?v=2`])new Image().src=u};
+for(const e of['pointerover','focusin','touchstart'])$('trail').addEventListener(e,e=>{const a=e.target.closest('a');if(a)early(a.hash.slice(1))},{passive:true});
+const next=()=>early(B[B.findIndex(b=>b.id===cur)+1]?.id);addEventListener('load',()=>setTimeout(next,1500));addEventListener('hashchange',()=>setTimeout(next,1500));
+// If the device can't hold 24 frames a second while something moves, turn all movement off. A page behind another window is slowed by the browser, so it isn't judged. The hero checks itself.
+let watching=false;const frames=e=>{if(watching||!document.hasFocus()||e.target.id==='air'||e.animationName==='pulse')return;watching=true;let n=0,t0;const f=t=>{t0??=t;n++;if(t-t0<350)return requestAnimationFrame(f);watching=false;if(document.hasFocus()&&(n-1)/(t-t0)*1000<24)document.documentElement.classList.add('still')};requestAnimationFrame(f)};
 addEventListener('animationstart',frames);addEventListener('transitionrun',frames);
 const T0=(()=>{const u=Date.parse(RAID+'Z'),p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(u).map(x=>[x.type,+x.value]));return 2*u-Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)})();
-const tick=()=>{const s=Math.floor((T0-Date.now())/1000);$('count').textContent=s>0?`Pull in ${s>=3600?Math.floor(s/3600)+'h ':''}${Math.floor(s%3600/60)}m ${s%60}s`:'Raid time'};
+const tick=()=>{const s=Math.floor((T0-Date.now())/1000);$('pull').textContent=s>0?`Pull in ${s>=3600?Math.floor(s/3600)+'h ':''}${Math.floor(s%3600/60)}m ${s%60}s`:'Raid time'};
 const clock=o=>new Date(T0).toLocaleString('en-US',{hour:'numeric',minute:'2-digit',...o});
 $('when').textContent=clock({weekday:'long',month:'long',day:'numeric',timeZone:'America/Chicago'}).replace(' at ',', ').replace(':00','')+' server';
 $('loc').textContent='Your time: '+clock({weekday:'long',timeZoneName:'short'});
-const rnd=i=>{const v=Math.sin(i*127.1)*43758.5;return v-Math.floor(v)};
-$('stars').innerHTML=Array.from({length:70},(_,i)=>`<circle cx="${(rnd(i)*1400).toFixed()}" cy="${(rnd(i+200)*270).toFixed()}" r="${(.6+rnd(i+400)*1.3).toFixed(1)}" opacity="${(.4+rnd(i+600)*.6).toFixed(1)}"/>`).join('');
-$('pines').innerHTML=Array.from({length:46},(_,i)=>{const x=i*31+rnd(i)*18,h=40+rnd(i+50)*62,y=632;return `<path d="M${x} ${y-h}l${h*.2} ${h*.42}h-${h*.1}l${h*.18} ${h*.4}H${x-h*.28}l${h*.18}-${h*.4}h-${h*.1}z"/>`}).join('');
+// The living hero: one WebGL picture over the painted scene. Leaves sway, mist drifts between the trees, light breathes, embers rise.
+// hero/depth.webp says how far away each spot is (red), how much it sways (green) and what is sky (blue). Without WebGL the painting simply stays still.
+(()=>{const box=document.querySelector('.art'),img=box.querySelector('img'),cv=$('air'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+const FS=`precision highp float;uniform sampler2D S,D;uniform vec2 R;uniform vec4 C;uniform float t;
+float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float f(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.;a*=.5;}return s;}
+void main(){vec2 px=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),p=(px-C.xy)/C.zw;vec3 d=texture2D(D,p).rgb;
+float gust=.55+.45*sin(t*.31+p.x*3.);vec2 w=vec2(sin(t*1.1+p.x*30.+p.y*18.)+.6*sin(t*1.9+p.x*71.),.6*cos(t*1.3+p.x*38.))*.0016*gust*d.g;
+vec3 c=texture2D(S,p+w).rgb;float warm=smoothstep(.18,.82,p.x),b=.5+.3*sin(t*.85)+.2*sin(t*.53+1.);
+vec2 g=(p-vec2(.832,.43))*vec2(2.19,1.);float r=length(g),sky=d.b*(1.-smoothstep(.02,.2,d.g));
+vec2 sp=p*vec2(150.,68.6),si=floor(sp);float sr=h(si+3.);if(sr>.93){vec2 o=fract(sp)-.25-.5*vec2(h(si+9.),h(si+21.));float tw=.35+.65*pow(.5+.5*sin(t*(.6+2.*h(si+5.))+sr*900.),2.);c+=vec3(.8,.9,1.)*sky*tw*exp(-dot(o,o)*130.)*smoothstep(.42,.08,p.y)*.8;}
+if(sky>.01&&p.x<.75){float ax=p.x*3.+.7*f(vec2(p.x*2.5,t*.05)),ay=.17+.05*sin(ax*2.1+t*.11)+.05*sin(ax*.9-t*.07),fold=f(vec2(ax*7.+t*.09,p.y*1.4-t*.03));
+float au=smoothstep(ay+.12,ay+.02,p.y)*smoothstep(ay-.24,ay+.03,p.y)*smoothstep(.28,.75,fold)*smoothstep(.72,.35,p.x);
+c+=mix(vec3(.16,.55,.7),vec3(.55,.25,.85),smoothstep(ay,ay-.2,p.y))*au*sky*(.5+.2*sin(t*.4+p.x*6.));}
+if(sky>.01){float fi=smoothstep(.45,.8,f(vec2(p.x*5.-t*.05,p.y*13.+t*.02)+1.6*f(vec2(p.x*3.+t*.03,p.y*6.-t*.04))));c+=vec3(1.,.36,.12)*fi*sky*smoothstep(.25,.8,p.x)*smoothstep(-.1,.4,p.y)*(.14+.12*b);
+// Legion fire falling behind the mountains, and slow storm light in the clouds
+for(int i=0;i<2;i++){float T=t*(i==0?.17:.13)+float(i)*.5,e=floor(T)+float(i)*31.,k=fract(T)*2.6;vec2 A=vec2(.18+.5*h(vec2(e,2.)),-.06),v=normalize(vec2(-.42-.3*h(vec2(e,5.)),.8)),o=(p-A)*vec2(2.19,1.)-v*k*.62;float al=dot(o,-v),ac=abs(dot(o,vec2(v.y,-v.x)));
+if(k<1.){float tail=smoothstep(.3,0.,al)*step(0.,al),hd=exp(-dot(o,o)*9000.);c+=sky*smoothstep(1.,.75,k)*(vec3(1.,.5,.16)*tail*exp(-ac*max(60.,260.-500.*al))*1.1+vec3(1.,.85,.55)*hd*1.6+vec3(1.,.3,.08)*exp(-dot(o,o)*300.)*.5);}}
+float st=pow(max(0.,sin(t*.42)*sin(t*.67+1.)),6.);c+=vec3(.5,.35,1.)*st*sky*smoothstep(.35,.7,f(p*vec2(7.,9.)+2.))*smoothstep(.7,.1,p.x)*.6;}
+// the Well of Eternity glitters and glows
+float wl=smoothstep(.12,.3,c.b-c.r)*smoothstep(.62,.68,p.y)*smoothstep(.95,.86,p.y)*(1.-step(.5,d.b));if(wl>.01){float gz=n(vec2(p.x*90.+t*.5,p.y*260.-t*1.1))*n(vec2(p.x*60.-t*.7,p.y*190.+t*.6));c+=vec3(.45,.75,1.)*wl*(smoothstep(.34,.72,gz)*.8+.1+.1*sin(t*.9+p.x*9.));}
+// the lights in the crown flicker
+c+=c*smoothstep(.72,.95,c.r)*smoothstep(.02,.2,d.g)*(.35*n(vec2(p.x*120.,p.y*70.)+t*1.4));
+if(d.b<.99&&p.y>.35){float land=1.-d.b;vec2 q=vec2(p.x*3.6-t*.022,p.y*8.-t*.006)+d.r*5.;q+=.9*vec2(f(q*.7+t*.03),f(q*.7+9.-t*.024));
+float m=smoothstep(.3,.66,f(q))*land*smoothstep(.36,.54,p.y)*smoothstep(.05,.36,d.r)*(1.-.75*step(.02,d.g));
+vec3 mc=mix(vec3(.3,.3,.58),vec3(.5,.38,.5),warm*.9);c=mix(c,mc*(.82+.22*b*warm),m*.62);
+c=mix(c,mc*.5,smoothstep(.3,.7,f(vec2(p.x*5.-t*.045,p.y*7.+t*.012)))*smoothstep(.7,.95,p.y)*.34);}
+float an=atan(g.x,g.y+.12),ray=smoothstep(.42,.8,f(vec2(an*5.+3.,t*.07)))*exp(-r*2.6)*smoothstep(-.02,.16,g.y);
+c*=1.+.12*b*exp(-r*r*7.);c+=vec3(1.,.66,.38)*(exp(-r*r*8.)*.06*b+ray*.16*(.5+b));
+gl_FragColor=vec4(c+(h(px+fract(t))-.5)/200.,1.);}`;
+const PV=`attribute float i;uniform vec2 R;uniform vec4 C;uniform float t,Z;varying float o,b;
+float h(float x){return fract(sin(x*12.9898)*43758.547);}
+void main(){b=step(.82,h(i+.9));float big=step(.8,h(i+.7))*(1.-b),s=t*(.045+.075*h(i+.1))*(1.-.6*b)+h(i+.2),k=fract(s),e=floor(s)*7.3+i;
+vec2 p=vec2(mix(.832+(h(e+.3)-.5)*.36,h(e+.3),big),.86-k*(.5+.42*h(e+.4)));if(b>.5)p=vec2(.36+.5*h(e+.3),.84-k*.34);p.x+=(.012+.02*k+.02*b)*sin(t*(.4+.7*h(i+.5))+i*3.)-.05*k;
+vec2 q=(C.xy+p*C.zw)/R;gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,0.,1.);gl_PointSize=Z*mix(mix(9.+12.*h(i+.6),30.,big),30.,b);
+o=smoothstep(0.,.12,k)*smoothstep(1.,.55,k)*(.6+.4*sin(t*(2.+3.*h(i+.8))+i))*mix(1.,.4,big);}`;
+const PF='precision mediump float;varying float o,b;void main(){float d=length(gl_PointCoord-.5)*2.;float a=(exp(-d*d*22.)+.32*exp(-d*d*5.))*smoothstep(1.,.7,d)*o;gl_FragColor=vec4(mix(vec3(1.,.46,.14),vec3(.35,.75,1.),b)*a*.95+mix(vec3(.6,.45,.25),vec3(.5,.55,.5),b)*exp(-d*d*50.)*o,0.);}';
+let gl,A,E,qb,pb,q=1,on=false,seen=true,raf=0,last=0,T=20,slow=0,cnt=0;const N=190;let run=0,ready=false;
+const prog=(v,f)=>{const p=gl.createProgram();for(const[k,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(p,o)}gl.linkProgram(p);return p};
+const uni=p=>{if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error('hero: '+gl.getProgramInfoLog(p));const u={p};for(const k of'SDRCtZ')u[k]=gl.getUniformLocation(p,k);return u};
+const buf=a=>{const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(a),gl.STATIC_DRAW);return b};
+const tex=(k,m)=>{gl.activeTexture(gl.TEXTURE0+k);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,m)};
+let view4=[0,0,1,1],z=1;
+const size=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;z=Math.min(devicePixelRatio||1,1.5,Math.sqrt(8e5/(w*h)))*q;cv.width=Math.round(w*z);cv.height=Math.round(h*z);
+ const a=img.naturalWidth/img.naturalHeight,sw=Math.max(w,h*a),sh=sw/a,[fx,fy]=getComputedStyle(img).objectPosition.split(' ').map(v=>parseFloat(v)/100);view4=[(w-sw)*fx*z,(h-sh)*fy*z,sw*z,sh*z]};
+const draw=()=>{gl.viewport(0,0,cv.width,cv.height);for(const[u,b,k,mode,c]of[[A,qb,2,gl.TRIANGLES,3],[E,pb,1,gl.POINTS,N]]){gl.useProgram(u.p);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.vertexAttribPointer(0,k,gl.FLOAT,false,0,0);
+ gl.uniform2f(u.R,cv.width,cv.height);gl.uniform4f(u.C,...view4);gl.uniform1f(u.t,T);if(u===A){gl.uniform1i(u.S,0);gl.uniform1i(u.D,1);gl.disable(gl.BLEND)}else{gl.uniform1f(u.Z,z);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE)}gl.drawArrays(mode,0,c)}};
+const off=()=>{on=false;cancelAnimationFrame(raf);raf=0;cv.classList.remove('lit')};
+// 30 pictures a second, which leaves the device room for scrolling.
+// If the device can't keep up: fewer pixels first, then leave the painting still.
+const judge=ms=>{if(ms<45)return;if(q>.6){q*=.7;size()}else off()};
+const loop=now=>{raf=0;if(!on||!seen||document.hidden)return;if(document.documentElement.classList.contains('still'))return off();raf=requestAnimationFrame(loop);
+ const focus=document.hasFocus(),dt=now-last;if(dt<30)return;last=now;
+ if(dt<400){T+=dt/1000;if(!focus)slow=cnt=0;else{slow+=dt;if(++cnt===30){judge(slow/cnt);slow=cnt=0}}}draw()};
+const go=()=>{if(on&&seen&&!raf){last=performance.now();slow=cnt=0;raf=requestAnimationFrame(loop)}};
+// Building the effects can take seconds, and asking for the result early freezes the whole page. So the browser builds them in the background, and the painting shows until they are done.
+const start=async()=>{if(calm.matches||on)return;const me=++run;try{if(!ready){const m=new Image;m.src='hero/depth.webp';await Promise.all([img,m].map(i=>i.complete&&i.naturalWidth?0:new Promise((y,n)=>{i.addEventListener('load',y);i.addEventListener('error',()=>n(Error('picture missing')))})));if(me!==run)return;gl=cv.getContext('webgl',{alpha:false,antialias:false,depth:false,powerPreference:'low-power'});if(!gl)throw Error('no WebGL');if(gl.isContextLost()){gl=null;return}
+  const ps=[prog(VS,FS),prog(PV,PF)],bg=gl.getExtension('KHR_parallel_shader_compile');
+  while(bg&&!ps.every(p=>gl.getProgramParameter(p,bg.COMPLETION_STATUS_KHR))){await new Promise(y=>setTimeout(y,50));if(me!==run)return}
+  [A,E]=ps.map(uni);qb=buf([-1,-1,3,-1,-1,3]);pb=buf(Array.from({length:N},(_,i)=>i+1));gl.enableVertexAttribArray(0);tex(0,img);tex(1,m);ready=true}
+  if(calm.matches)return;size();on=true;draw();cv.classList.add('lit');go()}catch(e){if(me!==run)return;off();console.warn('The hero stays still.',e.message)}};
+new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;go()}).observe(box);document.addEventListener('visibilitychange',go);
+new ResizeObserver(()=>{if(on){size();draw()}}).observe(box);
+// The graphics driver can drop the picture, for example when a game starts. Show the painting, then carry on once it is back.
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();run++;ready=false;gl=null;off()});cv.addEventListener('webglcontextrestored',start);calm.addEventListener('change',()=>calm.matches?off():start());
+// The page itself comes first: start the moving picture once everything else has loaded.
+const first=()=>setTimeout(start,1000);document.readyState==='complete'?first():addEventListener('load',first)})();
 {const h=location.hash.slice(1);if(B.some(b=>b.id===h))cur=h}trail();stage();night();picks();board();route(false);tick();setInterval(tick,1000);pull();setInterval(pull,6e4);document.addEventListener('visibilitychange',pull);
 }</script></body></html>
