@@ -6,7 +6,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Added
 
-- Soft Reserves and Logs in the menu. Logs opens the guild calendar on Warcraft Logs.
+- Logs in the menu, which opens the guild calendar on Warcraft Logs.
 - A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
 - A leaderboard beside the title, with the last boss killed and the best parses of the raid. Each player has their spec icon.

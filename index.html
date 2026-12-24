@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pS9re0oP1icFzjH/NrHWOuaTwwZxtQzJoIXdWnn0+TQ='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-QmsGkMfrz/VAforoncW9nRSMG44oeFpXrPohGdsnH9E='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -75,9 +75,9 @@ footer{padding-block:8px 32px;color:var(--muted);font-size:15px;font-weight:500}
 /* section menu: always at the top left. Stacked in the empty margin on wide screens; a row on narrower ones, where each section starts below it. */
 .tabbar{position:fixed;z-index:3;left:max(14px,env(safe-area-inset-left,0px));top:calc(14px + env(safe-area-inset-top,0px));display:flex;gap:2px;padding:6px;border-radius:28px;background:hsl(168 45% 5%);box-shadow:0 0 0 2px var(--accent),0 10px 30px hsl(170 60% 3%/.8)}
 .tabbar a{display:flex;align-items:center;min-height:44px;padding:0 1.15rem;border-radius:999px;font-size:16px;font-weight:700;color:var(--text);text-decoration:none;white-space:nowrap}.tabbar a[aria-current]{color:var(--bg);background:var(--accent)}@media(hover:hover){.tabbar a:not([aria-current]):hover{background:var(--up2)}}
-@media(min-width:1480px){.tabbar{flex-direction:column}.tabbar a{justify-content:center;padding:0 .9rem}}
+@media(min-width:1420px){.tabbar{flex-direction:column}.tabbar a{justify-content:center;padding:0 .9rem}}
 @media(max-width:560px){.tabbar{left:8px;right:8px;gap:0;padding:4px;justify-content:space-between}.tabbar a{padding:0 clamp(4px,2vw,12px);font-size:clamp(12px,3.5vw,16px)}}
-@media(max-width:1479px){.hero{padding-top:calc(84px + env(safe-area-inset-top,0px))}.view.in{padding-top:calc(92px + env(safe-area-inset-top,0px))}}
+@media(max-width:1419px){.hero{padding-top:calc(84px + env(safe-area-inset-top,0px))}.view.in{padding-top:calc(92px + env(safe-area-inset-top,0px))}}
 @media(max-width:900px){.trail{height:auto;margin:22px 0 0;padding-bottom:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 12px;pointer-events:auto}.trail>svg{display:none}.trail a{position:static;transform:none;width:auto;display:flex;align-items:center;gap:10px;text-align:left;min-height:48px;font-size:15px}.trail i{width:40px;height:40px;margin:0;flex:none;box-shadow:none}.trail i svg{width:25px;height:25px}
 .two{grid-template-columns:minmax(0,1fr)}.stack{display:contents}.steps-card{order:1}.say{order:2}.board{grid-template-columns:repeat(2,minmax(0,1fr))}.loot{columns:2}.abil li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.abil li>div:first-child{grid-column:1/-1}}
 @media(max-width:640px){.map>svg{width:calc(100% + 28px);margin-inline:-14px;border-radius:0}.card{padding:0 14px 14px}.card>h3,.card>summary{margin:0 -14px 14px;padding-inline:14px}.roles{columns:1}.map text{font-size:19px;stroke-width:5px}.map .cp{font-size:15px}.night,.abil li{grid-template-columns:minmax(0,1fr)}.loot{columns:1}.board{gap:14px}}
@@ -130,7 +130,7 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 <section class="card"><h3>After the raid</h3><p>Check your pulls on <a href="https://forever.warcraftlogs.com/">Warcraft Logs</a>.</p></section></div></section></main>
 <footer class="in"><a id="t-sources" href="#sources">Sources and credits</a></footer>
 <ul id="wholist" role="listbox" tabindex="-1" aria-labelledby="whol" hidden></ul>
-<nav class="tabbar" aria-label="Sections"><a id="t-bosses" href="#bosses">Bosses</a><a id="t-night" href="#night">My night</a><a id="t-raid" href="#raid">Roster</a><a id="t-sr" target="_blank" rel="noopener">Soft Reserves</a><a href="https://forever.warcraftlogs.com/guild/calendar/839026" target="_blank" rel="noopener">Logs</a></nav>
+<nav class="tabbar" aria-label="Sections"><a id="t-bosses" href="#bosses">Bosses</a><a id="t-night" href="#night">My night</a><a id="t-raid" href="#raid">Roster</a><a href="https://forever.warcraftlogs.com/guild/calendar/839026" target="_blank" rel="noopener">Logs</a></nav>
 <script>
 {
 // The next raid, in server time (US Central). The date, local time and countdown on the page all come from this line.
@@ -627,8 +627,6 @@ const picks=()=>{$('whot').textContent=who&&full(who)?nm(who):'Pick yourself';
 const board=()=>{const q=r=>keys.filter(k=>SEAT[k][1]===r&&full(k)).length,T=q('T'),H=q('H'),D=q('M')+q('R');
  $('rp').textContent=`${T+H+D} players: ${T} tank${T===1?'':'s'}, ${H} healer${H===1?'':'s'}, ${D} DPS.`;
  $('board').innerHTML=[1,2,3,4].map(g=>`<section class="card"><h3>Group ${g}</h3>${keys.filter(k=>S[k].g===g).map(k=>`<div class="slot" style="color:${col(k)}"><small>${SEAT[k][4]}</small>${full(k)?esc(nm(k)):'Open'}</div>`).join('')}</section>`).join('')};
-// One place to change the weekly link: the menu copies the yellow button.
-$('t-sr').href=$('sr').href;
 const VIEWS=['bosses','night','raid','sources'];
 $('srcs').innerHTML=B.map(b=>`<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[b.id]}">${b.n}</a></li>`).join('');
 // The character picker sits at the left of whichever section is open.
