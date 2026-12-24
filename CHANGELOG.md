@@ -16,6 +16,7 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - New link preview picture and tab icon, matching the green and gold page.
+- A normal refresh now shows the newest version of the page. No more Ctrl+Shift+R.
 - "Your job" shows only your own part of each job, not everyone's.
 - Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
