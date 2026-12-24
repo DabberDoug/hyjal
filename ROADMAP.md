@@ -31,12 +31,12 @@ Bandalar has been reworked around how Notice does the fight. The other 12 still 
 
 ## Then: easier to run each week
 
-- [ ] Set the raid date in one place. It is typed in three places now, and drawn into the link preview picture.
+- [x] Set the raid date in one place.
 - [ ] Update the security code automatically when the script changes.
 - [ ] Add a check that reads every player's job on every boss and flags blanks, unknown names and jobs their class can't do.
-- [ ] Keep the local preview server with the project, not in a temporary folder.
-- [ ] Remove leftover code for editing the roster and marking bosses down, which the public page doesn't use.
-- [ ] Redo the link preview picture. It still has the old purple design, the old logo and a fixed date.
+- [x] Keep the local preview server with the project, not in a temporary folder.
+- [x] Remove leftover code for editing the roster and marking bosses down, which the public page doesn't use.
+- [x] Redo the link preview picture, with no date in it.
 
 ## Later, maybe
 
