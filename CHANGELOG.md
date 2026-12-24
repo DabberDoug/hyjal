@@ -15,9 +15,11 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The top of the page is now a painted Hyjal at dusk that moves: the World Tree glows over the Well of Eternity, embers and wisps rise, and fire falls from the sky. It stays still for anyone who has reduced motion turned on, and on devices that can't keep up.
 - A normal refresh now shows the newest version of the page. No more Ctrl+Shift+R.
 - "Your job" shows only your own part of each job, not everyone's.
 - Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
+- The Haunted follows our own strat: tank her at the edge, at the X, then the Circle, then the Triangle. When she teleports to the middle, players with Soul Rip stand still and everyone else runs in.
 - Anara Chillwind follows our own strat: start at Circle, then move Diamond, Triangle, Moon after each Starfall. Players with Marks go back one symbol. The map now has north at the top.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
 - New forest green and gold look, with each boss in their own banner and their arena behind the page.
