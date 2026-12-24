@@ -23,6 +23,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
 - The Haunted follows our own strat: tank her at the edge, at the X, then the Circle, then the Triangle. When she teleports to the middle, players with Soul Rip stand still and everyone else runs in.
 - Anara Chillwind follows our own strat: start at Circle, then move Diamond, Triangle, Moon after each Starfall. Players with Marks go back one symbol. The map now has north at the top.
+- Elder Minderel follows our own strat: ranged and healers stack in the middle to reach both icebergs, and Seaweed kites each Druid of the Claw into the group to be stunned and killed.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
 - New forest green and gold look, with each boss in their own banner and their arena behind the page.
 - Choosing a boss glides slowly down to it.
