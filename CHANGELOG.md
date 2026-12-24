@@ -16,6 +16,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The Bosses, My night and Roster menu is now at the top right, outlined in gold, and stays there as you scroll.
 - New link preview picture and tab icon, matching the green and gold page.
 - The page is faster. It no longer freezes while it loads, and the moving picture at the top takes less work to draw.
 - The top of the page is now a painted Hyjal at dusk that moves: the World Tree glows over the Well of Eternity, embers and wisps rise, and fire falls from the sky. It stays still for anyone who has reduced motion turned on, and on devices that can't keep up.
