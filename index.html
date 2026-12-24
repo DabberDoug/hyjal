@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-AE6nKzkg1hBr2FZ+hnc8S1e9Z76BfjcdcvIh8UwpY5U='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FEBw1CPrSQ1XIaKd8NJvi1+2ljq79E29kWBpl7lfZiQ='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#38324e"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -112,12 +112,12 @@ const B=[
 {id:'bandalar',n:'Bandalar',j:[
 ['T','Boss','Cas, at the east edge of the circle, facing him away from everyone'],
 ['T','Treants','dwreckdya picks up all 7 and drags them onto the boss\'s back. doug grabs any that get loose.'],
-['P','Melee','Behind the boss. Hit him while Treants are growing. Once dwreckdya has them on his back, kill them there.'],
+['P','Melee','Behind the boss. Hit him while Treants are growing. Once dwreckdya has them on his back, kill them there.','dwreckdya'],
 ['P','Ranged and healers','Spread 10 yards apart across the west side. Healers take the middle so they can reach everyone, and ranged stand around them.'],
 ['P','Marked players','Run to the star (north) or the circle (south), whichever is closer. Go back to your spot after it explodes.'],
 ['D','Dispel roots','rocketrabbit, {SP}, Athanasios. Players marked by Heaven\'s Wrath first.'],
 ['D','Save a healer','Healers pull the Treants at first. Breadly: Blessing of Protection on any healer being hit.'],
-['H','Heal tanks','{R2}: Cas. {R1}: dwreckdya.'],
+['H','Heal tanks','{R2}: Cas. {R1}: dwreckdya.','Cas, dwreckdya'],
 ['H','Heal raid','Solenya: the melee, because Thorns hurts them all fight. rocketrabbit: everyone else.']],
 t:[['Treants (7)','0:20','61 sec'],['Entangling Roots','0:49','61 sec'],["Heaven's Wrath",'0:52','61 sec'],['Wild Slash (front cone)','','20 sec']],
 k:"Heaven's Wrath marks 3 players. If it's you, run to the star (north) or the circle (south) within 5 seconds, and stay 10 yards from everyone. Only the tank stands in front.",
@@ -180,7 +180,7 @@ k:'Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill the
 ['P','Ranged and healers','Spread 10 yards apart, about 25 yards east of the boss'],
 ['D','Dispel magic','Fel Kindling: Athanasios, Breadly, at once. Arcane Bloom: rocketrabbit, backup {SP}, once the player is clear.'],
 ['D','Decurse','Nachojr, 66th. Backup: {R1}.'],['D','Cure poison','Solenya, {R2}'],
-['H','Heal tanks','{R1}: Cas. {R2}: dwreckdya.'],['H','Heal raid','rocketrabbit and Solenya. Big heals while the shield is up.']],
+['H','Heal tanks','{R1}: Cas. {R2}: dwreckdya.','Cas, dwreckdya'],['H','Heal raid','rocketrabbit and Solenya. Big heals while the shield is up.']],
 t:[['Next boss joins','at 50 to 45%',''],['Archers and Huntress','about 0:20','about 1 min'],['Metamorphosis','about 0:35',''],['Second turns','Astraea at 50 to 45%','']],
 k:'Arcane Bloom on you: step away from everyone right away, then get dispelled. It is a 5 second mark. Never stand in front of Basaltus, because the boulder rolls the way he faces. Everyone hits Astraea to break her shield.',
 },
@@ -194,7 +194,7 @@ k:'Arcane Bloom on you: step away from everyone right away, then get dispelled. 
 ['P','Ranged and healers','Use the whole room, 11 yards apart, all fight'],
 ['P','Last phase','Everyone on Stormwraith and cleave her. {L1}, {L2}, {L3} and {SP}: DoTs on both. doug: Sunder on both.'],
 ['D','Decurse','Nachojr: Group 1. 66th: Group 2. {R1}: Group 3. {R2}: Group 4. Stand spread out so every player is in range.'],
-['H','Heal tanks','{R1}: Cas. {R2}: dwreckdya.'],['H','Heal raid','rocketrabbit and Solenya. After each Leap, heal where he landed.']],
+['H','Heal tanks','{R1}: Cas. {R2}: dwreckdya.','Cas, dwreckdya'],['H','Heal raid','rocketrabbit and Solenya. After each Leap, heal where he landed.']],
 t:[['Ricochet','','11 sec'],['Charged Shot (swap)','','17 sec'],['Rain of Arrows','','20 sec'],['Storm Leap, under 80%','','16 sec'],['Ruination, under 80%','','20 to 34 sec']],
 k:'Ruination kills whoever still has it, so decurse at once. Rain of Arrows: step out, but never into another player, because a Leap may be next.',
 },
@@ -251,7 +251,7 @@ k:'Wind: walk toward the bird. A much harder push comes about 7 seconds later, s
 ['P','North: DPS','Everyone else, cleaving Baelin and Mave. Burn Baelin when he is stunned after bear form.'],
 ['P','Barkskin','Stop hitting whoever has it and swap to the other boss. It lasts 30 seconds.'],
 ['P','Totems, north','{E1}: Windfury. {E2}: Grace of Air and Strength of Earth.'],
-['H','South','Solenya and {R1}'],['H','North','{R2}: Cas and doug. rocketrabbit: {L1} and their Felhunter, then help north.']],
+['H','South','Solenya and {R1}'],['H','North','{R2}: Cas and doug. rocketrabbit: {L1} and their Felhunter, then help north.','Cas, doug, {L1}']],
 t:[['Moonfire','0:06','16 sec'],['Treants','0:16','35 sec'],['Starsurge','0:16','23 sec'],["Tiger's Fury",'0:16','70 sec'],['Tranquility (kick)','0:21','22 sec'],['Hurricane (south)','0:33','49 sec'],['Insect Swarm','0:46','46 sec']],
 k:'Every Tranquility must be kicked. One full cast heals them about 350,000. Keep north and south more than 40 yards apart, and walk out of Hurricane at once.',
 },
@@ -260,7 +260,7 @@ k:'Every Tranquility must be kicked. One full cast heals them about 350,000. Kee
 ['T','How to swap','Run to the south side first, then taunt. The old tank joins the stack.'],
 ['P','Everyone else','One tight stack on the north side'],
 ['P','Lightning bait','Seaweed and Nachojr, alone in the middle of the room, 13+ yards apart. Take turns being the furthest away.'],
-['D','Brambles','Everyone breaks them, and you can hit your own. Ranged break any on Seaweed or Nachojr.'],
+['D','Brambles','Everyone breaks them, and you can hit your own. Ranged break any on Seaweed or Nachojr.','Seaweed, Nachojr'],
 ['D','Brambles running out','Samsquash and Pick Pocalypse: a stun resets the timer'],
 ['H','Heal tanks','rocketrabbit and {R2}'],['H','Heal bait players','{R1}'],['H','Heal raid','Solenya']],
 t:[['Emerald Lightning','','16 sec'],['Breath of Decay','','18 sec'],['Crushing Brambles','0:30','51 sec'],['Unstable Dream','0:51',''],['Dreamless Waking','1:26','']],
@@ -467,7 +467,8 @@ let down={},edit=false,cur='bandalar',view=0,who=store.get('hyjal-who')||'';who=
 const full=k=>!!(S[k].n||'').trim(),nm=k=>(S[k].n||'').trim()||(custom?SEAT[k][4]+' (open)':SEAT[k][4]),col=k=>C[S[k].c]||'#fff';
 const TK=/\{(\w+)\}/g,txt=s=>s.replace(TK,(_,k)=>nm(k));
 const rich=s=>{let o='',i=0;for(const m of s.matchAll(TK)){const k=m[1];o+=esc(s.slice(i,m.index))+`<b style="color:${k===who?'':col(k)}"${k===who?' class="mk"':''}>${esc(nm(k))}</b>`;i=m.index+m[0].length}return o+esc(s.slice(i))};
-const seats=s=>[...new Set([...s.matchAll(TK)].map(m=>m[1]))],mine=(b,k)=>b.j.filter(([,a,s])=>seats(a+s).includes(k));
+// A job row can end with the players it only mentions, such as the tank being healed. It is not their job, so they don’t see it in their own list.
+const seats=s=>[...new Set([...s.matchAll(TK)].map(m=>m[1]))],mine=(b,k)=>b.j.filter(([,a,s,only=''])=>seats(a+s).includes(k)&&!seats(only).includes(k));
 // Which classes can do a job. Used to warn when an imported player sits in a seat whose job they cannot do.
 const NEED=[[/Kick/,'wrsm','kick'],[/Decurse/,'md','remove curses'],[/Cure poison and/,'pxsd','cure poison or disease'],[/Cure (poison|Insect)/,'pds','cure poison'],[/Cleanse Mycosis/,'xps','cure disease'],[/Dispel Moonfire/,'lxp','dispel magic'],[/Dispel/,'xp','dispel magic'],[/Tranquilizing/,'h','use Tranquilizing Shot'],[/Holy Wrath/,'p','cast Holy Wrath'],[/Totem|Windfury/,'s','drop totems'],[/Stun|running out/,'rpwd','stun'],[/Save a healer/,'p','cast Blessing of Protection'],[/Remove fear/,'xs','remove fear'],[/Druid of the Claw|South: Treants/,'hm','kite or freeze adds'],[/^Starsong$/,'l','tank Starsong from range'],[/Sendariel/,'p','hold the Treants with Consecration'],[/North: Mave/,'wpd','tank Mave'],[/Before the pull/,'d','swim in Aquatic Form']];
 const gap=([,a,s])=>{const n=NEED.find(q=>q[0].test(a)),ks=n?seats(s):[];if(!ks.length)return'';const open=ks.filter(k=>!full(k)),bad=ks.filter(k=>full(k)&&!n[1].includes(S[k].c));if(!custom||!(open.length+bad.length))return'';
@@ -540,7 +541,7 @@ const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspect
 const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur],g=GUIDE[cur],lootOpen=!fresh&&$('stage').querySelector('details')?.open;
  $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top"><div><h2>${b.n}</h2><p class="muted">${esc(x[2])}${down[cur]?', down':''}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}${edit?`<button data-down>${down[cur]?'Mark as alive':'Mark as down'}</button>`:''}</div></div>
  <dl class="facts"><div><dt>Boss</dt><dd class="num">${i+1} of 13</dd></div><div><dt>Fight length</dt><dd class="num">${g.f[0]}</dd></div><div><dt>Difficulty, from Method</dt><dd class="num">${g.f[1]} out of 5<span class="pips" aria-hidden="true">${[1,2,3,4,5].map(n=>`<i${n<=g.f[1]?' class="on"':''}></i>`).join('')}</span></dd></div></dl>
- <div class="card kill"><h3>What matters most</h3><p>${rich(b.k)}</p></div>${who&&full(who)||who&&!custom?`<div class="job"><h3>${esc(nm(who))}, your job here</h3>${jobs(b,who)}</div>`:''}
+ <div class="card kill"><h3>What matters most</h3><p>${rich(b.k)}</p></div>${who&&full(who)||who&&!custom?`<div class="job"><h3>${esc(nm(who))}, your job:</h3>${jobs(b,who)}</div>`:''}
  <div class="two"><div class="card map"><h3>Where to stand</h3>${mp.m.length>1?`<div class="tabs">${mp.m.map(([t],n)=>`<button data-view="${n}" aria-pressed="${n===view}">${t}</button>`).join('')}</div>`:''}<svg viewBox="0 0 ${mp.w||640} ${mp.h||360}" role="img" aria-label="${esc(b.n)}, ${esc(mp.m[view][0])}: where to stand"><defs><marker id="ah" viewBox="0 0 8 8" refX="5" refY="4" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#fff"/></marker><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H9V9H0z" fill="hsl(253 60% 14%)"/><path d="M0 0H4V9H0z" fill="hsl(253 100% 92%)"/></pattern></defs><image href="maps/${cur}.webp"${mp.img?` transform="${mp.img}"`:''} width="640" height="360" preserveAspectRatio="xMidYMid slice"${DIM[cur]?` style="filter:brightness(${DIM[cur]})"`:''}/><path d="M0 0H640V400H0z" fill="hsl(253 60% 8%)" opacity=".1"/>${mp.m[view][1]()}${mp.top?compass(mp.top,(mp.w||640)-34):''}</svg>
  <div class="key">${[['T','Tank'],['H','Healer'],['M','DPS']].map(([k,t])=>`<span><svg viewBox="-15 -15 30 30" aria-hidden="true">${icon(k,0,0)}</svg>${t}</span>`).join('')}<span><svg viewBox="-13 -13 26 26" aria-hidden="true"><path d="M0-11L11 0L0 11L-11 0z" fill="#fff"/></svg>Enemy</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="hsl(253 100% 70%)" stroke="#fff" stroke-width="2"/></svg>Marked spot</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="url(#ht)"/></svg>Danger</span></div><small>Not to scale. Background from <a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[cur]}">Method\u2019s guide</a>.</small></div><div class="card">${timeline(b)}</div></div>
  <div class="sec cols"><div class="card"><h3>How the fight goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div><div class="card"><h3>Say it out loud</h3><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div>
