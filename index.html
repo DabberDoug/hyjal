@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Gl0+PfSLcbX+ayuA637maBh1wBgH3e9OjV+bI6NPECc='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-d/QjHoEKOoAe3lDE8q8XzLtnSa/Nn5J2MRvArsmhnuY='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#38324e"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A violet mountain at night with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -30 220 220'%3E%3Crect x='-10' y='-30' width='220' height='220' rx='48' fill='%230c0b0f'/%3E%3Cg fill='none' stroke='%23f1f0f4' stroke-width='16' stroke-linecap='round'%3E%3Ccircle cx='40' cy='70' r='26'/%3E%3Cpath d='M66 12V96'/%3E%3Ccircle cx='126' cy='70' r='26'/%3E%3Cpath d='M146 52L164 44'/%3E%3Cellipse cx='126' cy='126' rx='30' ry='20'/%3E%3C/g%3E%3C/svg%3E">
@@ -29,7 +29,7 @@ code,pre,textarea{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;fo
 .intro{position:relative;padding-top:8px;display:grid;gap:10px}.count{font-size:1.25rem;font-weight:700}
 .trail{position:relative;height:clamp(300px,46svh,400px);margin-top:-70px;pointer-events:none}.trail>svg{position:absolute;inset:0;width:100%;height:100%}
 .trail a{pointer-events:auto;position:absolute;transform:translate(-50%,-28px);width:88px;text-align:center;text-decoration:none;font-size:14px;line-height:1.15;font-weight:650}
-.trail i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:hsl(253 32% 34%);box-shadow:0 6px 16px var(--shade);transition:transform .2s var(--ease)}
+.trail i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 6px;border-radius:50%;background:hsl(253 32% 34%);box-shadow:0 6px 16px var(--shade);transition:transform .2s var(--ease),background-color .3s,color .3s}
 .trail i svg{width:32px;height:32px}.trail a:hover i{transform:scale(1.08)}
 .trail a[aria-current] i{background:var(--text);color:var(--bg)}
 .mk{background:var(--accent);color:var(--bg);border-radius:.3em;padding:.06em .16em;margin-inline:-.16em 0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -534,7 +534,7 @@ const msg=b=>`**${b.n.toUpperCase()}**\n`+b.j.map(([,a,s])=>`**${txt(a)}:** ${tx
 // ---------- Drawing the page ----------
 const none=k=>({T:'No special job.',H:'No special job. Heal the raid.'})[SEAT[k][1]]||'No special job. Do damage and follow the positions.';
 const jobs=(b,k)=>{const m=mine(b,k);return m.length?`<ul>${m.map(([,a,s])=>`<li>${esc(txt(a))}: ${esc(txt(s))}</li>`).join('')}</ul>`:`<p>${none(k)}</p>`};
-const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}${down[b.id]?' class="down"':''}><i>${sig(b.id)}</i><span><span${b.id===cur?' class="mk"':''}>${b.n}</span>${down[b.id]?' (down)':''}</span></a>`).join('')};
+const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}${down[b.id]?' class="down"':''}><i>${sig(b.id)}</i><span>${b.n}${down[b.id]?' (down)':''}</span></a>`).join('')};
 const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur],g=GUIDE[cur],lootOpen=!fresh&&$('stage').querySelector('details')?.open;
  $('stage').innerHTML=`<div class="in${fresh?' new':''}"><div class="top"><div><h2>${b.n}</h2><p class="muted">${esc(x[2])}${down[cur]?', down':''}</p></div><div class="acts">${i?`<button data-go="${B[i-1].id}">Previous</button>`:''}${i<12?`<button data-go="${B[i+1].id}">Next boss</button>`:''}${edit?`<button data-down>${down[cur]?'Mark as alive':'Mark as down'}</button>`:''}<button class="main" data-copy>Copy for Discord</button></div></div>
  <dl class="facts"><div><dt>Boss</dt><dd class="num">${i+1} of 13</dd></div><div><dt>Fight length</dt><dd class="num">${g.f[0]}</dd></div><div><dt>Difficulty, from Method</dt><dd class="num">${g.f[1]} out of 5<span class="pips" aria-hidden="true">${[1,2,3,4,5].map(n=>`<i${n<=g.f[1]?' class="on"':''}></i>`).join('')}</span></dd></div></dl>
@@ -558,10 +558,17 @@ const all=()=>{trail();stage();night();picks()};
 const VIEWS=['bosses','night','raid'];
 // The character picker sits at the left of whichever section is open.
 const seat=v=>{const m=$('me'),a=$({bosses:'count',night:'np',raid:'rp'}[v]);if(a.nextElementSibling===m)return;const f=document.activeElement===$('who');a.after(m);if(f)$('who').focus({preventScroll:true})};
-const route=jump=>{const h=location.hash.slice(1),v=h==='night'||h==='raid'?h:'bosses',isB=B.some(b=>b.id===h);
+// Slow scroll to the boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
+let gliding=0;const halt=()=>{cancelAnimationFrame(gliding);gliding=0};
+for(const e of ['wheel','touchstart','pointerdown','keydown'])addEventListener(e,halt,{passive:true});
+const glide=el=>{halt();const to=()=>Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,el.getBoundingClientRect().top+scrollY-20));
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo(0,to());
+ const from=scrollY,ms=1200;let t0,n=0;const step=t=>{t0??=t;n++;if(n>4&&t-t0>400&&n/(t-t0)*1000<24)return scrollTo(0,to());const p=Math.min(1,(t-t0)/ms),e=p<.5?4*p**3:1-(2-2*p)**3/2;scrollTo(0,from+(to()-from)*e);gliding=p<1?requestAnimationFrame(step):0};gliding=requestAnimationFrame(step)};
+$('trail').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)glide($('stage'))});
+const route=jump=>{const away=$('v-bosses').hidden;const h=location.hash.slice(1),v=h==='night'||h==='raid'?h:'bosses',isB=B.some(b=>b.id===h);
  if(isB&&h!==cur){cur=h;view=0;trail();stage(true)}
  for(const x of VIEWS){$('v-'+x).hidden=x!==v;const a=$('t-'+x);x===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}$('t-bosses').href='#'+cur;seat(v);
- if(jump)isB?$('stage').scrollIntoView({block:'start'}):scrollTo(0,0)};
+ if(jump){if(!isB||away){halt();scrollTo(0,0)}if(isB)glide($('stage'))}};
 // ---------- Copying ----------
 const copy=async(t,b,back)=>{try{await navigator.clipboard.writeText(t);const o=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=o,1600)}catch{back()}};
 const pick=k=>{who=k;store.set('hyjal-who',who);shut();picks();stage();night();if(!$('v-raid').hidden)location.hash='night'};
