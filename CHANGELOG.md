@@ -18,6 +18,7 @@ What changed for people using the page, newest first. The site has no version nu
 - A normal refresh now shows the newest version of the page. No more Ctrl+Shift+R.
 - "Your job" shows only your own part of each job, not everyone's.
 - Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
+- Anara Chillwind follows our own strat: start at Circle, then move Diamond, Triangle, Moon after each Starfall. Players with Marks go back one symbol. The map now has north at the top.
 - Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
 - New forest green and gold look, with each boss in their own banner and their arena behind the page.
 - Choosing a boss glides down to it.
