@@ -1,0 +1,42 @@
+# Changelog
+
+What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
+
+## December 24, 2026
+
+### Added
+
+- A leaderboard beside the title, with the last boss killed and the best parses of the raid. Each player has their spec icon.
+- Top DPS on a boss's page after the kill.
+- Good Comms on every boss: what to say when something happens to you, with a reminder to use your character name.
+- A Sources and credits page.
+- A README, roadmap and changelog.
+
+### Changed
+
+- "Your job" shows only your own part of each job, not everyone's.
+- Bandalar follows our own strat: two tanks, healers in the middle, every priest and paladin dispelling, and a map with north at the top.
+- Maps use Blizzard's role icons, one icon for all DPS, and WoW's real raid markers.
+- New forest green and gold look, with each boss in their own banner and their arena behind the page.
+- Choosing a boss glides down to it.
+- Good Comms sits right under the timeline.
+
+### Removed
+
+- The logo and the Copy for Discord button.
+- The guide comparison on each boss. The page now gives one plan.
+
+### Tried and undone
+
+- Old Gloomlurker: tanking at the waterfall. The page is back to tanking him in the middle of the markers.
+
+## December 23, 2026
+
+### Added
+
+- First version, with all 13 Hyjal Summit bosses.
+
+### Changed
+
+- Each section has its own panel.
+- The character menu looks the same in every browser.
