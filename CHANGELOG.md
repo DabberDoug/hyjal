@@ -10,7 +10,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Logs in the menu, which opens the guild calendar on Warcraft Logs.
 - A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
-- A leaderboard beside the title, with the last boss killed and the best parses of the raid. Each player has their spec icon. It shows the top 5 for 3.5 seconds, scrolls down to 10th place, then swaps boards.
+- A leaderboard beside the title. It goes through every boss with parses, in raid order, then the best parses of the whole raid. Each player has their spec icon. It shows the top 5 for 3.5 seconds, scrolls down to 10th place, then moves to the next board.
 - Top DPS on a boss's page after the kill.
 - Good Comms on every boss: what to say when something happens to you, with a reminder to use your character name.
 - A Sources and credits page.
@@ -20,7 +20,6 @@ What changed for people using the page, newest first. The site has no version nu
 
 - The pull timer says "Raid in progress" for 3 hours once the raid starts, then counts down to next Thursday's raid. The date under the title moves on with it.
 - The raid now plans for one Holy Paladin and one Resto Druid, instead of two Resto Druids. Decurses, cures, dispels and the Pearls of Elune swim are shared out to match.
-- Picking Whole raid or Last boss on the leaderboard now shows it right away. Only the automatic swap fades.
 - Your job now comes first on every boss, right under the boss's picture, in large text and your class color. What matters most comes next.
 - If you haven't picked a character, you can pick one right there on the boss.
 - The cards on a boss's page and on My night fit together with no big gaps, at any screen size.
