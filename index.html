@@ -114,7 +114,7 @@ body::after{background:radial-gradient(120% 90% at 50% 40%,hsl(168 45% 6%/.5),hs
 .view>h2,.view>p,footer{text-shadow:0 1px 4px hsl(170 60% 4%)}
 /* Soft shade that travels with the text, so snowcaps never wash it out at any width. */
 .intro::before{content:"";position:absolute;inset:-70px auto -60px -160px;width:min(760px,calc(100% + 320px));background:radial-gradient(closest-side,hsl(185 55% 8%/.78),hsl(185 55% 8%/.7) 45%,hsl(185 55% 8%/.3) 75%,transparent);pointer-events:none}.intro>*{position:relative}
-.intro{text-shadow:0 1px 4px hsl(170 60% 4%/.8)}#who{text-shadow:none}@media(max-width:900px){.art::after{content:"";position:absolute;inset:0;background:#00000061}}
+@media(min-width:901px){.intro{left:calc(-1*clamp(0px,53vw - 622px,48px))}}@media(min-width:1420px){.intro{left:calc(-1*clamp(0px,53vw - 741px,48px))}}.intro{text-shadow:0 1px 4px hsl(170 60% 4%/.8)}#who{text-shadow:none}@media(max-width:900px){.art::after{content:"";position:absolute;inset:0;background:#00000061}}
 /* leaderboard beside the title.
    It hangs off the hero, not the page column. Its right edge stays on the right side of the World Tree's trunk: 86.64% across the painting.
    Below 1450px the painting stops shrinking, so the spot is 70% + 243px. Below 1150px the trunk is off to the side, so it lines up with the page's right margin. */

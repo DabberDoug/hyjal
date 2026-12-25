@@ -7,6 +7,7 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - The page has a new address: noticeraids.com. Old links still work and bring you here. Pick your character once more the first time you open it.
+- The title, raid time and character picker sit a little further left on computers.
 
 ### Removed
 
