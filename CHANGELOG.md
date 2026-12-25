@@ -7,6 +7,7 @@ What changed for people using the page, newest first. The site has no version nu
 ### Added
 
 - A Discord link in the menu at the top. It opens the Notice server.
+- Icons in the menu, so each page is easier to spot.
 
 ### Changed
 
