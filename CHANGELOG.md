@@ -13,6 +13,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The Bosses button now works as a home button. It takes you to the top of the page, on the first boss, from anywhere.
 - Anara Chillwind: marked players now see how far to run, and dispellers see how fast to dispel.
 - In Your Job, the name of each job is now the biggest text, with the details smaller beside it.
 - The scene at the top now fades gently into the page instead of ending in a hard line.
