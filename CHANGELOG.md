@@ -24,7 +24,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
-- What matters most is now a short list of bullet points on every boss, instead of a paragraph.
+- What matters most is now a short list of bullet points on every boss, instead of a paragraph. The bullets follow the order of the fight.
 - Bosses are in the order we fight them: Ancient of Decay now comes after The Haunted.
 - The Haunted: we start at the Triangle, then Circle, then X, and stay at least 30 yards from the middle. Rogues, the warrior and a mage kick Shriek, with shamans as backup.
 - The Wild King: green pools that heal him now come first. In Spider form, spirits die before cocoons.
