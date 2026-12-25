@@ -4,6 +4,10 @@ What changed for people using the page, newest first. The site has no version nu
 
 ## December 25, 2026
 
+### Added
+
+- A Discord link in the menu at the top. It opens the Notice server.
+
 ### Changed
 
 - The scene at the top is a new painting of the World Tree, with mossy roots, a mountain lake and fairy lights twinkling in the leaves. The picture shown with shared links matches it.
