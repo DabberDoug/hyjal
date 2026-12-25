@@ -14,6 +14,7 @@ What changed for people using the page, newest first. The site has no version nu
 - The leaderboard gives first place a large gold row, and shows first names only. The links are the same.
 - On phones, the boss list is made of large buttons and comes before the leaderboard.
 - Capital letters and punctuation are now consistent across the page.
+- Elder Minderel: the players who cure poison and disease now see what to cure under their job.
 - The title, raid time and character picker sit further left on computers. On mid-size windows the menu is now a row across the top.
 
 ### Removed
