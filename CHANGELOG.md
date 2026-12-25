@@ -10,7 +10,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Logs in the menu, which opens the guild calendar on Warcraft Logs.
 - A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
-- A leaderboard beside the title, "Top parses from this week's raids". It goes through every boss with parses, in raid order, then the best parses of the whole raid. Each player has their spec icon. It shows the top 5 for 3.5 seconds, scrolls down to 10th place, then moves to the next board.
+- A leaderboard beside the title, "Top parses from this week's raids". It goes through every boss with parses, in raid order, then the best parses of the whole raid. Each player has their spec icon. It shows the top 5 for 5 seconds, then moves to the next board.
 - Top DPS on a boss's page after the kill.
 - Good Comms on every boss: what to say when something happens to you, with a reminder to use your character name.
 - A Sources and credits page.
@@ -18,6 +18,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- What matters most is now a short list of bullet points on every boss, instead of a paragraph.
 - Bosses are in the order we fight them: Ancient of Decay now comes after The Haunted.
 - The Haunted: we start at the Triangle, then Circle, then X, and stay at least 30 yards from the middle. Rogues, the warrior and a mage kick Shriek, with shamans as backup.
 - The Wild King: green pools that heal him now come first. In Spider form, spirits die before cocoons.
