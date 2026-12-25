@@ -25,7 +25,6 @@ If your name isn't in the list, tell the raid leader. You can still read every b
 - Good Comms: what to say when something happens to you
 - Every job in the raid, and every ability, most urgent first
 - Loot, with who soft reserved each item and what is hard reserved
-- Top DPS, once the boss is dead and the log is live
 
 ## If you're editing it
 

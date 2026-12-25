@@ -8,6 +8,10 @@ What changed for people using the page, newest first. The site has no version nu
 
 - The page has a new address: noticeraids.com. Old links still work and bring you here. Pick your character once more the first time you open it.
 
+### Removed
+
+- Top DPS on each boss's page. The leaderboard at the top and the Logs link already cover it.
+
 ## December 24, 2026
 
 ### Added
