@@ -2,6 +2,12 @@
 
 What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
 
+## December 25, 2026
+
+### Changed
+
+- The page has a new address: noticeraids.com. Old links still work and bring you here. Pick your character once more the first time you open it.
+
 ## December 24, 2026
 
 ### Added

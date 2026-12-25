@@ -2,7 +2,7 @@
 
 Pick your character, pick the boss, and know exactly what to do.
 
-**Open the page: https://dabberdoug.github.io/hyjal/**
+**Open the page: https://noticeraids.com/hyjal/**
 
 This is a raid assignment page for World of Warcraft Forever. For now it is only for raids and pugs run by the guild Notice.
 
