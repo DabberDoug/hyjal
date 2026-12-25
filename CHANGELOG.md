@@ -18,6 +18,8 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The Haunted: we start at the Triangle, then Circle, then X, and stay at least 30 yards from the middle. Rogues, the warrior and a mage kick Shriek, with shamans as backup.
+- The Wild King: green pools that heal him now come first. In Spider form, spirits die before cocoons.
 - The pull timer says "Raid in progress" for 3 hours once the raid starts, then counts down to next Thursday's raid. The date under the title moves on with it.
 - The raid now plans for one Holy Paladin and one Resto Druid, instead of two Resto Druids. Decurses, cures, dispels and the Pearls of Elune swim are shared out to match.
 - Your job now comes first on every boss, right under the boss's picture, in large text and your class color. What matters most comes next.
