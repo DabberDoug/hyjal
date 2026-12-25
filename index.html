@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-RHYHr/lx96rDNQKixbSwzzW67ENSI16opy6UM2D8IlU='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cS4pYD/EHOzZb/P3yvJ7B4tbPS4wmGLyczlF5NsJbnk='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
-<meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://dabberdoug.github.io/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://dabberdoug.github.io/hyjal/preview.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 /* Hyjal at dusk: forest greens and teal, with World Tree gold as the accent. */
@@ -162,17 +162,6 @@ const B=[
 t:[['Treants (7)','0:20','61 sec'],['Entangling Roots','0:49','61 sec'],["Heaven's Wrath",'0:52','61 sec'],['Wild Slash (front cone)','','20 sec']],
 k:"Heaven's Wrath marks 3 players. If it's you, run to the star (north) or the circle (south) within 5 seconds, and stay 10 yards from everyone. Only the tank stands in front.",
 },
-{id:'ancient',n:'Ancient of Decay',j:[
-['T','Boss','Cas first, then dwreckdya. Taunt after every Rotting Breath.'],
-['P','Position','Where he starts, at the edge of the room, facing away. The raid stacks behind him.'],
-['P','Mycosis','Walk to the LEFT side, past any old patches, then call for a cleanse'],
-['P','Putrefaction','Everyone walks RIGHT together in a tight group, as little as possible. The tank follows with the boss.'],
-['D','Cleanse Mycosis','rocketrabbit, Athanasios, Solenya. Backup: Breadly. Only once the player is on the left side.'],
-['D','Banned','Solenya, {E1}, {E2}: no Disease Cleansing Totem. rocketrabbit, {SP}: no Abolish Disease.'],
-['H','Heal tanks','{R1} and {R2}'],['H','Heal raid','rocketrabbit and Solenya']],
-t:[['Putrid Strike (tank)','0:08','13 sec'],['Mycosis (2 to 3 players)','','12 sec'],['Rotting Breath','','18 sec'],['Putrefaction','0:29','51 sec']],
-k:'Left side is for disease, right side is for walking. A cleanse leaves mushrooms for the rest of the fight, so one in the wrong place blocks the raid. When the left side fills up, move the boss further right.',
-},
 {id:'gloomlurker',n:'Old Gloomlurker',j:[
 ['P','Before the pull','Place all 8 world markers in a ring around the arena. You can only see 23 yards in the mist.'],
 ['T','Boss','Cas, in the middle of the markers'],
@@ -209,6 +198,17 @@ k:'Miasma: step into the water, then get straight out before the next Scream boi
 ['H','Heal tanks','{R2} and rocketrabbit']],
 t:[['Shrouding Bolt','0:06','23+ sec'],['Shriek (kick)','0:07','20 sec'],['Tortured Mind (curse)','0:16','about 1 min'],['Haunt','0:22','about 1 min'],['Soul waves','30%, 20%, 10%','']],
 k:'We fight at the edge, at least 30 yards from the middle. At 30%, 20% and 10% she teleports to the middle. Soul Rip on you: do not move. Everyone else: run in. Kick teams take turns on Shriek. Ghost waves are 5, then 8, then 10. Kill them before they reach her. At 10%, kill all the ghosts or ignore them and burn her: call it before the pull.',
+},
+{id:'ancient',n:'Ancient of Decay',j:[
+['T','Boss','Cas first, then dwreckdya. Taunt after every Rotting Breath.'],
+['P','Position','Where he starts, at the edge of the room, facing away. The raid stacks behind him.'],
+['P','Mycosis','Walk to the LEFT side, past any old patches, then call for a cleanse'],
+['P','Putrefaction','Everyone walks RIGHT together in a tight group, as little as possible. The tank follows with the boss.'],
+['D','Cleanse Mycosis','rocketrabbit, Athanasios, Solenya. Backup: Breadly. Only once the player is on the left side.'],
+['D','Banned','Solenya, {E1}, {E2}: no Disease Cleansing Totem. rocketrabbit, {SP}: no Abolish Disease.'],
+['H','Heal tanks','{R1} and {R2}'],['H','Heal raid','rocketrabbit and Solenya']],
+t:[['Putrid Strike (tank)','0:08','13 sec'],['Mycosis (2 to 3 players)','','12 sec'],['Rotting Breath','','18 sec'],['Putrefaction','0:29','51 sec']],
+k:'Left side is for disease, right side is for walking. A cleanse leaves mushrooms for the rest of the fight, so one in the wrong place blocks the raid. When the left side fills up, move the boss further right.',
 },
 {id:'battalion',n:'Time-Lost Battalion',j:[
 ['T','Vaelorian','Cas opens. On Chaos Brand, dwreckdya taunts and Cas walks the fire north, away from the raid.'],

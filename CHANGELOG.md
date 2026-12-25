@@ -18,6 +18,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- Bosses are in the order we fight them: Ancient of Decay now comes after The Haunted.
 - The Haunted: we start at the Triangle, then Circle, then X, and stay at least 30 yards from the middle. Rogues, the warrior and a mage kick Shriek, with shamans as backup.
 - The Wild King: green pools that heal him now come first. In Spider form, spirits die before cocoons.
 - The pull timer says "Raid in progress" for 3 hours once the raid starts, then counts down to next Thursday's raid. The date under the title moves on with it.
