@@ -13,6 +13,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- Anara Chillwind: marked players now see how far to run, and dispellers see how fast to dispel.
 - In Your Job, the name of each job is now the biggest text, with the details smaller beside it.
 - The scene at the top now fades gently into the page instead of ending in a hard line.
 - The scene at the top is a new painting of the World Tree, with mossy roots, a mountain lake and fairy lights twinkling in the leaves. The picture shown with shared links matches it.
