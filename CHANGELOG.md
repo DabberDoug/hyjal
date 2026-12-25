@@ -21,7 +21,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Logs in the menu, which opens the guild calendar on Warcraft Logs.
 - A "Soft Reserves" link beside the pull timer, which opens this week's soft reserve.
 - "Hosted by \<Notice\>" under the Hyjal Summit title.
-- A leaderboard beside the title, "Top parses from this week's raids". It starts with the best of the night, by each player's best parse on any boss, then goes through every boss with parses, in raid order. Each player has their spec icon, and first place gets a crown. It shows the top 5 of the night for 10 seconds, and of each boss for 5.
+- A leaderboard beside the title, "Top parses from this week's raids". It starts with the best of the night, by each player's best parse on any boss, then goes through every boss with parses, in raid order. Each player has their spec icon, and first place gets a crown. Click a name to open that character on Warcraft Logs. It shows the top 5 of the night for 10 seconds, and of each boss for 5.
 - Top DPS on a boss's page after the kill.
 - Good Comms on every boss: what to say when something happens to you, with a reminder to use your character name.
 - A Sources and credits page.
