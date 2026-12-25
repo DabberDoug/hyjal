@@ -6,6 +6,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Added
 
+- Gharalis: how a Hunter can help if the Druids have trouble getting the Pearls.
 - A Discord link in the menu at the top. It opens the Notice server.
 - Icons in the menu, so each page is easier to spot.
 - A line at the bottom of the page saying who made it.
