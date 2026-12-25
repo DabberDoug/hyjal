@@ -9,11 +9,11 @@ This is a raid assignment page for World of Warcraft Forever. For now it is only
 ## If you're in the raid
 
 1. Open the link on your phone or computer. There is nothing to install and no sign-in.
-2. Tap **Pick yourself** and choose your character. The page remembers you next time.
+2. Under **Select Your Character**, choose your name. The page remembers you next time.
 3. Tap the boss you're about to pull.
-4. Read **What matters most** and **your job**, then check **Where to stand**.
+4. Read **Your Job** and **What Matters Most**, then check **Where to Stand**.
 
-**My night** lists your jobs on all 13 bosses. **Roster** shows the groups.
+**My Night** lists your jobs on all 13 bosses. **Roster** shows the groups.
 
 If your name isn't in the list, tell the raid leader. You can still read every boss page without it.
 

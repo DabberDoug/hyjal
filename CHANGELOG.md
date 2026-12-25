@@ -7,6 +7,13 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - The page has a new address: noticeraids.com. Old links still work and bring you here. Pick your character once more the first time you open it.
+- The colors are now deep blue, and each boss page uses that boss's own color for highlights.
+- Everyone's Jobs, Every Ability and Loot now open and close, so your own job and What Matters Most stand out.
+- Picking a boss glides down until What Matters Most sits at the bottom of the screen. On phones it glides to the top of the boss.
+- The Soft Reserves button is bigger, glows and bounces.
+- The leaderboard gives first place a large gold row, and shows first names only. The links are the same.
+- On phones, the boss list is made of large buttons and comes before the leaderboard.
+- Capital letters and punctuation are now consistent across the page.
 - The title, raid time and character picker sit further left on computers. On mid-size windows the menu is now a row across the top.
 
 ### Removed
