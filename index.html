@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zL41N4u71yFR2bACOFvYxZ1+GV61Un+/9ikctiLmZAA='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VdSeiei5+JdwFYfgih33UWgbyLBUGqqeIhaqgcK2huY='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://noticeraids.com/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://noticeraids.com/hyjal/preview.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -606,17 +606,17 @@ const pack=()=>{const L=$('colL'),R=$('colR');if(!L||!L.offsetWidth&&!R.offsetWi
 let packed=0;new ResizeObserver(([e])=>{const w=Math.round(e.contentRect.width);if(w!==packed){packed=w;pack()}}).observe($('stage'));
 // Colors are Warcraft Logs' parse tiers.
 const tier=n=>n>=100?'#e5cc80':n>=99?'#f08cc0':n>=95?'#ff9a3d':n>=75?'#b050ff':n>=50?'#6aa8ff':n>=25?'#5fe05a':'#b4b4b4';
-// Leaderboard beside the title: one board for each boss with parses, in raid order, then each raider's best parse of the whole raid, then around again. Healers count by healing, everyone else by damage.
-// Each board shows its top 5 for TURN milliseconds, then fades to the next one.
+// Leaderboard beside the title: each raider's best parse of the whole raid, then one board for each boss with parses, in raid order, then around again. Healers count by healing, everyone else by damage.
+// Each boss shows its top 5 for TURN milliseconds, and the whole raid for twice that, then it fades to the next one.
 // It waits while someone points at it. New numbers give the board that is showing a fresh turn. With reduced motion the boards swap with no fade.
 let raid=null,rk='',reel;const WHERE={gloomlurker:'Gloomlurker',ancient:'Ancient of Decay',haunted:'The Haunted',battalion:'Battalion',sylvestris:'Sylvestris',anara:'Anara',minderel:'Minderel',stillwind:'Stillwind',council:'Council',wildking:'Wild King'};
 // Specs with an icon in maps/specs, such as d-Feral.jpg. Any other spec gets its class icon, such as d.jpg.
 const SPEC={d:'Balance Dreamstate Feral Guardian Restoration Warden',h:'BeastMastery Marksmanship Survival',m:'Arcane Fire Frost',p:'Holy Justicar Protection Retribution',x:'Discipline Holy Shadow Smiter',r:'Assassination Combat Subtlety',s:'Elemental Enhancement Restoration',l:'Affliction Demonology Destruction',w:'Arms Champion Fury Gladiator Protection'};
 const specIcon=(c,s)=>{const f=String(s).replace(/ /g,'');return SPEC[c]?`<i role="img" aria-label="${esc(s)}" title="${esc(s)}" style="background-image:url(maps/specs/${c}${f&&SPEC[c].split(' ').includes(f)?'-'+f:''}.jpg)"></i>`:'<span></span>'};
 // rk is the board showing: a boss id, or 'raid'. boards() lists the ones there are, so a boss nobody logged is skipped.
-const boards=()=>{const b=B.map(b=>b.id).filter(id=>raid?.kills?.[id]?.p?.length);return b.length?[...b,'raid']:[]};
+const boards=()=>{const b=B.map(b=>b.id).filter(id=>raid?.kills?.[id]?.p?.length);return b.length?['raid',...b]:[]};
 const ranks=fade=>{const on=boards(),el=$('ranks');el.hidden=!on.length;if(!on.length)return;if(!on.includes(rk))rk=on[0];
- const all=rk==='raid',at=B.findIndex(b=>b.id===rk),ks=on.slice(0,-1).map(id=>[id,raid.kills[id]]);
+ const all=rk==='raid',at=B.findIndex(b=>b.id===rk),ks=on.slice(1).map(id=>[id,raid.kills[id]]);
  const best={};for(const[id,k]of ks)for(const[n,c,s,p]of k.p)if(!best[n]||p>best[n][3])best[n]=[n,c,WHERE[id]||B.find(b=>b.id===id).n,p,s];
  const rows=(all?Object.values(best).sort((a,b)=>b[3]-a[3]):raid.kills[rk].p).slice(0,5),w=Math.max(...rows.map(x=>String(x[3]).length));
  $('rkh').textContent=all?'Whole raid':B[at].n;$('rkd').textContent=(all?'Best parses, ':`Boss ${at+1} of ${B.length}, `)+new Date(raid.t*1e3).toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'America/Chicago'});
@@ -625,8 +625,8 @@ const ranks=fade=>{const on=boards(),el=$('ranks');el.hidden=!on.length;if(!on.l
 // Each swap fades in, over FADE milliseconds. The first board and new numbers show at once, and pointing at the board never leaves it half faded in.
 const FADE=450,TURN=5e3;
 const hold=()=>{if(reel)matchMedia('(hover:hover)').matches&&$('ranks').matches(':hover')?(reel.currentTime<FADE&&(reel.currentTime=FADE),reel.pause()):reel.play()};
-const fades=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?[{opacity:1},{opacity:1}]:[{opacity:0},{opacity:1,offset:FADE/TURN},{opacity:1,offset:1-FADE/TURN},{opacity:0}];
-const roll=fade=>{reel?.cancel();reel=$('rkl').animate(fades(),TURN);if(!fade)reel.currentTime=FADE;
+const fades=turn=>matchMedia('(prefers-reduced-motion:reduce)').matches?[{opacity:1},{opacity:1}]:[{opacity:0},{opacity:1,offset:FADE/turn},{opacity:1,offset:1-FADE/turn},{opacity:0}];
+const roll=fade=>{const turn=rk==='raid'?TURN*2:TURN;reel?.cancel();reel=$('rkl').animate(fades(turn),turn);if(!fade)reel.currentTime=FADE;
  reel.onfinish=()=>{const on=boards();rk=on[(on.indexOf(rk)+1)%on.length];ranks(true)};hold()};
 for(const t of['pointerenter','pointerleave'])$('ranks').addEventListener(t,()=>setTimeout(hold));
 // Who reserved what, from softres.json, which softres.pl copies from the Soft Reserves link. A copy of another week's sheet is ignored.
