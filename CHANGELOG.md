@@ -18,6 +18,7 @@ What changed for people using the page, newest first. The site has no version nu
 
 ### Changed
 
+- The pull timer says "Raid in progress" for 3 hours once the raid starts, then counts down to next Thursday's raid. The date under the title moves on with it.
 - The raid now plans for one Holy Paladin and one Resto Druid, instead of two Resto Druids. Decurses, cures, dispels and the Pearls of Elune swim are shared out to match.
 - Picking Whole raid or Last boss on the leaderboard now shows it right away. Only the automatic swap fades.
 - Your job now comes first on every boss, right under the boss's picture, in large text and your class color. What matters most comes next.
