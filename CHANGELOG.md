@@ -7,6 +7,7 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - Gharalis: Warlocks and Shamans now see Water Breathing under their own jobs.
+- "Fix before the pull" warnings now cover every job that names a class-only spell, such as Water Breathing, Feign Death, Sunder and totems.
 
 ## December 25, 2026
 
