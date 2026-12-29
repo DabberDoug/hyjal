@@ -6,10 +6,10 @@ The order is a suggestion. Nothing here has a date.
 
 ## Next: everyone gets a full answer
 
-- [ ] **Show your position under your job.** Today "your job" lists only jobs with your name on them. General ones, such as where melee stand, are further down the page, and players with no named job are told "No special job."
+- [x] **Show your position under your job.** Everyone sees where to stand and what to do, even without a job in their name.
 - [ ] **Show your spot on the map.** Only a few players are named on each map. Everyone else has to work out which icon is theirs.
 - [ ] **Give pugs a way in.** Someone who isn't on the roster can't pick themselves. Let them choose a role or an open seat, such as "Resto Druid 1", and see its jobs.
-- [ ] **Cover open seats.** When a seat is empty, make it clear who takes over its jobs.
+- [x] **Cover missing players.** Jobs go to whoever is in the raid, and the page warns when nobody can do one.
 
 ## Next: our own strat on every boss
 

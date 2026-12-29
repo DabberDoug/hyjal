@@ -2,6 +2,23 @@
 
 What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
 
+## December 28, 2026
+
+### Added
+
+- The plan now builds itself from whoever is in the raid, so every pug gets jobs that fit its own players.
+- Everyone has something under Your Job on every boss. It used to say "No special job" for many DPS.
+- "Fix Before the Pull" at the top of Everyone's Jobs lists what the raid is missing.
+- Spec icons beside your name and on the roster.
+
+### Changed
+
+- New look: darker cards with more depth, and buttons that look like buttons.
+- Each job is worded for the person reading it. Tanks see when to taunt, and kickers see who they go after.
+- Old Gloomlurker: melee now see where to stand.
+- Anara Chillwind: Lunar Marks is shorter. Run back to the symbol the raid just left.
+- The Wild King: instead of swapping groups by name, melee Shamans are told to be in the tanks' group.
+
 ## December 27, 2026
 
 ### Changed
