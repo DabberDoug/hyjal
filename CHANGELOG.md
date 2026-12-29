@@ -15,6 +15,9 @@ What changed for people using the page, newest first. The site has no version nu
 
 - New look: darker cards with more depth, and buttons that look like buttons.
 - The Haunted: when she teleports to the middle, melee stop at max range, because she fears anyone within about 6 yards. With Soul Rip, run to the edge if you are near the middle.
+- From the December 24 raid log: Old Gloomlurker needs no taunt after Mournful Blow. Timers are fixed for Council of Thorns, The Haunted, Ancient of Decay and Elder Minderel, and Bear Form now has one.
+- Time-Lost Battalion now lists Avalanche Wave and Glaive. Tracker Stillwind now explains Chilling Blade.
+- Cards no longer say the same thing twice.
 - Each job is worded for the person reading it. Tanks see when to taunt, and kickers see who they go after.
 - Old Gloomlurker: melee now see where to stand.
 - Anara Chillwind: Lunar Marks is shorter. Run back to the symbol the raid just left.
