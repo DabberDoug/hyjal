@@ -14,6 +14,7 @@ What changed for people using the page, newest first. The site has no version nu
 ### Changed
 
 - New look: darker cards with more depth, and buttons that look like buttons.
+- The Haunted: when she teleports to the middle, melee stop at max range, because she fears anyone within about 6 yards. With Soul Rip, run to the edge if you are near the middle.
 - Each job is worded for the person reading it. Tanks see when to taunt, and kickers see who they go after.
 - Old Gloomlurker: melee now see where to stand.
 - Anara Chillwind: Lunar Marks is shorter. Run back to the symbol the raid just left.
