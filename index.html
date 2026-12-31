@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-qXj8iYIDPz0og0XU+6JJbkIdA+rNvVo7O+2UZVsKf14='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://stats.noticeraids.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IyOcUCGY8K8n3Bm/R8m28TqFepsiAkSX9NvMpWipbDM='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://stats.noticeraids.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit Assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://noticeraids.com/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit Assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://noticeraids.com/hyjal/preview.png?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -281,7 +281,7 @@ stillwind:['#d5dbe2','#38434f','Windy Ridge','<path d="M4 18H30A7 7 0 1 0 23 11M
 council:['#7fd49a','#1b4a34','Four Druids, One Health Pool','<path d="M24 24Q12 16 24 4Q36 16 24 24zM24 24Q32 12 44 24Q32 36 24 24zM24 24Q36 32 24 44Q12 32 24 24zM24 24Q16 36 4 24Q16 12 24 24z"/>'],
 nythus:['#6fe0a8','#134a3c','Green Dream, One Big Burn','<path d="M24 24Q28 18 32 24T24 34T12 24T24 10T40 24T24 42"/>'],
 wildking:['#ffcf6b','#50371a','Final Boss','<path d="M8 40H40L43 16 32 26 24 8 16 26 5 16zM8 45H40"/>']};
-const R={T:'Tanks',H:'Healing',D:'Control and Dispels',P:'DPS and Positions'};
+const R={T:'Tanks',H:'Healing',D:'Control and Dispels',P:'DPS and Positions',B:'Debuffs and Soulstones'};
 const Y=[84,76,81,71,76,64,70,58,62,48,52,38,24];
 // ---------- Rules ----------
 // The plan for any roster. This part is a copy of public-version/rules.js. Change it there, then run tools/update-rules.pl.
@@ -652,6 +652,12 @@ wildking:{
   ['Dreamfall','Heal Through It','From 85% to the end. 110 to 300 Nature on everyone every 2 seconds.','The most damage you take all fight. Nature resistance helps.']]}
 };
 // Who has the four tank spots, and what the raid is missing. The same for every boss.
+// The same on every boss. DPS Paladins judge first, then tanks, who may be away from the boss, then healers. The first line matters most.
+// Soulstones go to healers who can bring others back, Priests first.
+const DEBUFFS=[
+ {t:'B',a:'Judgement',deal:['p','MTH'],lines:['Keep Judgement of Wisdom on the boss.','Keep Judgement of Light on the boss.','Keep Judgement of the Crusader on the boss.']},
+ {t:'B',a:'Curse',deal:['l','RMT'],lines:['Keep Curse of the Elements on the boss.','Keep Curse of Recklessness on the boss.']},
+ {t:'B',a:'Soulstone',deal:['l','RMT'],on:['xpsd','H'],lines:Array(4).fill('Put it on {to} before the pull.')}];
 const lineup=ps=>{
  const at={},taken=p=>Object.values(at).includes(p);
  for(const k in SPOTS){const p=ps.find(p=>p.k===k&&!taken(p));if(p)at[k]=p}
@@ -749,8 +755,9 @@ const plan=(id,ps,swaps=[],call=p=>p.n)=>{
    const w=[...new Set(j.chain.flatMap(x=>typeof x==='string'?[at[x]].filter(p=>p&&'wrs'.includes(p.c)):of(...x)))].filter(p=>!j.not.some(k=>at[k]===p)).slice(0,j.size);
    if(w.length)turns(j.t,j.a,w,put(j.s));if(w.length<j.size)warn.push(`Only ${w.length} player${w.length===1?'':'s'} ${j.few}. The plan needs ${j.size}.`);return}
   if(j.deal){
-   // One line for each player found, in order.
-   const w=of(...j.deal).slice(0,j.lines.length);if(w.length)jobs.push({t:j.t,a:j.a,lines:w.map((p,i)=>({who:[p],s:j.lines[i]}))});return}
+   // One line for each player found, in order. on: who it goes on, one player for each line, written as {to}.
+   const to=j.on&&of(...j.on),w=of(...j.deal).slice(0,Math.min(j.lines.length,to?to.length:1/0));
+   if(w.length)jobs.push({t:j.t,a:j.a,lines:w.map((p,i)=>({who:[p],s:to?j.lines[i].replace('{to}',()=>call(to[i])):j.lines[i]}))});return}
   if(j.squad){
    // The first players found, in this order. 'raid' means healers who are not on the tanks.
    // spare: leave the players on that job alone, unless there is nobody else. strict: then leave the job out.
@@ -763,7 +770,7 @@ const plan=(id,ps,swaps=[],call=p=>p.n)=>{
    if(who.length)jobs.push({t:j.t,a:j.a,lead:j.lead,lines:[{who,s:put(j.s)}]});else if(j.none)warn.push(put(j.none))}
   else jobs.push({t:j.t,a:j.a,lines:[{who:[],roles:j.roles,to:Object.fromEntries(Object.entries(j.to||{}).map(([r,s])=>[r,put(s)])),not:(j.not||[]).map(k=>at[k]),s:put(j.s)}]})};
  // Jobs in one family trade places: the two kick teams, both sides of the melee, or two dispels kept on different players (spare).
- R.jobs.forEach((j,n)=>{const from=jobs.length,ok=fit(j),kin=j.spare&&jobs.find(x=>x.a===j.spare&&x.ok);build(j);for(const x of jobs.slice(from)){const same=jobs.slice(0,jobs.indexOf(x)).filter(y=>y.a===x.a).length;x.id=x.a+(same?'|'+(same+1):'');if(ok){x.ok=ok;x.fam=kin?kin.fam:n}}});
+ [...R.jobs,...DEBUFFS].forEach((j,n)=>{const from=jobs.length,ok=fit(j),kin=j.spare&&jobs.find(x=>x.a===j.spare&&x.ok);build(j);for(const x of jobs.slice(from)){const same=jobs.slice(0,jobs.indexOf(x)).filter(y=>y.a===x.a).length;x.id=x.a+(same?'|'+(same+1):'');if(ok){x.ok=ok;x.fam=kin?kin.fam:n}}});
  // Where a player is in this family. The job itself comes first.
  const place=(j,p)=>[j,...jobs.filter(x=>x!==j&&x.ok&&x.fam===j.fam)].flatMap(x=>x.lines.filter(l=>l.who.includes(p)).map(l=>({j:x,l})))[0];
  const canJob=(j,a)=>{const l=place(j,a).l;return ps.filter(b=>{if(b===a||!j.ok(b)||!j.then&&l.who.includes(b))return false;const o=place(j,b);return!o||o.l===l||o.j.ok(a)&&!o.l.who.includes(a)&&!l.who.includes(b)}).sort((x,y)=>!!place(j,y)-!!place(j,x))};
@@ -774,12 +781,13 @@ const plan=(id,ps,swaps=[],call=p=>p.n)=>{
  const rows={};R.heal.forEach(([a,s0,,by={}],i)=>{const who=at['h'+i]?[at['h'+i]]:[],x=Object.keys(by).find(c=>who[0]&&c.includes(who[0].c)),s=x?by[x]:s0;if(i===R.heal.length-1)for(let e=i+1;at['h'+e];e++)who.push(at['h'+e]);const row=rows[a]??=[],l=row.find(l=>l.s===put(s));if(l){l.who.push(...who);l.seats.push('h'+i);l.open||=!who.length}else row.push({who,seats:['h'+i],open:!who.length,s:put(s)})});
  for(const a in rows)jobs.push({t:'H',a,lines:rows[a]});
  // What one player reads: jobs with their name, then the general ones for their role. A general job can be worded for each role (to).
- const named=p=>jobs.flatMap(j=>j.lines.filter(l=>l.who.includes(p)).map(l=>[j.a,l.me?l.me(p):l.s]));
- const mine=p=>[...named(p),...jobs.flatMap(j=>j.lines.filter(l=>l.roles?.includes(p.r)&&!l.not.includes(p)).map(l=>[j.a,l.to?.[p.r]||l.s]))];
- return{at,ps,jobs,warn,mine,named,seat,can,canJob,place,h:R.h,k:R.k.map(tell).filter(Boolean),t:R.t,s:R.s.map(tell),q:R.q.map(tell).filter(Boolean),a:R.a.map(([n,u,w,...d])=>[n,tell(u),tell(w),d.map(tell).join('')])}};
+ // always: the ones from DEBUFFS, which come after the player's own jobs on this boss.
+ const with1=(p,js)=>js.flatMap(j=>j.lines.filter(l=>l.who.includes(p)).map(l=>[j.a,l.me?l.me(p):l.s])),named=p=>with1(p,jobs.filter(j=>j.t!=='B')),always=p=>with1(p,jobs.filter(j=>j.t==='B'));
+ const mine=p=>[...named(p),...always(p),...jobs.flatMap(j=>j.lines.filter(l=>l.roles?.includes(p.r)&&!l.not.includes(p)).map(l=>[j.a,l.to?.[p.r]||l.s]))];
+ return{at,ps,jobs,warn,mine,named,always,seat,can,canJob,place,h:R.h,k:R.k.map(tell).filter(Boolean),t:R.t,s:R.s.map(tell),q:R.q.map(tell).filter(Boolean),a:R.a.map(([n,u,w,...d])=>[n,tell(u),tell(w),d.map(tell).join('')])}};
 // ---------- Roster ----------
 // Everyone in the raid: n name, c class, r role (T tank, H healer, M melee, R ranged), s spec, g group, k tank spot. swaps: what the host changed, boss by boss.
-const SAVED={"players":[{"c":"d","g":1,"k":"main","n":"Cas","r":"T","s":"Guardian"},{"c":"p","g":1,"n":"Jessifer","r":"T","s":"Protection"},{"c":"w","g":1,"n":"doug","r":"T","s":"Fury"},{"c":"r","g":1,"n":"Veyr","r":"M","s":"Assassination"},{"c":"s","g":1,"n":"furbo","r":"M","s":"Enhancement"},{"c":"p","g":2,"n":"Omni Therion","r":"M","s":"Retribution"},{"c":"p","g":2,"n":"Athanasios Umbrius","r":"M","s":"Retribution"},{"c":"r","g":2,"n":"chillguy","r":"M","s":"Assassination"},{"c":"d","g":2,"n":"Valkyr🏴","r":"M","s":"Feral"},{"c":"h","g":2,"n":"Seaweed","r":"R","s":"Beastmastery"},{"c":"l","g":3,"n":"Jane Pack","r":"R","s":"Affliction"},{"c":"l","g":3,"n":"Rigs","r":"R","s":"Affliction"},{"c":"m","g":3,"n":"Joshy","r":"R","s":"Arcane"},{"c":"m","g":3,"n":"Nachojr","r":"R","s":"Arcane"},{"c":"m","g":3,"n":"Ccino","r":"R","s":"Fire"},{"c":"p","g":4,"n":"Supersonic Megafemboy","r":"H","s":"Holy"},{"c":"d","g":4,"n":"Supa","r":"H","s":"Restoration"},{"c":"x","g":4,"n":"rocketrabbit","r":"H","s":"Holy"},{"c":"s","g":4,"n":"Solenya/holereeshock","r":"H","s":"Restoration"},{"c":"x","g":4,"n":"Chris","r":"R","s":"Shadow"}],"swaps":{},"v":2};
+const SAVED={"players":[{"c":"d","g":1,"k":"main","n":"Cas","r":"T","s":"Guardian"},{"c":"p","g":1,"n":"Jessifer","r":"T","s":"Protection"},{"c":"w","g":1,"n":"doug","r":"T","s":"Fury"},{"c":"r","g":1,"n":"Veyr","r":"M","s":"Assassination"},{"c":"s","g":1,"n":"furbo","r":"M","s":"Enhancement"},{"c":"p","g":2,"n":"Omni Therion","r":"M","s":"Retribution"},{"c":"p","g":2,"n":"Athanasios Umbrius","r":"M","s":"Retribution"},{"c":"r","g":2,"n":"chillguy","r":"M","s":"Assassination"},{"c":"d","g":2,"n":"Valkyr🏴","r":"M","s":"Feral"},{"c":"h","g":2,"n":"Seaweed","r":"R","s":"Beastmastery"},{"c":"l","g":3,"n":"Jane Pack","r":"R","s":"Affliction"},{"c":"l","g":3,"n":"Rigs","r":"R","s":"Affliction"},{"c":"m","g":3,"n":"Joshy","r":"R","s":"Arcane"},{"c":"m","g":3,"n":"Nachojr","r":"R","s":"Arcane"},{"c":"m","g":3,"n":"Ccino","r":"R","s":"Fire"},{"c":"p","g":4,"n":"Supersonic Megafemboy","r":"H","s":"Holy"},{"c":"d","g":4,"n":"Supa","r":"H","s":"Restoration"},{"c":"x","g":4,"n":"rocketrabbit","r":"H","s":"Holy"},{"c":"s","g":4,"n":"Solenya/holereeshock","r":"H","s":"Restoration"},{"c":"x","g":4,"n":"Chris","r":"R","s":"Shadow"}],"swaps":{"anara":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"ancient":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"bandalar":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"battalion":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"council":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"gharalis":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"gloomlurker":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"haunted":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"minderel":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"nythus":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"stillwind":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"sylvestris":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}],"wildking":[{"a":"Omni Therion","b":"Athanasios Umbrius","job":"Judgement"}]},"v":2};
 const S=Object.fromEntries(SAVED.players.map((p,i)=>[i,p])),keys=Object.keys(S);
 // typographic quotes
 const tidy=s=>typeof s!=='string'?s:s.replace(/(^|[\s(])"/g,'$1\u201C').replace(/"/g,'\u201D').replace(/'/g,'\u2019');
@@ -864,7 +872,10 @@ const timeline=b=>{
 // ---------- Drawing the page ----------
 const none=r=>({T:'No special job.',H:'No special job. Heal the raid.'})[r]||'No special job. Do damage and follow the positions.';
 // One player's jobs on a boss: the ones with their name first, then the general ones for their role. short leaves the general ones out when they have their own.
-const jobs=(b,k,short)=>{const q=planOf(b.id),p=q.ps[k],n=q.named(p),m=short&&n.length?n:q.mine(p);return m.length?`<ul>${m.map(([a,s])=>`<li><strong>${esc(tidy(a))}</strong>${s?`<span>${rich(tidy(s))}</span>`:''}</li>`).join('')}</ul>`:`<p>${none(p.r)}</p>`};
+const jobRows=m=>`<ul>${m.map(([a,s])=>`<li><strong>${esc(tidy(a))}</strong>${s?`<span>${rich(tidy(s))}</span>`:''}</li>`).join('')}</ul>`;
+// My Night says a debuff job once at the top when it is the same on every boss (all), and leaves it out of the bosses below.
+const sameJobs=k=>{const l=B.map(b=>{const q=planOf(b.id);return q.always(q.ps[k])});return l[0].filter(x=>l.every(m=>m.some(y=>y.join()===x.join())))};
+const jobs=(b,k,all)=>{const q=planOf(b.id),p=q.ps[k],n=q.named(p),m=(all&&n.length?[...n,...q.always(p)]:q.mine(p)).filter(x=>!all?.some(y=>y.join()===x.join()));return m.length?jobRows(m):`<p>${none(p.r)}</p>`};
 // One line of a job in Everyone's Jobs: who, then what.
 const row=(j,l)=>{const w=l.who.map(tag).join(j.then?', then ':', ')||(l.open?'(open)':'');return `<span>${j.lead?esc(j.lead)+': ':''}${rich(w)}${w?(j.lead||j.then?'. ':': '):''}${rich(tidy(l.s))}</span>`};
 const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}><i>${sig(b.id)}</i><span>${b.n}</span></a>`).join('')};
@@ -923,13 +934,13 @@ const stage=fresh=>{const i=B.findIndex(b=>b.id===cur),b=B[i],x=X[cur],mp=M[cur]
  <div class="key">${[['T','Tank'],['H','Healer'],['M','DPS']].map(([k,t])=>`<span><svg viewBox="-15 -15 30 30" aria-hidden="true">${icon(k,0,0)}</svg>${t}</span>`).join('')}<span><svg viewBox="-13 -13 26 26" aria-hidden="true"><path d="M0-11L11 0L0 11L-11 0z" fill="#fff"/></svg>Enemy</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="hsl(253 100% 70%)" stroke="#fff" stroke-width="2"/></svg>Marked Spot</span><span><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="url(#ht)"/></svg>Danger</span></div><small>Not to scale.</small></div>
  <div class="card" data-n="3" data-side="L"><h3>How the Fight Goes</h3><ol class="steps">${g.s.map(s=>`<li>${rich(s)}</li>`).join('')}</ol></div></div>
  <div class="stack" id="colR"><div class="card" data-n="2" data-side="R">${timeline(g)}</div><div class="card" data-n="4" data-side="R"><h3>Good Comms</h3><small class="qn">${esc(COMMS_NOTE)}</small><blockquote>${g.q.map(s=>`<p>${rich(s)}\u201D</p>`).join('')}</blockquote></div></div></div>
- <details class="sec fold" id="f-jobs" data-w="${who}"${($('f-jobs')?.dataset.w===String(who)?was('f-jobs'):!(who&&full(who)))?' open':''}><summary>Everyone's Jobs<small>${g.warn.length?'Something to fix before the pull':'Tanks, healing, dispels and positions'}</small></summary>${g.warn.length?`<div class="card fix"><h3>Fix Before the Pull</h3>${g.warn.map(w=>`<p class="gap">${rich(w)}</p>`).join('')}</div>`:''}<div class="all">${Object.keys(R).map((r,n)=>{const q=g.jobs.filter(j=>j.t===r);return q.length?`<section class="card roles" data-n="${n+5}"><h3>${R[r]}</h3><dl>${q.map(j=>`<div><dt>${esc(tidy(j.a))}</dt><dd>${j.lines.map(l=>row(j,l)).join('')}</dd></div>`).join('')}</dl></section>`:''}).join('')}</div></details>
+ <details class="sec fold" id="f-jobs" data-w="${who}"${($('f-jobs')?.dataset.w===String(who)?was('f-jobs'):!(who&&full(who)))?' open':''}><summary>Everyone's Jobs<small>${g.warn.length?'Something to fix before the pull':'Tanks, healing, dispels, positions and debuffs'}</small></summary>${g.warn.length?`<div class="card fix"><h3>Fix Before the Pull</h3>${g.warn.map(w=>`<p class="gap">${rich(w)}</p>`).join('')}</div>`:''}<div class="all">${Object.keys(R).map((r,n)=>{const q=g.jobs.filter(j=>j.t===r);return q.length?`<section class="card roles" data-n="${n+5}"><h3>${R[r]}</h3><dl>${q.map(j=>`<div><dt>${esc(tidy(j.a))}</dt><dd>${j.lines.map(l=>row(j,l)).join('')}</dd></div>`).join('')}</dl></section>`:''}).join('')}</div></details>
  <details class="sec card" id="f-abil"${was('f-abil')?' open':''}><summary>Every Ability<small>What each one does, most urgent first</small></summary><ul class="abil">${g.a.map(([n,u,w,d])=>`<li><div><b>${esc(n)}</b><small>${esc(u)}</small></div><p>${rich(w)}</p><p>${rich(d)}</p></li>`).join('')}</ul></details>
 
  <details class="sec card" id="f-loot"${lootOpen?' open':''}><summary id="looth">${lootHead()}</summary><ul class="loot" id="loot">${lootList()}</ul></details></div>`;pack()};
 let act=null;
 const night=()=>{const ok=who&&full(who);$('nh').textContent=ok?nm(who)+'\u2019s Night':'My Night';$('np').textContent=ok?'What you do on each boss.':'Pick your character here to see every job you have tonight.';
- $('jobs').innerHTML=ok?B.map(b=>`<a class="card" href="#${b.id}"><h3>${b.n}</h3>${jobs(b,who,true)}</a>`).join(''):''};
+ const all=ok?sameJobs(who):[];$('jobs').innerHTML=ok?(all.length?`<section class="card"><h3>Every Boss</h3>${jobRows(all)}</section>`:'')+B.map(b=>`<a class="card" href="#${b.id}"><h3>${b.n}</h3>${jobs(b,who,all)}</a>`).join(''):''};
 const picks=()=>{$('whot').textContent=who&&full(who)?nm(who):'Pick Yourself';
  $('wholist').innerHTML=['',...keys.filter(full)].map(k=>`<li role="option" id="o-${k}" data-k="${k}" aria-selected="${k===who}"${k===act?' class="on"':''} style="--c:${k?col(k):'var(--text)'}">${k?esc(nm(k)):'Pick Yourself'}</li>`).join('')};
 const board=()=>{const q=r=>keys.filter(k=>S[k].r===r).length,T=q('T'),H=q('H'),D=q('M')+q('R');

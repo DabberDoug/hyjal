@@ -2,6 +2,13 @@
 
 What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
 
+## December 31, 2026
+
+### Added
+
+- Judgements, Warlock curses and Soulstones now have names on them. They are under Your Job on every boss, and in a new "Debuffs and Soulstones" card in Everyone's Jobs.
+- My Night starts with "Every Boss": the debuffs you keep up all night.
+
 ## December 30, 2026
 
 ### Changed
