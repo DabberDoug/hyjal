@@ -2,6 +2,13 @@
 
 What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
 
+## December 30, 2026
+
+### Changed
+
+- Old Gloomlurker: he is now tanked against the mountain, with everyone stacked behind him.
+- Old Gloomlurker: the offtank finds each Horror and puts Skull on it, and Hunters help with Track Elementals. All DPS then run to it together.
+
 ## December 28, 2026
 
 ### Added
