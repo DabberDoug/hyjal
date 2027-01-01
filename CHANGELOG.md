@@ -21,7 +21,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Every boss is checked against Blizzard's December changes and the December 31 raid log. Damage numbers and how many players each ability hits are up to date.
 - Nythus: Brambles can no longer be stunned, so Rogues and Paladins do not have that job anymore.
 - Elder Minderel: nobody heals Ala'ro before the pull, because that starts the fight.
-- A third tank now gets the melee jobs instead of no job.
+- A third tank now gets the off-spec tank jobs, and melee jobs on bosses that do not need a third tank.
 
 ## December 31, 2026
 
