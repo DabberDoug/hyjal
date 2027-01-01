@@ -8,7 +8,7 @@ The order is a suggestion. Nothing here has a date.
 
 - [x] **Show your position under your job.** Everyone sees where to stand and what to do, even without a job in their name.
 - [ ] **Show your spot on the map.** Only a few players are named on each map. Everyone else has to work out which icon is theirs.
-- [ ] **Give pugs a way in.** Someone who isn't on the roster can't pick themselves. Let them choose a role or an open seat, such as "Resto Druid 1", and see its jobs.
+- [x] **Give pugs a way in.** Someone who is not on the roster picks a class and a role, and sees the general jobs for it.
 - [x] **Cover missing players.** Jobs go to whoever is in the raid, and the page warns when nobody can do one.
 
 ## Next: our own strat on every boss

@@ -2,12 +2,32 @@
 
 What changed for people using the page, newest first. The site has no version numbers, so changes are listed by date. Weekly roster and parse updates are left out.
 
+## January 1, 2027
+
+### Added
+
+- Not on the roster? Tap "Not on the List?", then pick your class and role to see what to do.
+- Tap your name on My Night or the Roster to see your jobs.
+- On computers, a bar at the top jumps to any boss while you scroll.
+- Previous and Next Boss buttons at the bottom of every boss.
+
+### Changed
+
+- On phones, your job shows sooner, the page loads faster, and it no longer jumps while it loads.
+- What Matters Most is easier to scan, and My Night has each boss's icon and color.
+- The menu no longer covers the text while you scroll on computers.
+
 ## December 31, 2026
 
 ### Added
 
 - Judgements, Warlock curses and Soulstones now have names on them. They are under Your Job on every boss, and in a new "Debuffs and Soulstones" card in Everyone's Jobs.
 - My Night starts with "Every Boss": the debuffs you keep up all night.
+
+### Changed
+
+- The top parses now say whether they are from last week's raid or tonight's.
+- The Haunted and Anara Chillwind no longer ask healers for cooldowns, because Forever has none. Anara now tells everyone to run from Singularity.
 
 ## December 30, 2026
 
