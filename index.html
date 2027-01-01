@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ofXo2qsT15KRgXf29Tz+NsqJ8qM+UlE43JQtxVhqb7Q='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://stats.noticeraids.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-TqRUZPFIkidV1oB6cSGLWtJrVKBoX1ryGAXMbWVSQw8='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://stats.noticeraids.com; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hyjal Summit Assignments</title>
 <meta name="description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta name="theme-color" content="#0b1a18"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta property="og:url" content="https://noticeraids.com/hyjal/"><meta property="og:type" content="website"><meta property="og:title" content="Hyjal Summit Assignments"><meta property="og:description" content="Where to stand, who does what and what kills you on all 13 Hyjal Summit bosses. Pick your character to see only your jobs."><meta property="og:image" content="https://noticeraids.com/hyjal/preview.png?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The World Tree glowing over Hyjal at dusk, with the title Hyjal Summit"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3a30'/%3E%3Cpath d='M28 34H36Q36 48 43 55H21Q28 48 28 34z' fill='%23f4c86c'/%3E%3Cg fill='%2362b981'%3E%3Ccircle cx='19' cy='30' r='11'/%3E%3Ccircle cx='45' cy='30' r='11'/%3E%3Ccircle cx='32' cy='21' r='14'/%3E%3Cpath d='M19 30H45V41H19z'/%3E%3C/g%3E%3C/svg%3E">
@@ -919,7 +919,7 @@ const jobs=(b,k,all)=>{if(G[k]){const m=pugJobs(b.id,G[k]);return m.length?jobRo
 const row=(j,l)=>{const w=l.who.map(tag).join(j.then?', then ':', ')||(l.open?'(open)':'');return `<span>${j.lead?esc(j.lead)+': ':''}${rich(w)}${w?(j.lead||j.then?'. ':': '):''}${rich(tidy(l.s))}</span>`};
 const trail=()=>{$('trail').innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${B.map((b,i)=>`${4+i*7.65},${Y[i]}`).join(' ')}" fill="none" stroke="hsl(253 60% 88%)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`+B.map((b,i)=>`<a href="#${b.id}" style="left:${4+i*7.65}%;top:${Y[i]}%"${b.id===cur?' aria-current="true"':''}><i>${sig(b.id)}</i><span>${b.n}</span></a>`).join('');
  $('strip').innerHTML=`<b>${B.find(b=>b.id===cur).n}</b>`+B.map(b=>`<a href="#${b.id}" title="${b.n}" aria-label="${b.n}"${b.id===cur?' aria-current="true"':''}>${sig(b.id)}</a>`).join('')};
-new IntersectionObserver(e=>$('strip').classList.toggle('on',!e.at(-1).isIntersecting)).observe($('trail'));
+new IntersectionObserver(e=>$('strip').classList.toggle('on',!e.at(-1).isIntersecting),{rootMargin:'-90px 0px 0px'}).observe($('trail'));
 // The first boss's map is further down the page, so its pictures load after everything at the top.
 const late=s=>document.readyState==='complete'?s:s.replaceAll('<image href','<image data-href');
 // Deals the cards under the map into two columns that end level. It measures every card in both columns, then tries every split and keeps the most even one.
@@ -1007,20 +1007,22 @@ const VIEWS=['bosses','night','raid','sources'];
 $('srcs').innerHTML=B.map(b=>`<li><a href="https://www.method.gg/wow-forever/raids/hyjal-summit/${SRC[b.id]}">${b.n}</a></li>`).join('');
 // The character picker sits at the left of whichever section is open.
 const seat=v=>{const m=$('me'),a=$({bosses:'count',night:'np',raid:'rp'}[v]);if(!a||a.nextElementSibling===m)return;const f=document.activeElement===$('who');a.after(m);if(f)$('who').focus({preventScroll:true})};
-// Slow scroll after picking a boss. Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
-let gliding=0;const halt=()=>{cancelAnimationFrame(gliding);gliding=0};
+// Slow scroll after picking a boss on the route. From anywhere lower on the page (low), it stops with the boss banner right under the bar at the top.
+// Picking a boss in the bar, or with the buttons on the banner on a computer, does not scroll at all: the reader stays where they are (stay). Stops at once if the reader scrolls, and jumps when motion is turned off or the device can't keep it smooth.
+let stay=null,low=false,gliding=0;const halt=()=>{cancelAnimationFrame(gliding);gliding=0};
 for(const e of ['wheel','touchstart','pointerdown','keydown'])addEventListener(e,halt,{passive:true});
-const glide=()=>{halt();const phone=matchMedia('(max-width:900px)').matches;const to=()=>phone?Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,document.querySelector('#stage .top').getBoundingClientRect().top+scrollY-78)):Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,document.querySelector('#stage .kill').getBoundingClientRect().bottom+scrollY-innerHeight+16));
+const glide=()=>{halt();const down=low;low=false;const phone=matchMedia('(max-width:900px)').matches;const to=()=>phone?Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,document.querySelector('#stage .top').getBoundingClientRect().top+scrollY-78)):Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,(down?document.querySelector('#stage .top').getBoundingClientRect().top-$('strip').offsetHeight-14:document.querySelector('#stage .kill').getBoundingClientRect().bottom-innerHeight+16)+scrollY));
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo(0,to());
  const from=scrollY,ms=1200;let t0,n=0;const step=t=>{t0??=t;n++;if(n>4&&t-t0>400&&n/(t-t0)*1000<24)return scrollTo(0,to());const p=Math.min(1,(t-t0)/ms),e=p<.5?4*p**3:1-(2-2*p)**3/2;scrollTo(0,from+(to()-from)*e);gliding=p<1?requestAnimationFrame(step):0};gliding=requestAnimationFrame(step)};
-for(const x of['trail','strip'])$(x).addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)glide()});
+$('trail').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash===location.hash)glide()});
+$('strip').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.hash!==location.hash&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){if($('v-bosses').hidden)low=true;else stay=scrollY}});
 $('t-bosses').addEventListener('click',e=>{if(location.hash==='#bosses'){e.preventDefault();halt();scrollTo(0,0)}});
 // Opening #admin once shows the Admin button in this browser. It only links to the importer on the host's own PC, so it is no use to anyone else.
 const route=jump=>{if(location.hash==='#admin'){store.set('hyjal-admin','1');location.replace('#raid')}$('adm').hidden=!store.get('hyjal-admin');const away=$('v-bosses').hidden;const h=location.hash.slice(1),v=VIEWS.includes(h)?h:'bosses',isB=B.some(b=>b.id===h);
  // The Bosses button is the home button: first boss, top of the page, same as a new visit.
  const to=isB?h:v==='bosses'?B[0].id:cur;if(to!==cur){cur=to;view=0;trail();stage(true)}
  for(const x of VIEWS){$('v-'+x).hidden=x!==v;const a=$('t-'+x);x===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}document.querySelector('footer').hidden=v==='sources';seat(v);if(v==='night')night();
- if(jump){if(!isB||away){halt();scrollTo(0,0)}if(isB)glide()}};
+ if(jump){if(!isB||away){halt();scrollTo(0,0)}if(isB&&stay!==null){halt();scrollTo(0,stay)}else if(isB)glide()}stay=null;low=false};
 let anchor,pug=false;
 const pick=k=>{if(k==='pug'||k==='list')return open(anchor,k==='pug');who=k;store.set('hyjal-who',who&&seatOf(who).n);shut();picks();stage();night();board();if(!$('v-raid').hidden)location.hash='night'};
 const mark=(k,move)=>{act=k;for(const o of $('wholist').children){const on=o.dataset.k===k;o.classList.toggle('on',on);if(on){$('wholist').setAttribute('aria-activedescendant',o.id);if(move)o.scrollIntoView({block:'nearest'})}}};
@@ -1042,7 +1044,7 @@ addEventListener('scroll',()=>shut(false),{passive:true});addEventListener('resi
 $('stage').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
  if(t.dataset.view){view=+t.dataset.view;stage();$('stage').querySelector(`[data-view="${view}"]`).focus();return}
  if('who' in t.dataset)return open(t);if('pug' in t.dataset)return open(t,true);
- if(t.dataset.go){location.hash=t.dataset.go;return}});
+ if(t.dataset.go){if(t.closest('.pager'))low=true;else if(matchMedia('(min-width:901px)').matches)stay=scrollY;location.hash=t.dataset.go;return}});
 addEventListener('hashchange',()=>route(true));
 // Fetch a boss's pictures before they are needed: when a finger or mouse reaches the link, and the next boss once the page is quiet.
 const got=new Set,early=id=>{if(got.has(id)||!B.some(b=>b.id===id))return;got.add(id);for(const u of[`maps/${id}.webp`,`bosses/${id}.webp?v=2`])new Image().src=u};

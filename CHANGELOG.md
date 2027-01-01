@@ -16,6 +16,7 @@ What changed for people using the page, newest first. The site has no version nu
 - On phones, your job shows sooner, the page loads faster, and it no longer jumps while it loads.
 - What Matters Most is easier to scan, and My Night has each boss's icon and color.
 - The menu no longer covers the text while you scroll on computers.
+- Picking a boss in the top bar keeps your place on the page.
 
 ## December 31, 2026
 
