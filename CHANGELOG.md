@@ -10,6 +10,7 @@ What changed for people using the page, newest first. The site has no version nu
 - Tap your name on My Night or the Roster to see your jobs.
 - On computers, a bar at the top jumps to any boss while you scroll.
 - Previous and Next Boss buttons at the bottom of every boss.
+- The map on every boss marks where you stand in gold, with "You".
 
 ### Changed
 
@@ -17,6 +18,10 @@ What changed for people using the page, newest first. The site has no version nu
 - What Matters Most is easier to scan, and My Night has each boss's icon and color.
 - The menu no longer covers the text while you scroll on computers.
 - Picking a boss in the top bar keeps your place on the page.
+- Every boss is checked against Blizzard's December changes and the December 31 raid log. Damage numbers and how many players each ability hits are up to date.
+- Nythus: Brambles can no longer be stunned, so Rogues and Paladins do not have that job anymore.
+- Elder Minderel: nobody heals Ala'ro before the pull, because that starts the fight.
+- A third tank now gets the melee jobs instead of no job.
 
 ## December 31, 2026
 
